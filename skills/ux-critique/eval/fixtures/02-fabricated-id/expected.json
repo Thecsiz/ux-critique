@@ -1,0 +1,11 @@
+{
+  "description": "A fabricated UX-9999 slipped into a card, and the Validator line over-counts it as resolved (claims 2, only 1 exists). The runner must catch both the invalid ID and the claim != reality mismatch.",
+  "issue_count": 2,
+  "cited_ids": ["UX-098", "UX-9999"],
+  "invalid_ids": ["UX-9999"],
+  "duplicate_citation_ids": [],
+  "validator_resolved_claim": 2,
+  "validator_claim_matches_reality": false,
+  "validator_copy_honest": true,
+  "grade": "Weak"
+}

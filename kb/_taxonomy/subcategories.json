@@ -1,0 +1,310 @@
+{
+  "version": "1.0.0",
+  "description": "Normalized subcategory taxonomy. Max 8 subcategories per category.",
+  "categories": {
+    "Accessibility": {
+      "subcategories": {
+        "Keyboard & Focus": "Keyboard navigation, focus management, and tab order",
+        "Color & Contrast": "Color contrast ratios and colorblind-friendly design",
+        "Screen Readers": "Screen reader compatibility and ARIA attributes",
+        "Touch Targets": "Minimum target sizes and touch-friendly design"
+      }
+    },
+    "Behavioral Psychology": {
+      "subcategories": {
+        "Cognitive Bias": "Anchoring, framing, loss aversion, and other cognitive biases",
+        "Persuasion": "Persuasion techniques and influence patterns in design",
+        "Motivation": "Intrinsic and extrinsic motivation in user behavior",
+        "Habit Formation": "Cue-routine-reward loops and habit-building design",
+        "Social Influence": "Social proof, conformity, and peer effects on behavior"
+      }
+    },
+    "Cognitive Load": {
+      "subcategories": {
+        "Processing Load": "Intrinsic, extraneous, and germane cognitive load in interfaces",
+        "Memory Load": "Working memory limits, chunking, and recognition over recall",
+        "Perceptual Processing": "Perceptual processing and pre-attentive visual features",
+        "Attention Management": "Selective attention, inattentional blindness, and focus",
+        "Learning Curves": "Scaffolding, progressive complexity, and skill acquisition"
+      }
+    },
+    "Cognitive Psychology": {
+      "subcategories": {
+        "Gestalt Principles": "Grouping, proximity, and visual organization principles",
+        "Attention & Perception": "Visual attention, perception, and trust signals",
+        "Mental Models": "Mental models, schemas, and conceptual frameworks",
+        "Decision Making": "Choice architecture, heuristics, and decision biases",
+        "Memory & Cognition": "Recall, recognition, and cognitive processing",
+        "Motivation & Behavior": "Behavioral drivers and social influence in design"
+      }
+    },
+    "Component Patterns": {
+      "subcategories": {
+        "Navigation": "Nav bars, breadcrumbs, tabs, and wayfinding components",
+        "Form Controls": "Inputs, selects, checkboxes, and form-related components",
+        "Overlay & Focus": "Modals, dialogs, popovers, and focus-trapping patterns",
+        "Feedback & Status": "Toasts, badges, progress bars, and status indicators",
+        "Disclosure & Help": "Accordions, tooltips, and contextual help components",
+        "Interaction States": "Hover, active, disabled, and loading state patterns"
+      }
+    },
+    "Dashboard Design": {
+      "subcategories": {
+        "Layout & Strategy": "Dashboard structure, grid systems, and design strategy",
+        "Dashboard Components": "Cards, widgets, and reusable dashboard components",
+        "Personalization": "User-customizable views and adaptive dashboards",
+        "Data Display": "Charts, KPIs, data visualization, and annotation",
+        "Filtering & Interaction": "Dashboard filters, drill-down, and interactive controls",
+        "Visual Design": "Color, typography, motion, and visual perception in dashboards"
+      }
+    },
+    "Data Display & Tables": {
+      "subcategories": {
+        "Table Interaction": "Row actions, selection, inline editing, and scrolling",
+        "Table Structure": "Column layout, headers, grouping, and hierarchy",
+        "Sorting & Filtering": "Sort controls, column filters, and display configuration",
+        "Typography & Formatting": "Number formatting, alignment, and data typography",
+        "Performance": "Virtualization, lazy loading, and large dataset handling",
+        "Data Visualization": "Sparklines, inline charts, and visual data in tables"
+      }
+    },
+    "Design Process & Methodology": {
+      "subcategories": {
+        "Research Methods": "User interviews, surveys, usability testing, and contextual inquiry",
+        "Design Principles": "Core principles, heuristics, and design philosophy",
+        "Design Methods": "Workshops, sprints, sketching, and collaborative techniques",
+        "Ideation & Framing": "Problem framing, brainstorming, and concept development",
+        "Information Architecture": "Sitemaps, card sorting, and content structure",
+        "Design Process": "End-to-end workflows, prototyping, and iteration",
+        "Team Practices": "Design ops, critique, and cross-functional collaboration",
+        "Evaluation Methods": "Heuristic evaluation, A/B testing, and design review"
+      }
+    },
+    "Design Systems & Tokens": {
+      "subcategories": {
+        "Component Architecture": "Component APIs, composition, and variant patterns",
+        "Color & Theming": "Color palettes, dark mode, and theme token systems",
+        "Token Architecture": "Design token naming, aliasing, and semantic layers",
+        "Spacing & Layout": "Spacing scales, grid tokens, and layout primitives",
+        "Typography": "Type scales, font tokens, and text style systems",
+        "Design Principles": "System governance, contribution models, and philosophy",
+        "Feedback & Status": "Alert, toast, and status component token patterns"
+      }
+    },
+    "Desktop-Specific Patterns": {
+      "subcategories": {
+        "Layout & Architecture": "Panel layouts, split views, and desktop-scale structure",
+        "Toolbars & Controls": "Toolbars, ribbons, and desktop control surfaces",
+        "Menus & Navigation": "Menu bars, context menus, and desktop navigation",
+        "Power User Patterns": "Keyboard shortcuts, command palettes, and expert features",
+        "Visual Design": "Desktop density, iconography, and visual treatment",
+        "Information Density": "Dense data display and progressive disclosure for desktop",
+        "Personalization": "Workspace customization, saved layouts, and preferences",
+        "Help & Onboarding": "Keyboard help, onboarding, and transparency features"
+      }
+    },
+    "Enterprise & B2B Patterns": {
+      "subcategories": {
+        "Permissions & Access": "Role-based access, team management, and authorization",
+        "Admin & Configuration": "Admin panels, settings, and system configuration",
+        "Data & Export": "Data import, export, bulk operations, and integrity",
+        "Audit & History": "Audit trails, change logs, and version history",
+        "Information Architecture": "B2B navigation, multi-tool workflows, and IA",
+        "Multi-Tenancy": "Workspace switching, tenant isolation, and org management",
+        "Onboarding & Help": "Enterprise onboarding, documentation, and training",
+        "Design Philosophy": "Enterprise UX principles, personalization, and mobile"
+      }
+    },
+    "Feedback & Error Handling": {
+      "subcategories": {
+        "Notification Design": "Toast, banner, and notification center patterns",
+        "State Communication": "Loading, empty, success, and system state display",
+        "Error Recovery": "Undo, retry, autosave, and graceful degradation",
+        "Error Messaging": "Error copy, inline validation, and diagnostic messages",
+        "Error Prevention": "Constraints, confirmation dialogs, and defensive design",
+        "Form Feedback": "Inline validation, field-level errors, and input guidance"
+      }
+    },
+    "Forms & Input": {
+      "subcategories": {
+        "Form Design": "Form structure, best practices, and design patterns",
+        "Form Layout": "Label placement, field grouping, and responsive form grids",
+        "Validation": "Client-side validation, error display, and input constraints",
+        "Multi-Step Forms": "Wizards, progress indicators, and step-based flows",
+        "Input Controls": "Control selection, specialized inputs, and input handling",
+        "Labels & Microcopy": "Field labels, placeholders, helper text, and microcopy"
+      }
+    },
+    "Gamification": {
+      "subcategories": {
+        "Motivation & Psychology": "Intrinsic motivation, flow states, and player types",
+        "Progression Systems": "Levels, XP, skill trees, and advancement mechanics",
+        "Retention Mechanics": "Streaks, daily rewards, and re-engagement loops",
+        "Social Mechanics": "Leaderboards, teams, and social competition patterns",
+        "Rewards & Recognition": "Badges, achievements, and reward schedules",
+        "Onboarding & Discovery": "Tutorials, quests, and discovery mechanics",
+        "Narrative Design": "Story-driven engagement and thematic framing",
+        "Ethics & Frameworks": "Dark pattern avoidance, ethical design, and frameworks"
+      }
+    },
+    "Gestalt Principles": {
+      "subcategories": {
+        "Proximity": "Spatial grouping through nearness of elements",
+        "Figure-Ground": "Distinguishing foreground from background layers",
+        "Similarity": "Grouping by shared visual properties like color or shape",
+        "Common Fate": "Elements moving together perceived as a group",
+        "Continuation": "Visual flow along lines, curves, and implied paths",
+        "Connectedness": "Lines, enclosures, and explicit connection between elements",
+        "Closure & Symmetry": "Completing incomplete shapes and symmetrical balance",
+        "Secondary Principles": "Invariance, parallelism, past experience, and synchrony"
+      }
+    },
+    "Human-Centered Design": {
+      "subcategories": {
+        "Research Methods": "User interviews, observation, and participatory research",
+        "Research Synthesis": "Affinity mapping, journey maps, and insight generation",
+        "Ideation & Prototyping": "Brainstorming, co-design, rapid prototyping, and testing",
+        "Design Process": "HCD frameworks, design strategy, and systems design",
+        "Behavioral Design": "Nudges, emotional design, and behavior change techniques",
+        "Inclusive Design": "Equity, accessibility, and designing for diverse users",
+        "Team & Communication": "Stakeholder alignment, culture, and design communication"
+      }
+    },
+    "Information Architecture": {
+      "subcategories": {
+        "Navigation Patterns": "Global nav, local nav, and structural navigation models",
+        "Wayfinding": "Breadcrumbs, location indicators, and orientation cues",
+        "Contextual Help": "In-context guidance, tooltips, and inline documentation",
+        "Labeling & Taxonomy": "Category naming, URL structure, and content labeling",
+        "Search & Shortcuts": "Search navigation, keyboard shortcuts, and quick access",
+        "Disclosure Patterns": "Progressive disclosure, expandable sections, and hierarchy"
+      }
+    },
+    "Interaction Patterns": {
+      "subcategories": {
+        "AI Interaction": "Chat UIs, AI suggestions, and human-AI collaboration",
+        "State & Feedback": "State design, notifications, and microinteractions",
+        "Selection & Input": "Selection patterns, direct manipulation, and motor interaction",
+        "Progressive Disclosure": "Staged reveal, contextual actions, and layered complexity",
+        "Menus & Overlays": "Context menus, action sheets, and overlay patterns",
+        "Collaboration": "Real-time editing, presence, and multi-user patterns",
+        "Decision Support": "Defaults, choice architecture, and decision aids",
+        "Motion & Emotion": "Animation, emotional design, and delight patterns"
+      }
+    },
+    "Layout & Visual Hierarchy": {
+      "subcategories": {
+        "Design Principles": "Balance, alignment, contrast, and visual weight",
+        "Visual Hierarchy": "Size, color, and spatial hierarchy for scanning",
+        "Scanning Patterns": "F-pattern, Z-pattern, and eye-tracking-informed layout",
+        "Typography": "Type scale, heading hierarchy, and text layout",
+        "Gestalt & Grouping": "Proximity, similarity, and spatial grouping in layouts",
+        "Page Composition": "CTA placement, scroll design, and dashboard layout"
+      }
+    },
+    "Onboarding & Empty States": {
+      "subcategories": {
+        "Onboarding Strategy": "Onboarding frameworks, progressive onboarding, and strategy",
+        "Empty States": "Zero-data states, placeholder content, and first-use prompts",
+        "Learning Design": "Tooltips, coachmarks, and contextual learning patterns",
+        "Product Tours": "Step-by-step tours, walkthroughs, and guided experiences",
+        "Help Design": "In-app help, knowledge bases, and support patterns"
+      }
+    },
+    "Performance & Perception": {
+      "subcategories": {
+        "Loading States": "Skeletons, spinners, progress bars, and loading patterns",
+        "Perceived Performance": "Optimistic UI, response time thresholds, and estimation",
+        "Performance Engineering": "Bundle size, rendering, and technical performance"
+      }
+    },
+    "Product Strategy": {
+      "subcategories": {
+        "Prioritization": "Feature prioritization, RICE, MoSCoW, and triage frameworks",
+        "Scoping & Delivery": "MVP definition, phased rollout, and delivery strategy",
+        "Measurement": "Success metrics, OKRs, and impact tracking",
+        "Process & Tracking": "Project management, research ops, and team workflows",
+        "Systems Thinking": "IA simplification, complexity management, and holistic design",
+        "Motivation Design": "Behavioral nudges and motivation in product strategy"
+      }
+    },
+    "Reading Psychology": {
+      "subcategories": {
+        "Typography": "Font choice, line length, and typographic readability",
+        "Comprehension": "Reading comprehension, cognitive load, and plain language",
+        "Scanning Patterns": "F-pattern, banner blindness, and scan-friendly formatting",
+        "Attention & Memory": "Focus, distraction, and memory in reading contexts",
+        "Text Formatting": "Bold, lists, whitespace, and structural text formatting",
+        "UX Writing": "Microcopy, tone, and content strategy for readability",
+        "Visual Layout": "Hierarchy, color encoding, layout, and display modes",
+        "Accessibility": "Dyslexia-friendly design, contrast, and text accessibility"
+      }
+    },
+    "Search, Filter & Sort": {
+      "subcategories": {
+        "Search Patterns": "Search bar, autocomplete, results display, and ranking",
+        "Filter Design": "Filter UI, applied filters, and filter interaction patterns",
+        "Filter Persistence": "Saved filters, URL state, and filter memory",
+        "Information-Seeking": "Browse vs. search behavior and information foraging"
+      }
+    },
+    "Usability Heuristics": {
+      "subcategories": {
+        "Mental Models": "Match between system and real-world expectations",
+        "Language & Conventions": "Consistent terminology, platform conventions, and standards",
+        "Error Recovery": "Undo, error prevention, and recovery mechanisms",
+        "System Feedback": "Visibility of system status and timely user feedback",
+        "Evaluation Methods": "Heuristic evaluation, documentation, and help systems"
+      }
+    },
+    "Mobile & Responsive Patterns": {
+      "subcategories": {
+        "Touch Interaction": "Touch gestures, thumb zones, and tap targets",
+        "Layout Adaptation": "Responsive breakpoints, adaptive layouts, and content shifting",
+        "Mobile Navigation": "Bottom navigation, sheets, pull-to-refresh, and scroll patterns",
+        "Mobile Forms": "Single-input steppers, keyboard types, and mobile form optimization"
+      }
+    },
+    "Trust, Security & Privacy": {
+      "subcategories": {
+        "Trust Signals": "Security badges, encryption indicators, and credibility cues",
+        "Authentication": "Login flows, MFA, biometrics, and passkey patterns",
+        "Privacy Patterns": "Permission requests, data masking, and consent design",
+        "Data Transparency": "Privacy dashboards, data controls, and transparency patterns"
+      }
+    },
+    "Content Strategy & UX Writing": {
+      "subcategories": {
+        "Microcopy": "Button labels, tooltips, inline help, and empty state copy",
+        "Voice & Tone": "Brand voice frameworks and tone adaptation across UI states",
+        "Error Messages": "Structured error copy: problem, cause, solution",
+        "Transactional Content": "Financial disclosures, legal plain language, and terms"
+      }
+    },
+    "Internationalization": {
+      "subcategories": {
+        "Layout Direction": "RTL mirroring, bidirectional layout, and reading order",
+        "Text & Formatting": "Text expansion, locale-aware formatting, and translation-ready UI",
+        "Cultural Adaptation": "Icons, colors, and conventions that vary by culture"
+      }
+    },
+    "Workflow & Step Processes": {
+      "subcategories": {
+        "Wizard Design": "Step indicators, multi-step flows, and wizard patterns",
+        "Approval Workflows": "Review, approval, and sign-off process patterns",
+        "Bulk Operations": "Multi-select, batch actions, and bulk editing",
+        "Workflow Design": "Task flow modeling, branching, and conditional logic",
+        "Undo Patterns": "Undo, redo, version history, and reversibility",
+        "Task Continuity": "Save and resume, import workflows, and work management"
+      }
+    },
+    "AI/ML Interface Patterns": {
+      "subcategories": {
+        "AI Transparency": "Visibility of AI capabilities, confidence, and decision rationale",
+        "AI Control & Recovery": "User control over AI decisions, dismissal, correction, and undo",
+        "AI Trust & Bias": "Trust signals, feedback mechanisms, and bias mitigation in AI systems",
+        "AI Adaptation": "AI learning, behavioral changes, and timing of AI services"
+      }
+    }
+  }
+}

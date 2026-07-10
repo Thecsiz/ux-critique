@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "category_slug": "mobile-responsive-patterns",
+  "category": "Mobile & Responsive Patterns",
+  "description": "Touch, gestures, responsive breakpoints, adaptive layouts, bottom navigation, and mobile conventions.",
+  "count": 8,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-536",
+      "title": "Responsive Breakpoint Strategy and Content Priority Shifting",
+      "category": "Mobile & Responsive Patterns",
+      "subcategory": "Layout Adaptation",
+      "tags": [
+        "responsive",
+        "layout",
+        "content-priority",
+        "mobile"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Content-first breakpoints — Set breakpoints where your content breaks, not where devices supposedly start. Test by resizing your browser and noting where layouts collapse. - Priority mapping — Assign every content block a priority (1–5). Priority 1 content is always visible.",
+      "file": "mobile-responsive-patterns/UX-536-responsive-breakpoint-strategy-and-content-priority-shifting.md"
+    },
+    {
+      "id": "UX-537",
+      "title": "Touch Gesture Vocabulary and Discoverability",
+      "category": "Mobile & Responsive Patterns",
+      "subcategory": "Touch Interaction",
+      "tags": [
+        "mobile",
+        "touch-targets",
+        "affordance",
+        "discoverability"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Stick to the standard vocabulary — Tap, swipe, pinch, long press, and drag are the only gestures you can assume users know. Anything beyond this needs explicit teaching.",
+      "file": "mobile-responsive-patterns/UX-537-touch-gesture-vocabulary-and-discoverability.md"
+    },
+    {
+      "id": "UX-538",
+      "title": "Bottom Navigation and Thumb-Zone Design",
+      "category": "Mobile & Responsive Patterns",
+      "subcategory": "Touch Interaction",
+      "tags": [
+        "mobile",
+        "navigation",
+        "touch-targets",
+        "fitts-law"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Bottom nav for 3–5 top-level destinations — Fewer than 3 destinations don't warrant a nav bar; more than 5 creates cramped, hard-to-read icons. Use a hamburger menu or a \"More\" tab for overflow.",
+      "file": "mobile-responsive-patterns/UX-538-bottom-navigation-and-thumb-zone-design.md"
+    },
+    {
+      "id": "UX-539",
+      "title": "Mobile Form Design — Single-Input Steppers Over Long Scrolling Forms",
+      "category": "Mobile & Responsive Patterns",
+      "subcategory": "Mobile Forms",
+      "tags": [
+        "mobile",
+        "forms",
+        "multi-step-form",
+        "form-layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "One question per screen — Each step should ask for one piece of information (or one tightly related group, like first name + last name). - Progress indicator at the top — Show step count (Step 2 of 5) or a segmented progress bar. Users need to know how much is left.",
+      "file": "mobile-responsive-patterns/UX-539-mobile-form-design-single-input-steppers.md"
+    },
+    {
+      "id": "UX-540",
+      "title": "Sheet and Bottom Sheet Patterns for Mobile Context",
+      "category": "Mobile & Responsive Patterns",
+      "subcategory": "Mobile Navigation",
+      "tags": [
+        "mobile",
+        "modal",
+        "progressive-disclosure",
+        "affordance"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Three states: peek, half, full — Peek shows a summary or teaser. Half shows the primary content. Full is for long content that needs scroll room. Not all sheets need all three states.",
+      "file": "mobile-responsive-patterns/UX-540-sheet-and-bottom-sheet-patterns-for-mobile-context.md"
+    },
+    {
+      "id": "UX-541",
+      "title": "Adaptive Layout vs Responsive Layout",
+      "category": "Mobile & Responsive Patterns",
+      "subcategory": "Layout Adaptation",
+      "tags": [
+        "responsive",
+        "layout",
+        "mobile",
+        "desktop"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Responsive = same structure, fluid sizing. Use when the content hierarchy and interaction model work at all sizes. Card grids, article layouts, marketing pages. - Adaptive = different structure per context.",
+      "file": "mobile-responsive-patterns/UX-541-adaptive-layout-vs-responsive-layout.md"
+    },
+    {
+      "id": "UX-542",
+      "title": "Pull-to-Refresh and Infinite Scroll Patterns",
+      "category": "Mobile & Responsive Patterns",
+      "subcategory": "Mobile Navigation",
+      "tags": [
+        "mobile",
+        "infinite-scroll",
+        "loading-states",
+        "feedback"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Pull-to-refresh: use for time-sensitive content — Feeds, inboxes, notifications. Don't use for static content or search results (refreshing a search makes no sense).",
+      "file": "mobile-responsive-patterns/UX-542-pull-to-refresh-and-infinite-scroll-patterns.md"
+    },
+    {
+      "id": "UX-543",
+      "title": "Safe Area and Notch-Aware Layout Design",
+      "category": "Mobile & Responsive Patterns",
+      "subcategory": "Layout Adaptation",
+      "tags": [
+        "mobile",
+        "layout",
+        "accessibility",
+        "responsive"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Always use env(safe-area-inset-) for fixed elements — Bottom navigation, floating action buttons, fixed headers, and sticky footers must account for safe area insets.",
+      "file": "mobile-responsive-patterns/UX-543-safe-area-and-notch-aware-layout-design.md"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "category_slug": "enterprise-b2b-patterns",
+  "category": "Enterprise & B2B Patterns",
+  "description": "Expert workflows, administration, roles, permissions, auditability, configuration, and B2B complexity.",
+  "count": 30,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-214",
+      "title": "Activity Log UI with Filterable Timeline",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Audit & History",
+      "tags": [
+        "enterprise",
+        "filtering"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Activity logs serve dual purposes: operational (helping users understand record history to make better decisions) and compliance (providing an auditable record of changes for regulatory or legal purposes).",
+      "file": "enterprise-b2b-patterns/UX-214-activity-log-ui-with-filterable-timeline.md"
+    },
+    {
+      "id": "UX-215",
+      "title": "Admin Panel Multi-Column Interface",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Admin & Configuration",
+      "tags": [
+        "configuration",
+        "layout",
+        "enterprise"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Admin panels serve a distinct user type (administrators, IT managers, super-users) with distinct needs: they need to navigate many configuration areas efficiently and often need to see multiple settings in relation to each other.",
+      "file": "enterprise-b2b-patterns/UX-215-admin-panel-multi-column-interface.md"
+    },
+    {
+      "id": "UX-216",
+      "title": "Always-Available CSV/Excel Export",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Data & Export",
+      "tags": [
+        "enterprise",
+        "data-visualization"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise users live in spreadsheets. They analyze data, build reports, share results with stakeholders, and feed other tools — all via Excel or CSV. An enterprise product that cannot export its data is not enterprise-ready.",
+      "file": "enterprise-b2b-patterns/UX-216-always-available-csvexcel-export.md"
+    },
+    {
+      "id": "UX-217",
+      "title": "Bulk Actions for Power Users",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Admin & Configuration",
+      "tags": [
+        "bulk-actions",
+        "power-users",
+        "enterprise",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Bulk operations are the highest-leverage efficiency pattern in data management applications. A user who needs to reassign 50 leads to a new sales rep without bulk actions must do 50 individual operations — each requiring multiple clicks.",
+      "file": "enterprise-b2b-patterns/UX-217-bulk-actions-for-power-users.md"
+    },
+    {
+      "id": "UX-218",
+      "title": "Comprehensive Audit Trail Architecture",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Audit & History",
+      "tags": [
+        "enterprise",
+        "permissions"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise customers — especially in regulated industries — have non-negotiable requirements for audit trails. They need to answer: Who accessed what? Who changed what, and to what value? When did these changes occur?",
+      "file": "enterprise-b2b-patterns/UX-218-comprehensive-audit-trail-architecture.md"
+    },
+    {
+      "id": "UX-219",
+      "title": "Consistent Date and Number Formatting",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Data & Export",
+      "tags": [
+        "filtering",
+        "data-visualization",
+        "typography",
+        "accessibility",
+        "consistency"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Date and number formatting errors erode trust in data. When \"03/04/2024\" appears in one view and \"April 3\" in another, users wonder if they're looking at the same date. When \"$1234.56\" appears next to \"$1,234.56\" in a table, users question data integrity.",
+      "file": "enterprise-b2b-patterns/UX-219-consistent-date-and-number-formatting.md"
+    },
+    {
+      "id": "UX-220",
+      "title": "Coordinate Transitions Across Multiple Tools and Workspaces",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Information Architecture",
+      "tags": [
+        "design-systems",
+        "workflow",
+        "enterprise",
+        "cognitive-load"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise work is inherently multi-tool. A sales deal involves a CRM (Salesforce), documents (Google Docs/SharePoint), project tracking (Jira), communication (Slack/email), and billing (Stripe/NetSuite).",
+      "file": "enterprise-b2b-patterns/UX-220-coordinate-transitions-across-multiple-tools-and-workspaces.md"
+    },
+    {
+      "id": "UX-221",
+      "title": "Design for Interruption — Autosave and Session Resumability",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Data & Export",
+      "tags": [
+        "forms",
+        "navigation",
+        "cognitive-load",
+        "graceful-degradation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise users are not completing forms in a single uninterrupted session. They receive calls mid-form, get pulled into meetings, switch applications, or simply need to look up information before continuing.",
+      "file": "enterprise-b2b-patterns/UX-221-design-for-interruption-autosave-and-session-resumability.md"
+    },
+    {
+      "id": "UX-222",
+      "title": "Ease Transition Between Primary and Secondary Information",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Information Architecture",
+      "tags": [
+        "navigation",
+        "layout",
+        "progressive-disclosure",
+        "workflow"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "In enterprise applications, the primary content area (a list of records) and the secondary/detail information exist in tension: showing all detail in the list would make it unreadably dense; requiring navigation to a full detail view for every piece of secondary information…",
+      "file": "enterprise-b2b-patterns/UX-222-ease-transition-between-primary-and-secondary-information.md"
+    },
+    {
+      "id": "UX-223",
+      "title": "End-User Customization Without IT Involvement",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Admin & Configuration",
+      "tags": [
+        "customization",
+        "enterprise",
+        "configuration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "One-size-fits-all enterprise UX fails power users and diverse teams.",
+      "file": "enterprise-b2b-patterns/UX-223-end-user-customization-without-it-involvement.md"
+    },
+    {
+      "id": "UX-224",
+      "title": "Enterprise Onboarding — Self-Service Success Without Training",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Onboarding & Help",
+      "tags": [
+        "onboarding",
+        "enterprise",
+        "activation"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise software has historically required extensive implementation services, training programs, and months before value is realized.",
+      "file": "enterprise-b2b-patterns/UX-224-enterprise-onboarding-self-service-success-without-training.md"
+    },
+    {
+      "id": "UX-225",
+      "title": "Graceful Permission Denial",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Permissions & Access",
+      "tags": [
+        "permissions",
+        "error-recovery",
+        "enterprise"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Permission denial is one of the most frustrating experiences in enterprise software. The frustration isn't that the user can't access something — it's that the system doesn't explain why, what role would allow it, or how to get access.",
+      "file": "enterprise-b2b-patterns/UX-225-graceful-permission-denial.md"
+    },
+    {
+      "id": "UX-226",
+      "title": "Guided Import with Template, Mapping, and Repair",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Data & Export",
+      "tags": [
+        "enterprise",
+        "onboarding"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Data import is a high-stakes, high-friction workflow. Getting it wrong means corrupted data, missing records, or failed onboarding. Getting it right means the user has their data in the product immediately and can start working.",
+      "file": "enterprise-b2b-patterns/UX-226-guided-import-with-template-mapping-and-repair.md"
+    },
+    {
+      "id": "UX-227",
+      "title": "Hierarchical Settings Architecture",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Admin & Configuration",
+      "tags": [
+        "configuration",
+        "visual-hierarchy",
+        "enterprise"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise products serve organizations, teams, and individuals simultaneously.",
+      "file": "enterprise-b2b-patterns/UX-227-hierarchical-settings-architecture.md"
+    },
+    {
+      "id": "UX-228",
+      "title": "Impersonation and Support View Mode",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Admin & Configuration",
+      "tags": [
+        "configuration",
+        "enterprise"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "One of the highest-friction support scenarios: a user reports \"the button isn't there\" or \"it shows different data for me\" and the support agent can't reproduce the issue because they're looking at the product as themselves, not as the user.",
+      "file": "enterprise-b2b-patterns/UX-228-impersonation-and-support-view-mode.md"
+    },
+    {
+      "id": "UX-229",
+      "title": "Inline Tooltips and Contextual Help for Admin UIs",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Onboarding & Help",
+      "tags": [
+        "tooltip",
+        "enterprise",
+        "configuration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Admin configuration is among the highest-stakes UI in any enterprise product. A misconfigured SSO connection locks out the entire organization. A wrong webhook URL silently drops all events. These are expensive mistakes.",
+      "file": "enterprise-b2b-patterns/UX-229-inline-tooltips-and-contextual-help-for-admin-uis.md"
+    },
+    {
+      "id": "UX-230",
+      "title": "Instant Preview for UI Configuration Changes",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Admin & Configuration",
+      "tags": [
+        "feedback",
+        "configuration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Configuration changes that affect the user-facing UI should always show a preview before publishing.",
+      "file": "enterprise-b2b-patterns/UX-230-instant-preview-for-ui-configuration-changes.md"
+    },
+    {
+      "id": "UX-231",
+      "title": "Mobile-Aware Layouts for Field Workers",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Design Philosophy",
+      "tags": [
+        "mobile",
+        "responsive",
+        "enterprise",
+        "performance"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Field workers have fundamentally different UX needs than desk workers: - One-handed use: holding a device while also carrying equipment, wearing gloves, or moving - Outdoor environments: direct sunlight, glare, sometimes rain - Intermittent connectivity: basements, rural areas,…",
+      "file": "enterprise-b2b-patterns/UX-231-mobile-aware-layouts-for-field-workers.md"
+    },
+    {
+      "id": "UX-232",
+      "title": "Permission-Aware Navigation Design",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Permissions & Access",
+      "tags": [
+        "navigation",
+        "permissions",
+        "enterprise"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Navigation is a map of the application. For permission-aware navigation, the question is: should restricted areas appear on the map (as locked/inaccessible) or be omitted entirely?",
+      "file": "enterprise-b2b-patterns/UX-232-permission-aware-navigation-design.md"
+    },
+    {
+      "id": "UX-233",
+      "title": "Permission-Based UI Rendering (Least Privilege)",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Permissions & Access",
+      "tags": [
+        "permissions",
+        "performance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The principle of least privilege in security says: give users only the permissions they need for their role, no more. The UX corollary: render only the UI elements users are authorized to interact with.",
+      "file": "enterprise-b2b-patterns/UX-233-permission-based-ui-rendering-least-privilege.md"
+    },
+    {
+      "id": "UX-234",
+      "title": "Print and Export Formatting",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Data & Export",
+      "tags": [
+        "enterprise",
+        "typography"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise users regularly need to share product data with stakeholders who aren't in the system — executives, clients, auditors, regulatory bodies. Print and PDF export are the universal format for this.",
+      "file": "enterprise-b2b-patterns/UX-234-print-and-export-formatting.md"
+    },
+    {
+      "id": "UX-235",
+      "title": "Reduce Clutter Without Reducing Capability",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Information Architecture",
+      "tags": [
+        "progressive-disclosure",
+        "density",
+        "information-architecture",
+        "enterprise"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Enterprise software accumulates features because every enterprise customer has unique needs. Over time, the UI becomes a collection of features without hierarchy.",
+      "file": "enterprise-b2b-patterns/UX-235-reduce-clutter-without-reducing-capability.md"
+    },
+    {
+      "id": "UX-236",
+      "title": "Rich Excel Export with Conditional Formatting",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Data & Export",
+      "tags": [
+        "enterprise",
+        "data-visualization"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Basic CSV export (UX-216) is sufficient for most use cases. Rich Excel export is the right pattern when: - The exported data is shared directly with executives or clients as a deliverable - Status-based color coding provides meaningful context (red = at risk, green = healthy) -…",
+      "file": "enterprise-b2b-patterns/UX-236-rich-excel-export-with-conditional-formatting.md"
+    },
+    {
+      "id": "UX-237",
+      "title": "Role Hierarchy and Permission Inheritance",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Permissions & Access",
+      "tags": [
+        "permissions",
+        "visual-hierarchy",
+        "enterprise"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Role hierarchies are the standard model for enterprise permission management. Rather than assigning individual permissions to every user, roles are defined with permission sets, and users are assigned roles.",
+      "file": "enterprise-b2b-patterns/UX-237-role-hierarchy-and-permission-inheritance.md"
+    },
+    {
+      "id": "UX-238",
+      "title": "Role-Based Interface Adaptation (RBAC in UI)",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Permissions & Access",
+      "tags": [
+        "permissions",
+        "customization",
+        "enterprise"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Role-Based Access Control (RBAC) is a standard security model.",
+      "file": "enterprise-b2b-patterns/UX-238-role-based-interface-adaptation-rbac-in-ui.md"
+    },
+    {
+      "id": "UX-239",
+      "title": "Role-Resource-Action Permission Matrix",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Permissions & Access",
+      "tags": [
+        "permissions",
+        "configuration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The Role-Resource-Action matrix is the canonical model for designing and documenting RBAC systems. It answers the question: for every combination of (role, resource, action), is this permitted?",
+      "file": "enterprise-b2b-patterns/UX-239-role-resource-action-permission-matrix.md"
+    },
+    {
+      "id": "UX-240",
+      "title": "Surface Frequent Admin Actions Prominently",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Admin & Configuration",
+      "tags": [
+        "configuration",
+        "affordance",
+        "engagement",
+        "discoverability",
+        "enterprise"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Admin panels tend to be designed as exhaustive settings catalogs: every configurable option organized into a navigation hierarchy. This serves the goal of completeness but fails the goal of efficiency for the most common admin tasks.",
+      "file": "enterprise-b2b-patterns/UX-240-surface-frequent-admin-actions-prominently.md"
+    },
+    {
+      "id": "UX-241",
+      "title": "Target Consumer-Grade Usability Standards in Enterprise Products",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Design Philosophy",
+      "tags": [
+        "usability-testing",
+        "enterprise",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "There is a persistent industry belief that enterprise software users have lower usability expectations than consumer app users — that they'll endure bad UX because they have no choice (the software is mandated by their employer). This belief is both false and increasingly costly.",
+      "file": "enterprise-b2b-patterns/UX-241-target-consumer-grade-usability-standards-in-enterprise.md"
+    },
+    {
+      "id": "UX-242",
+      "title": "Tenant Isolation and Context Clarity",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Multi-Tenancy",
+      "tags": [
+        "enterprise",
+        "progressive-disclosure"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "In multi-tenant SaaS, data isolation is both a security requirement and a user experience requirement. Users must always know which organization's data they're viewing and interacting with.",
+      "file": "enterprise-b2b-patterns/UX-242-tenant-isolation-and-context-clarity.md"
+    },
+    {
+      "id": "UX-243",
+      "title": "White-Label and Theme Customization for B2B SaaS",
+      "category": "Enterprise & B2B Patterns",
+      "subcategory": "Multi-Tenancy",
+      "tags": [
+        "enterprise",
+        "customization",
+        "design-tokens"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "White-labeling is a business requirement before it's a UX requirement. Enterprise customers who use a product as part of their customer-facing experience (a client portal, a partner dashboard, a customer-facing reporting tool) need it to look like their product, not the vendor's.",
+      "file": "enterprise-b2b-patterns/UX-243-white-label-and-theme-customization-for-b2b-saas.md"
+    }
+  ]
+}

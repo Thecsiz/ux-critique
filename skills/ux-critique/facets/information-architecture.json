@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "category_slug": "information-architecture",
+  "category": "Information Architecture",
+  "description": "Navigation, wayfinding, hierarchy, orientation, findability, labels, and content structure.",
+  "count": 16,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-376",
+      "title": "Active State Visibility in Navigation",
+      "category": "Information Architecture",
+      "subcategory": "Wayfinding",
+      "tags": [
+        "navigation",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The active state is the navigation equivalent of a \"you are here\" marker on a map. It: - Confirms the current location without requiring cognitive effort - Reduces disorientation after navigation or page refresh - Establishes the structural mental model of the application",
+      "file": "information-architecture/UX-376-active-state-visibility-in-navigation.md"
+    },
+    {
+      "id": "UX-377",
+      "title": "Always Expose Navigation on Desktop — No Hamburger Menus",
+      "category": "Information Architecture",
+      "subcategory": "Navigation Patterns",
+      "tags": [
+        "navigation",
+        "desktop",
+        "discoverability",
+        "information-architecture"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "NNGroup research found that visible navigation outperforms hidden navigation on desktop in almost every metric: users find content faster, explore more sections, and feel less frustrated.",
+      "file": "information-architecture/UX-377-always-expose-navigation-on-desktop-no-hamburger-menus.md"
+    },
+    {
+      "id": "UX-378",
+      "title": "Breadcrumbs for Deep Navigation Hierarchies",
+      "category": "Information Architecture",
+      "subcategory": "Wayfinding",
+      "tags": [
+        "navigation",
+        "visual-hierarchy"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Breadcrumbs answer two user questions: \"Where am I?\" and \"How do I get back?\" They are especially valuable when: - Users arrive via deep links or search results, bypassing normal navigation paths. - The app has 3+ hierarchy levels.",
+      "file": "information-architecture/UX-378-breadcrumbs-for-deep-navigation-hierarchies.md"
+    },
+    {
+      "id": "UX-379",
+      "title": "Contextual \"Help for This Page\" Auto-Surfacing",
+      "category": "Information Architecture",
+      "subcategory": "Contextual Help",
+      "tags": [
+        "enterprise",
+        "progressive-disclosure",
+        "onboarding",
+        "discoverability"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The key insight is that help should find the user, not the other way around. When a user opens help from a specific page, they almost always want help with that specific page's tasks — not the entire product documentation tree.",
+      "file": "information-architecture/UX-379-contextual-help-for-this-page-auto-surfacing.md"
+    },
+    {
+      "id": "UX-380",
+      "title": "Contextual Secondary Navigation via Tabs",
+      "category": "Information Architecture",
+      "subcategory": "Navigation Patterns",
+      "tags": [
+        "navigation",
+        "information-architecture",
+        "content-structure"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Tabs work well as secondary navigation because they: - Keep users within a single record's context - Signal the available content types upfront (unlike expanding sections) - Support parallel browsing (switching between views without losing place) - Are a well-understood…",
+      "file": "information-architecture/UX-380-contextual-secondary-navigation-via-tabs.md"
+    },
+    {
+      "id": "UX-381",
+      "title": "Deep Linking and URL State Persistence",
+      "category": "Information Architecture",
+      "subcategory": "Labeling & Taxonomy",
+      "tags": [
+        "navigation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "URL state persistence means encoding application state into the URL so the view is reproducible from the URL alone. This is foundational to:",
+      "file": "information-architecture/UX-381-deep-linking-and-url-state-persistence.md"
+    },
+    {
+      "id": "UX-382",
+      "title": "Front-Load Navigation Labels With Information-Rich Keywords",
+      "category": "Information Architecture",
+      "subcategory": "Labeling & Taxonomy",
+      "tags": [
+        "navigation",
+        "forms",
+        "microcopy",
+        "scanning"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Information scent is the degree to which a link or label predicts what a user will find at the destination. Strong information scent = faster navigation, fewer wrong turns, more confident clicks.",
+      "file": "information-architecture/UX-382-front-load-navigation-labels-with-information-rich-keywords.md"
+    },
+    {
+      "id": "UX-383",
+      "title": "Help Users Maintain Orientation in Complex Applications",
+      "category": "Information Architecture",
+      "subcategory": "Wayfinding",
+      "tags": [
+        "navigation",
+        "mental-model",
+        "enterprise"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Orientation in a complex app requires layered wayfinding signals that operate at different levels of hierarchy simultaneously. Jakob Nielsen's heuristic \"Match between system and real world\" includes the idea that navigation should match users' mental models of structure.",
+      "file": "information-architecture/UX-383-help-users-maintain-orientation-in-complex-applications.md"
+    },
+    {
+      "id": "UX-384",
+      "title": "In-App Help Panel (Help Hub)",
+      "category": "Information Architecture",
+      "subcategory": "Contextual Help",
+      "tags": [
+        "enterprise",
+        "desktop"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The Help Hub is a persistent, accessible help layer built into the product shell.",
+      "file": "information-architecture/UX-384-in-app-help-panel-help-hub.md"
+    },
+    {
+      "id": "UX-385",
+      "title": "In-Page Navigation for Long Single-Page Views",
+      "category": "Information Architecture",
+      "subcategory": "Navigation Patterns",
+      "tags": [
+        "navigation",
+        "readability"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "In-page navigation (also called a page table of contents or scrollspy navigation) solves orientation within a single long page: - Users can jump directly to relevant sections without scrolling - The scrollspy updates which section is active as the user scrolls - Provides a…",
+      "file": "information-architecture/UX-385-in-page-navigation-for-long-single-page-views.md"
+    },
+    {
+      "id": "UX-386",
+      "title": "Left-Side Vertical Navigation for Complex Information Architectures",
+      "category": "Information Architecture",
+      "subcategory": "Navigation Patterns",
+      "tags": [
+        "desktop",
+        "navigation",
+        "information-architecture",
+        "enterprise"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Left nav dominates enterprise SaaS (Salesforce, Figma, Linear, Notion, GitHub) because it: - Scales to many items without truncation or overflow menus - Supports hierarchy: sections can expand to reveal sub-items - Stays visible while content scrolls - Allows collapsing to…",
+      "file": "information-architecture/UX-386-left-side-vertical-navigation-for-complex-information.md"
+    },
+    {
+      "id": "UX-387",
+      "title": "Progressive Disclosure for Complex Feature Sets",
+      "category": "Information Architecture",
+      "subcategory": "Disclosure Patterns",
+      "tags": [
+        "progressive-disclosure",
+        "cognitive-load",
+        "information-architecture",
+        "discoverability"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Progressive disclosure reduces complexity without reducing capability. The full feature set remains accessible, but the default view is tuned to the most common 80% use case (see UX-469, Pareto Principle).",
+      "file": "information-architecture/UX-387-progressive-disclosure-for-complex-feature-sets.md"
+    },
+    {
+      "id": "UX-388",
+      "title": "Recently Viewed Records and Resume Incomplete Workflows",
+      "category": "Information Architecture",
+      "subcategory": "Search & Shortcuts",
+      "tags": [
+        "navigation",
+        "forms",
+        "workflow",
+        "simplicity"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Two related patterns: - Recently viewed: surfaces the last N records visited, ordered by recency. - Resume incomplete workflows: persists draft/in-progress states and offers a return path.",
+      "file": "information-architecture/UX-388-recently-viewed-records-and-resume-incomplete-workflows.md"
+    },
+    {
+      "id": "UX-389",
+      "title": "Reducing Distance Between Intent and Action",
+      "category": "Information Architecture",
+      "subcategory": "Navigation Patterns",
+      "tags": [
+        "simplicity",
+        "navigation",
+        "progress-indicator"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Distance in UX is the cognitive and mechanical effort between forming an intention and completing it. It includes: - Click count - Page loads / transitions - Cognitive effort to navigate to the right location - Required data entry before reaching the action",
+      "file": "information-architecture/UX-389-reducing-distance-between-intent-and-action.md"
+    },
+    {
+      "id": "UX-390",
+      "title": "Search as Primary Navigation",
+      "category": "Information Architecture",
+      "subcategory": "Search & Shortcuts",
+      "tags": [
+        "search",
+        "navigation",
+        "desktop",
+        "power-users",
+        "simplicity"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Search-as-navigation is effective when: - The application has many records (100+) across multiple entity types - Power users know what they're looking for and just need fast access - Traditional navigation is multi-level and click-heavy - Actions need to be discoverable…",
+      "file": "information-architecture/UX-390-search-as-primary-navigation.md"
+    },
+    {
+      "id": "UX-391",
+      "title": "Three-Level Navigation — Global / Contextual / Local",
+      "category": "Information Architecture",
+      "subcategory": "Navigation Patterns",
+      "tags": [
+        "navigation",
+        "information-architecture",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Level 1 — Global Navigation: The app-wide destinations. Present on every page. Typically top nav bar or left sidebar. Answers: \"What section of the app am I in?\"",
+      "file": "information-architecture/UX-391-three-level-navigation-global-contextual-local.md"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "category_slug": "human-centered-design",
+  "category": "Human-Centered Design",
+  "description": "User goals, real-world context, inclusive participation, research insight, journeys, and ecosystems.",
+  "count": 18,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-358",
+      "title": "Analogous Inspiration: Learning from Adjacent Industries to Unlock Novel Solutions",
+      "category": "Human-Centered Design",
+      "subcategory": "Ideation & Prototyping",
+      "tags": [
+        "ideation",
+        "design-thinking",
+        "user-research"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Domain expertise is a double-edged sword. Experts know what solutions exist in their field — but may be blind to solutions that haven't yet crossed domain boundaries.",
+      "file": "human-centered-design/UX-358-analogous-inspiration-learning-from-adjacent-industries.md"
+    },
+    {
+      "id": "UX-359",
+      "title": "Behavioral Design: The Habit Loop for Web Product Engagement",
+      "category": "Human-Centered Design",
+      "subcategory": "Behavioral Design",
+      "tags": [
+        "nudge",
+        "habit-formation",
+        "engagement",
+        "ethics"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Habit loops in products operate at multiple timescales: - Session trigger — What brings the user to the product?",
+      "file": "human-centered-design/UX-359-behavioral-design-the-habit-loop-for-web-product-engagement.md"
+    },
+    {
+      "id": "UX-360",
+      "title": "Co-Creation and Participatory Design: Designing With Users, Not For Them",
+      "category": "Human-Centered Design",
+      "subcategory": "Research Methods",
+      "tags": [
+        "user-research",
+        "collaboration",
+        "stakeholders"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Traditional user research positions users as subjects (we observe them) or evaluators (we test on them). Participatory design positions them as creative partners. This shift matters for three reasons:",
+      "file": "human-centered-design/UX-360-co-creation-and-participatory-design-designing-with-users-not-for-them.md"
+    },
+    {
+      "id": "UX-361",
+      "title": "Contextual Inquiry: Observing Users in Their Natural Environment",
+      "category": "Human-Centered Design",
+      "subcategory": "Research Methods",
+      "tags": [
+        "user-research"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Lab-based research and surveys capture what users say they do. Contextual inquiry captures what users actually do. The gap between these is often enormous:",
+      "file": "human-centered-design/UX-361-contextual-inquiry-observing-users-in-their-natural-environment.md"
+    },
+    {
+      "id": "UX-362",
+      "title": "Creative Confidence: Building a Team Culture of Human-Centered Innovation",
+      "category": "Human-Centered Design",
+      "subcategory": "Team & Communication",
+      "tags": [
+        "ideation",
+        "stakeholders",
+        "design-thinking"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Most organizations have creative individuals who suppress their creativity because the environment punishes risk and ambiguity. Creative confidence is not an individual trait — it's a team and organizational condition. Teams with creative confidence:",
+      "file": "human-centered-design/UX-362-creative-confidence-building-a-team-culture-of-human-centered-innovation.md"
+    },
+    {
+      "id": "UX-363",
+      "title": "IDEO's Inspiration-Ideation-Implementation: Three Overlapping Spaces of Design",
+      "category": "Human-Centered Design",
+      "subcategory": "Design Process",
+      "tags": [
+        "design-thinking",
+        "ideation",
+        "iteration"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Inspiration — gathering the information and insight needed to motivate the search for solutions. Activities: contextual inquiry, expert interviews, analogous research, secondary research, observation. Output: opportunity areas, problem framing, design brief.",
+      "file": "human-centered-design/UX-363-ideo-inspiration-ideation-implementation-three-overlapping-spaces.md"
+    },
+    {
+      "id": "UX-364",
+      "title": "Emotional Design: Designing for Trust, Safety, and Delight",
+      "category": "Human-Centered Design",
+      "subcategory": "Behavioral Design",
+      "tags": [
+        "emotional-design",
+        "trust"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Visceral — First impression, before cognition. \"Does this feel safe/trustworthy/professional?\" Color, typography, imagery, and visual quality communicate here. A product that looks cheap or chaotic fails visceral trust before a single interaction.",
+      "file": "human-centered-design/UX-364-emotional-design-designing-for-trust-safety-and-delight.md"
+    },
+    {
+      "id": "UX-365",
+      "title": "Empathy Mapping: Says, Thinks, Feels, Does",
+      "category": "Human-Centered Design",
+      "subcategory": "Research Synthesis",
+      "tags": [
+        "research-synthesis",
+        "user-research",
+        "personas"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Empathy maps surface the gap between what users say and what they think/feel/do — a gap that is often more revealing than any single data point.",
+      "file": "human-centered-design/UX-365-empathy-mapping-says-thinks-feels-does.md"
+    },
+    {
+      "id": "UX-366",
+      "title": "Extreme Users Research: Designing for Edge Cases to Improve Core Experiences",
+      "category": "Human-Centered Design",
+      "subcategory": "Research Methods",
+      "tags": [
+        "user-research",
+        "design-thinking",
+        "inclusive-design"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Average user research reveals the center of the distribution. Extreme user research reveals the edges — and the edges are where the most revealing design insights live:",
+      "file": "human-centered-design/UX-366-extreme-users-research-designing-for-edge-cases.md"
+    },
+    {
+      "id": "UX-367",
+      "title": "\"How Might We\" Questions for Structured Ideation",
+      "category": "Human-Centered Design",
+      "subcategory": "Ideation & Prototyping",
+      "tags": [
+        "ideation",
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "The power of HMW framing is in what it prevents. Alternative problem framings fail in specific ways:",
+      "file": "human-centered-design/UX-367-how-might-we-questions-for-structured-ideation.md"
+    },
+    {
+      "id": "UX-368",
+      "title": "IDEO's Desirability-Feasibility-Viability (DFV) Framework",
+      "category": "Human-Centered Design",
+      "subcategory": "Design Process",
+      "tags": [
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Desirability — Human lens. Does this solve a real human need in a way people actually want? This is the UX/design domain — user research, usability, emotional design, and need satisfaction.",
+      "file": "human-centered-design/UX-368-ideo-desirability-feasibility-viability-dfv-framework.md"
+    },
+    {
+      "id": "UX-369",
+      "title": "Inclusive Design: Designing for the Full Spectrum of Human Diversity",
+      "category": "Human-Centered Design",
+      "subcategory": "Inclusive Design",
+      "tags": [
+        "inclusive-design",
+        "accessibility"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Inclusive design rests on three principles (Microsoft):",
+      "file": "human-centered-design/UX-369-inclusive-design-designing-for-the-full-spectrum-of-human-diversity.md"
+    },
+    {
+      "id": "UX-370",
+      "title": "Insight Synthesis: From Research to Actionable \"How We See It\" Statements",
+      "category": "Human-Centered Design",
+      "subcategory": "Research Synthesis",
+      "tags": [
+        "research-synthesis",
+        "user-research",
+        "ideation"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "The gap between research and design is often a synthesis gap. Teams collect interviews, observations, and data — then struggle to connect them to design decisions. Insight synthesis bridges this by:",
+      "file": "human-centered-design/UX-370-insight-synthesis-from-research-to-actionable-statements.md"
+    },
+    {
+      "id": "UX-371",
+      "title": "Journey Mapping: Visualizing the End-to-End User Experience",
+      "category": "Human-Centered Design",
+      "subcategory": "Research Synthesis",
+      "tags": [
+        "journey-mapping",
+        "user-research",
+        "service-design"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Digital products often solve only one part of a user's end-to-end journey. Journey mapping reveals:",
+      "file": "human-centered-design/UX-371-journey-mapping-visualizing-the-end-to-end-user-experience.md"
+    },
+    {
+      "id": "UX-372",
+      "title": "Rapid Prototyping: Rough, Rapid, and Right",
+      "category": "Human-Centered Design",
+      "subcategory": "Ideation & Prototyping",
+      "tags": [
+        "prototyping",
+        "design-thinking",
+        "iteration"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Design thinking distinguishes between prototyping to communicate (showing a finalized concept) and prototyping to learn (testing a hypothesis). Rapid prototyping is always about learning. The rules:",
+      "file": "human-centered-design/UX-372-rapid-prototyping-rough-rapid-and-right.md"
+    },
+    {
+      "id": "UX-373",
+      "title": "Storytelling as a Design and Communication Tool",
+      "category": "Human-Centered Design",
+      "subcategory": "Team & Communication",
+      "tags": [
+        "storytelling",
+        "stakeholders",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Data persuades rationally. Stories persuade emotionally and mnemonically. Design decisions that are supported by a vivid, specific user story are remembered and defended longer than decisions supported by statistics alone.",
+      "file": "human-centered-design/UX-373-storytelling-as-a-design-and-communication-tool.md"
+    },
+    {
+      "id": "UX-374",
+      "title": "Systems Thinking: Mapping the Product Ecosystem, Not Just the Screen",
+      "category": "Human-Centered Design",
+      "subcategory": "Design Process",
+      "tags": [
+        "service-design",
+        "stakeholders",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "A single screen is a node in a system. That system includes: - Other users — The product may have multiple user types with competing needs (buyer/seller, patient/provider, student/teacher) - Backstage operations — The human and automated processes that fulfill what the…",
+      "file": "human-centered-design/UX-374-systems-thinking-mapping-the-product-ecosystem.md"
+    },
+    {
+      "id": "UX-375",
+      "title": "Three Types of Research: Generative, Evaluative, and Validating",
+      "category": "Human-Centered Design",
+      "subcategory": "Research Methods",
+      "tags": [
+        "user-research"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Generative Research (also: exploratory, foundational, discovery) - Question: What are users' needs, goals, behaviors, and contexts? What problems are worth solving? - When: Before design begins. Before the problem is defined.",
+      "file": "human-centered-design/UX-375-three-types-of-research-generative-evaluative-and-validating.md"
+    }
+  ]
+}

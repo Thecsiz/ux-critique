@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "category_slug": "gamification",
+  "category": "Gamification",
+  "description": "Points, rewards, streaks, progress, competition, incentives, and game mechanics.",
+  "count": 28,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-275",
+      "title": "Achievement Badge Design: Meaningful Milestones vs. Participation Trophies",
+      "category": "Gamification",
+      "subcategory": "Rewards & Recognition",
+      "tags": [
+        "rewards",
+        "motivation"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Yu-kai Chou's Octalysis framework identifies \"Accomplishment\" as one of the eight core human drives. Badges tap into this drive — but only when they represent genuine effort or achievement. Participation trophies undermine this by training users to expect rewards for zero effort.",
+      "file": "gamification/UX-275-achievement-badge-design-meaningful-milestones-vs.md"
+    },
+    {
+      "id": "UX-276",
+      "title": "Autonomy Design: Branching Paths and Meaningful Choices",
+      "category": "Gamification",
+      "subcategory": "Motivation & Psychology",
+      "tags": [
+        "self-determination",
+        "choice-architecture",
+        "forms",
+        "engagement"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "When users feel they have agency over their path through a product, engagement increases. This is different from simply having options: choice architecture must ensure that the choices are understood, that each path has distinct value, and that the choice aligns with user goals.",
+      "file": "gamification/UX-276-autonomy-design-branching-paths-and-meaningful-choices.md"
+    },
+    {
+      "id": "UX-277",
+      "title": "Bartle Player Types: Design for Achievers, Explorers, Socializers, and Competitors",
+      "category": "Gamification",
+      "subcategory": "Motivation & Psychology",
+      "tags": [
+        "gamification"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Most gamification is designed for one type of user: the Achiever who wants points and badges. But a product's user base contains multiple motivational profiles. Designing features that serve each type increases the breadth of engagement.",
+      "file": "gamification/UX-277-bartle-player-types-design-for-achievers-explorers.md"
+    },
+    {
+      "id": "UX-278",
+      "title": "Beyond PBL: Design for Intrinsic Motivation, Not Just Points and Badges",
+      "category": "Gamification",
+      "subcategory": "Motivation & Psychology",
+      "tags": [
+        "motivation",
+        "gamification",
+        "engagement",
+        "nudge"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "B.F. Skinner's operant conditioning research shows that external rewards (points, badges) can temporarily increase a target behavior.",
+      "file": "gamification/UX-278-beyond-pbl-design-for-intrinsic-motivation-not-just-points.md"
+    },
+    {
+      "id": "UX-279",
+      "title": "Epic Meaning and Calling: Connecting Features to Purpose",
+      "category": "Gamification",
+      "subcategory": "Motivation & Psychology",
+      "tags": [
+        "motivation"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Most software communicates features. The best software communicates purpose. When a user understands not just what a feature does but why it matters — the larger mission it serves — they develop a deeper connection with the product.",
+      "file": "gamification/UX-279-epic-meaning-and-calling-connecting-features-to-purpose.md"
+    },
+    {
+      "id": "UX-280",
+      "title": "Ethical Gamification vs. Dark Patterns: Design for Mutual Benefit",
+      "category": "Gamification",
+      "subcategory": "Ethics & Frameworks",
+      "tags": [
+        "ethics",
+        "dark-patterns",
+        "gamification",
+        "trust"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Ethical gamification aligns user motivation with genuine user benefit: - Streak mechanics that reinforce valuable habits (exercise, language learning) - Progress bars that visualize real skill growth - Leaderboards that motivate healthy competition among consenting participants…",
+      "file": "gamification/UX-280-ethical-gamification-vs-dark-patterns-design-for-mutual.md"
+    },
+    {
+      "id": "UX-281",
+      "title": "Experience Points and Level Systems for Mastery Progression",
+      "category": "Gamification",
+      "subcategory": "Progression Systems",
+      "tags": [
+        "rewards",
+        "progress-indicator",
+        "self-determination"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Level systems tap into two powerful motivational mechanisms: the progress principle (meaningful progress in meaningful work is the strongest daily motivator) and competence (one of SDT's three core needs).",
+      "file": "gamification/UX-281-experience-points-and-level-systems-for-mastery-progression.md"
+    },
+    {
+      "id": "UX-282",
+      "title": "Flow State Design: Calibrating Challenge to Skill Level",
+      "category": "Gamification",
+      "subcategory": "Motivation & Psychology",
+      "tags": [
+        "engagement"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Flow is characterized by: - Complete concentration on the task - Loss of self-consciousness - Distorted sense of time - Intrinsic reward from the activity itself",
+      "file": "gamification/UX-282-flow-state-design-calibrating-challenge-to-skill-level.md"
+    },
+    {
+      "id": "UX-283",
+      "title": "Investment Mechanics: Building Switching Costs Through Value Accumulation",
+      "category": "Gamification",
+      "subcategory": "Retention Mechanics",
+      "tags": [
+        "endowment-effect",
+        "engagement"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Investment mechanics create value accumulation that compounds over time. The longer a user engages, the more the product knows about them, the more they've configured it, and the more they'd lose by migrating to a competitor.",
+      "file": "gamification/UX-283-investment-mechanics-building-switching-costs-through-value.md"
+    },
+    {
+      "id": "UX-284",
+      "title": "Loss Aversion Engineering: Protecting Progress and Investment",
+      "category": "Gamification",
+      "subcategory": "Retention Mechanics",
+      "tags": [
+        "loss-aversion",
+        "engagement",
+        "habit-formation",
+        "progress-indicator",
+        "dual-process-theory"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Loss aversion in products manifests as: - Streak mechanics — \"You'll lose your 30-day streak if you don't complete today's lesson\" - Progress bars — Partially completed progress creates an impetus to complete (\"almost done!\") - Investment protection — \"Your work will be lost if…",
+      "file": "gamification/UX-284-loss-aversion-engineering-protecting-progress-and-investment.md"
+    },
+    {
+      "id": "UX-285",
+      "title": "Narrative and Hero's Journey in Product UX",
+      "category": "Gamification",
+      "subcategory": "Narrative Design",
+      "tags": [
+        "storytelling",
+        "onboarding",
+        "engagement"
+      ],
+      "practicality": 2,
+      "verifiability": "felt",
+      "mechanism": "The Hero's Journey structure: 1. Ordinary World — User's current state before the product 2. Call to Adventure — Product's value proposition, the promise of transformation 3. Crossing the Threshold — Onboarding, commitment to the journey 4.",
+      "file": "gamification/UX-285-narrative-and-heros-journey-in-product-ux.md"
+    },
+    {
+      "id": "UX-286",
+      "title": "Octalysis Human-Focused Design: Map All 8 Core Drives",
+      "category": "Gamification",
+      "subcategory": "Ethics & Frameworks",
+      "tags": [
+        "gamification"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Epic Meaning & Calling — Belief in a higher purpose. \"I'm part of something bigger.\" (Wikipedia, open source) 2. Development & Accomplishment — Progress, skill-building, achievement. (Badges, XP, levels) 3.",
+      "file": "gamification/UX-286-octalysis-human-focused-design-map-all-8-core-drives.md"
+    },
+    {
+      "id": "UX-287",
+      "title": "Onboarding as Game Level: Early Win-States and Step-by-Step Tutorials",
+      "category": "Gamification",
+      "subcategory": "Onboarding & Discovery",
+      "tags": [
+        "onboarding",
+        "product-tour",
+        "activation",
+        "gamification"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "The \"aha moment\" — the point where a user first experiences the product's core value — is the most critical milestone in onboarding. Products that delay this moment (through long forms, lengthy tours, or feature overload) have high abandonment.",
+      "file": "gamification/UX-287-onboarding-as-game-level-early-win-states-and-step-by-step.md"
+    },
+    {
+      "id": "UX-288",
+      "title": "Ownership and Possession: Customization as Engagement Mechanic",
+      "category": "Gamification",
+      "subcategory": "Motivation & Psychology",
+      "tags": [
+        "endowment-effect",
+        "customization"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Products that allow meaningful customization create: - Identity expression — The product becomes an extension of the user's identity - Switching cost — A customized, personalized product is harder to leave than a generic one - Engagement depth — Customization drives exploration…",
+      "file": "gamification/UX-288-ownership-and-possession-customization-as-engagement.md"
+    },
+    {
+      "id": "UX-289",
+      "title": "Personalized Challenges and Adaptive Difficulty for Sustained Engagement",
+      "category": "Gamification",
+      "subcategory": "Progression Systems",
+      "tags": [
+        "customization",
+        "engagement"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Personalized challenges serve two functions: 1. Sustain engagement by matching challenge to skill (flow zone) 2. Drive growth by presenting challenges just beyond the user's current capability",
+      "file": "gamification/UX-289-personalized-challenges-and-adaptive-difficulty-for.md"
+    },
+    {
+      "id": "UX-290",
+      "title": "Progress Visualization with the Zeigarnik Effect",
+      "category": "Gamification",
+      "subcategory": "Progression Systems",
+      "tags": [
+        "progress-indicator",
+        "zeigarnik-effect",
+        "motivation"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Progress bars are one of the most effective engagement mechanics in product design because they combine two effects: 1. Zeigarnik Effect — Incomplete tasks create persistent cognitive tension 2. Goal gradient effect — Motivation increases as the goal approaches",
+      "file": "gamification/UX-290-progress-visualization-with-the-zeigarnik-effect.md"
+    },
+    {
+      "id": "UX-291",
+      "title": "Quest and Mission Design: Daily Tasks and Objective Systems",
+      "category": "Gamification",
+      "subcategory": "Progression Systems",
+      "tags": [
+        "gamification",
+        "engagement"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Quest systems solve a common product problem: users who are activated but not deeply engaged. The user knows the product exists, has used it a few times, but hasn't built a habit.",
+      "file": "gamification/UX-291-quest-and-mission-design-daily-tasks-and-objective-systems.md"
+    },
+    {
+      "id": "UX-292",
+      "title": "Scarcity and Impatience: Creating Urgency Through Rarity Design",
+      "category": "Gamification",
+      "subcategory": "Retention Mechanics",
+      "tags": [
+        "scarcity"
+      ],
+      "practicality": 2,
+      "verifiability": "felt",
+      "mechanism": "Scarcity mechanics create urgency that motivates action. Examples: - Limited-time offers — \"Sale ends in 4:23:15\" - Invite-only access — Exclusivity of early access (Clubhouse, early Gmail) - Exclusive rewards — Badges or items only available during a specific event window -…",
+      "file": "gamification/UX-292-scarcity-and-impatience-creating-urgency-through-rarity.md"
+    },
+    {
+      "id": "UX-293",
+      "title": "Self-Determination Theory: Design for Autonomy, Competence, and Relatedness",
+      "category": "Gamification",
+      "subcategory": "Motivation & Psychology",
+      "tags": [
+        "self-determination",
+        "motivation"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Autonomy — The sense that one is the author of one's own actions. People need to feel that their choices are self-directed, not coerced. In products: giving users real choices, customization, and the freedom to use the product on their terms.",
+      "file": "gamification/UX-293-self-determination-theory-design-for-autonomy-competence.md"
+    },
+    {
+      "id": "UX-294",
+      "title": "Skill Trees and Mastery Paths in SaaS Feature Adoption",
+      "category": "Gamification",
+      "subcategory": "Progression Systems",
+      "tags": [
+        "gamification",
+        "self-determination",
+        "activation",
+        "progress-indicator",
+        "enterprise"
+      ],
+      "practicality": 2,
+      "verifiability": "mixed",
+      "mechanism": "Most SaaS products have deep feature sets that users never fully discover. Traditional feature discovery (tooltips, documentation) is passive.",
+      "file": "gamification/UX-294-skill-trees-and-mastery-paths-in-saas-feature-adoption.md"
+    },
+    {
+      "id": "UX-295",
+      "title": "Social Competition Architecture: Leaderboards That Motivate Without Demoralizing",
+      "category": "Gamification",
+      "subcategory": "Social Mechanics",
+      "tags": [
+        "gamification",
+        "social-proof",
+        "motivation"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Leaderboards work because they activate social comparison — a fundamental human drive. But the comparison must be meaningful and achievable. Comparing a new user to a power user with two years of activity is neither meaningful nor achievable.",
+      "file": "gamification/UX-295-social-competition-architecture-leaderboards-that-motivate.md"
+    },
+    {
+      "id": "UX-296",
+      "title": "Social Proof and Relatedness: Connecting Users to Community",
+      "category": "Gamification",
+      "subcategory": "Social Mechanics",
+      "tags": [
+        "social-proof",
+        "self-determination",
+        "enterprise"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Social proof in products: - Activity feeds — \"Sarah just published a report,\" \"Your team completed 15 documents this week\" - \"X users did this today\" — \"12,400 people completed this lesson today\" - Community highlights — Featured user work, top community contributors - Peer…",
+      "file": "gamification/UX-296-social-proof-and-relatedness-connecting-users-to-community.md"
+    },
+    {
+      "id": "UX-297",
+      "title": "Streak Mechanics and Loss Aversion for Daily Retention",
+      "category": "Gamification",
+      "subcategory": "Retention Mechanics",
+      "tags": [
+        "habit-formation",
+        "loss-aversion"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "A streak makes consistent behavior visible and emotionally salient. A 30-day streak represents 30 consecutive days of effort — a real investment. The loss aversion mechanic kicks in: losing it would mean losing everything represented by that number.",
+      "file": "gamification/UX-297-streak-mechanics-and-loss-aversion-for-daily-retention.md"
+    },
+    {
+      "id": "UX-298",
+      "title": "Team Challenges and Cooperative Goals for Social Cohesion",
+      "category": "Gamification",
+      "subcategory": "Social Mechanics",
+      "tags": [
+        "gamification",
+        "collaboration"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Team challenges are particularly effective in B2B and productivity products where the unit of value is often the team, not the individual. When the team succeeds together, the social bond to the product strengthens for all members.",
+      "file": "gamification/UX-298-team-challenges-and-cooperative-goals-for-social-cohesion.md"
+    },
+    {
+      "id": "UX-299",
+      "title": "The Habit Loop: Design Cue-Routine-Reward Cycles for Daily Active Use",
+      "category": "Gamification",
+      "subcategory": "Retention Mechanics",
+      "tags": [
+        "habit-formation",
+        "engagement",
+        "nudge"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "The Habit Loop: 1. Cue (Trigger) — An internal or external signal that initiates the behavior - External: push notification, email, time of day - Internal: emotional state, thought, need (\"I want to remember this\") 2. Routine — The behavior itself; using the product 3.",
+      "file": "gamification/UX-299-the-habit-loop-design-cue-routine-reward-cycles-for-daily.md"
+    },
+    {
+      "id": "UX-300",
+      "title": "Tiered Reward Systems and Loyalty Progression",
+      "category": "Gamification",
+      "subcategory": "Progression Systems",
+      "tags": [
+        "rewards",
+        "progress-indicator",
+        "engagement"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Tiered systems work because they combine multiple motivational drives: - Accomplishment (reaching the next tier) - Status (visible tier label) - Tangible benefits (real rewards at each tier) - Loss aversion (risk of dropping a tier if usage decreases) - Goal gradient (motivation…",
+      "file": "gamification/UX-300-tiered-reward-systems-and-loyalty-progression.md"
+    },
+    {
+      "id": "UX-301",
+      "title": "Unpredictability and Curiosity: Discovery Features and Easter Eggs",
+      "category": "Gamification",
+      "subcategory": "Onboarding & Discovery",
+      "tags": [
+        "variable-rewards",
+        "discoverability"
+      ],
+      "practicality": 2,
+      "verifiability": "felt",
+      "mechanism": "Curiosity and unpredictability keep users exploring. When users know exactly what they'll get from every interaction, the product becomes predictable and eventually boring.",
+      "file": "gamification/UX-301-unpredictability-and-curiosity-discovery-features-and.md"
+    },
+    {
+      "id": "UX-302",
+      "title": "Variable Reward Schedules: The Hook Model's Variable Reward Phase",
+      "category": "Gamification",
+      "subcategory": "Retention Mechanics",
+      "tags": [
+        "variable-rewards",
+        "habit-formation"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Fixed rewards (every action produces the same reward) become predictable and lose motivational force quickly.",
+      "file": "gamification/UX-302-variable-reward-schedules-the-hook-models-variable-reward.md"
+    }
+  ]
+}

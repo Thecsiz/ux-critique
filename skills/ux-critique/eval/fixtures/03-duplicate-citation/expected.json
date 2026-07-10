@@ -1,0 +1,11 @@
+{
+  "description": "Step 3.9 violation: the same UX-127 is cited on two different Issue cards. The runner must flag the duplicate even though the ID is valid and the count line is internally consistent.",
+  "issue_count": 2,
+  "cited_ids": ["UX-127"],
+  "invalid_ids": [],
+  "duplicate_citation_ids": ["UX-127"],
+  "validator_resolved_claim": 1,
+  "validator_claim_matches_reality": true,
+  "validator_copy_honest": true,
+  "grade": "Mixed"
+}

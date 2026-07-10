@@ -1,0 +1,972 @@
+{
+  "version": "1.0.0",
+  "description": "Source of truth for entry relationships. Maintained by hand; entry frontmatter is derived from this file via sync-relationships.js.",
+  "relationship_types": {
+    "complements": "Different angle on the same problem (bidirectional)",
+    "deepens": "More specific application of a general principle (directional: from → to is more specific)",
+    "contradicts": "Principles in tension — applying one may conflict with the other (bidirectional)",
+    "implements": "Concrete UI pattern that applies a theoretical principle (directional: from implements to)"
+  },
+  "relationships": [
+    {
+      "from": "UX-052",
+      "to": "UX-150",
+      "type": "complements",
+      "note": "Same principle (Aesthetic-Usability Effect) — UX-052 covers perceived quality, UX-150 covers perceived usability"
+    },
+    {
+      "from": "UX-132",
+      "to": "UX-150",
+      "type": "deepens",
+      "note": "UX-132 narrows aesthetic-usability to first-impression trust specifically"
+    },
+    {
+      "from": "UX-132",
+      "to": "UX-052",
+      "type": "deepens",
+      "note": "UX-132 applies aesthetic-usability specifically to initial trust formation"
+    },
+    {
+      "from": "UX-064",
+      "to": "UX-284",
+      "type": "complements",
+      "note": "Both apply loss aversion — UX-064 for upgrades/warnings, UX-284 for protecting user progress/investment"
+    },
+    {
+      "from": "UX-064",
+      "to": "UX-297",
+      "type": "complements",
+      "note": "Both leverage loss aversion — UX-064 for upgrade framing, UX-297 for streak-based retention"
+    },
+    {
+      "from": "UX-080",
+      "to": "UX-290",
+      "type": "complements",
+      "note": "Both apply Zeigarnik Effect — UX-080 for re-engagement, UX-290 for progress visualization in gamification"
+    },
+    {
+      "from": "UX-535",
+      "to": "UX-080",
+      "type": "implements",
+      "note": "UX-535 implements Zeigarnik as concrete workflow pattern (persist drafts/incomplete tasks)"
+    },
+    {
+      "from": "UX-290",
+      "to": "UX-535",
+      "type": "complements",
+      "note": "Both implement Zeigarnik Effect — UX-290 via gamified progress bars, UX-535 via draft persistence"
+    },
+    {
+      "from": "UX-061",
+      "to": "UX-119",
+      "type": "complements",
+      "note": "Same principle (Goal-Gradient Effect) — UX-061 in behavioral psychology, UX-119 in cognitive psychology"
+    },
+    {
+      "from": "UX-290",
+      "to": "UX-119",
+      "type": "implements",
+      "note": "UX-290 implements Goal-Gradient via progress bar visualization patterns"
+    },
+    {
+      "from": "UX-062",
+      "to": "UX-098",
+      "type": "complements",
+      "note": "Same principle (Hick's Law) — UX-062 focuses on decision fatigue, UX-098 on minimizing choice points"
+    },
+    {
+      "from": "UX-066",
+      "to": "UX-113",
+      "type": "complements",
+      "note": "Same principle (choice overload/paradox of choice) — UX-066 on curated paths, UX-113 on limiting visible options"
+    },
+    {
+      "from": "UX-066",
+      "to": "UX-098",
+      "type": "complements",
+      "note": "Both address reducing choices — Paradox of Choice and Hick's Law are complementary frameworks"
+    },
+    {
+      "from": "UX-155",
+      "to": "UX-361",
+      "type": "complements",
+      "note": "Same method (Contextual Inquiry) — UX-155 in design process, UX-361 in human-centered design"
+    },
+    {
+      "from": "UX-121",
+      "to": "UX-338",
+      "type": "complements",
+      "note": "Same principle (Law of Pragnanz) — UX-121 in cognitive psychology, UX-338 in gestalt principles"
+    },
+    {
+      "from": "UX-337",
+      "to": "UX-338",
+      "type": "deepens",
+      "note": "UX-337 applies Law of Pragnanz specifically to icon design"
+    },
+    {
+      "from": "UX-337",
+      "to": "UX-121",
+      "type": "implements",
+      "note": "UX-337 implements Pragnanz as concrete icon design guidelines"
+    },
+    {
+      "from": "UX-105",
+      "to": "UX-127",
+      "type": "complements",
+      "note": "Same heuristic (Recognition over Recall) — UX-105 in cognitive load, UX-127 in cognitive psychology"
+    },
+    {
+      "from": "UX-122",
+      "to": "UX-128",
+      "type": "contradicts",
+      "note": "UX-122 says 6-7 chunks (Miller), UX-128 says 4 chunks (Cowan) — competing models of working memory limits"
+    },
+    {
+      "from": "UX-085",
+      "to": "UX-244",
+      "type": "complements",
+      "note": "Same principle (Change Blindness) — UX-085 in cognitive load, UX-244 in feedback/error handling"
+    },
+    {
+      "from": "UX-084",
+      "to": "UX-474",
+      "type": "complements",
+      "note": "Same principle (Banner Blindness) — UX-084 in cognitive load, UX-474 in reading psychology"
+    },
+    {
+      "from": "UX-104",
+      "to": "UX-387",
+      "type": "complements",
+      "note": "Same principle (Progressive Disclosure) — UX-104 general cognitive pattern, UX-387 for complex feature sets"
+    },
+    {
+      "from": "UX-417",
+      "to": "UX-104",
+      "type": "implements",
+      "note": "UX-417 implements progressive disclosure as a concrete UI heuristic pattern"
+    },
+    {
+      "from": "UX-387",
+      "to": "UX-417",
+      "type": "complements",
+      "note": "Both are progressive disclosure implementation guides — UX-387 for complex features, UX-417 as heuristic"
+    },
+    {
+      "from": "UX-120",
+      "to": "UX-342",
+      "type": "complements",
+      "note": "Same principle (familiarity/conventions) — Jakob's Law and past-experience principle in convention-based design"
+    },
+    {
+      "from": "UX-120",
+      "to": "UX-181",
+      "type": "complements",
+      "note": "Jakob's Law and Consistency & Standards both argue for leveraging familiar patterns"
+    },
+    {
+      "from": "UX-106",
+      "to": "UX-120",
+      "type": "complements",
+      "note": "Schema Exploitation and Jakob's Law both leverage existing mental models to reduce learning"
+    },
+    {
+      "from": "UX-112",
+      "to": "UX-125",
+      "type": "complements",
+      "note": "Both address building mental models through consistency — UX-112 via pattern reuse, UX-125 via UI consistency"
+    },
+    {
+      "from": "UX-031",
+      "to": "UX-039",
+      "type": "complements",
+      "note": "Decision framework for virtual scrolling (UX-031) paired with implementation guide (UX-039)"
+    },
+    {
+      "from": "UX-030",
+      "to": "UX-031",
+      "type": "complements",
+      "note": "Both are decision frameworks for data loading — pagination vs scroll (UX-030) and pagination vs virtual scroll (UX-031)"
+    },
+    {
+      "from": "UX-032",
+      "to": "UX-213",
+      "type": "complements",
+      "note": "Both address visual density control — UX-032 for table rows, UX-213 at application level"
+    },
+    {
+      "from": "UX-032",
+      "to": "UX-037",
+      "type": "complements",
+      "note": "Both define density systems — UX-032 row density controls, UX-037 three-level density system"
+    },
+    {
+      "from": "UX-043",
+      "to": "UX-045",
+      "type": "complements",
+      "note": "Both address keyboard accessibility — UX-043 for all interactive elements, UX-045 specifically for drag-and-drop"
+    },
+    {
+      "from": "UX-043",
+      "to": "UX-051",
+      "type": "complements",
+      "note": "Keyboard accessibility (UX-043) requires visible focus indicators (UX-051) to be useful"
+    },
+    {
+      "from": "UX-044",
+      "to": "UX-046",
+      "type": "complements",
+      "note": "Tab focus management (UX-044) and modal focus trapping (UX-046) are related keyboard navigation patterns"
+    },
+    {
+      "from": "UX-047",
+      "to": "UX-050",
+      "type": "complements",
+      "note": "Alt text (UX-047) and semantic HTML/ARIA (UX-050) both serve screen reader accessibility"
+    },
+    {
+      "from": "UX-047",
+      "to": "UX-042",
+      "type": "deepens",
+      "note": "UX-047 deepens data viz accessibility (UX-042) with specific alt text guidance"
+    },
+    {
+      "from": "UX-049",
+      "to": "UX-042",
+      "type": "deepens",
+      "note": "UX-049 (never rely on color alone) deepens UX-042 (data viz accessibility) for color encoding"
+    },
+    {
+      "from": "UX-040",
+      "to": "UX-479",
+      "type": "complements",
+      "note": "Both address contrast/readability — UX-040 WCAG contrast ratios, UX-479 dark vs light mode defaults"
+    },
+    {
+      "from": "UX-054",
+      "to": "UX-276",
+      "type": "complements",
+      "note": "Same principle (autonomy/self-determination) — UX-054 as engagement driver, UX-276 via branching paths"
+    },
+    {
+      "from": "UX-079",
+      "to": "UX-288",
+      "type": "complements",
+      "note": "Same principle (Endowment Effect) — UX-079 in onboarding, UX-288 as gamification mechanic"
+    },
+    {
+      "from": "UX-075",
+      "to": "UX-129",
+      "type": "complements",
+      "note": "Both leverage social influence — UX-075 social norms for behavior change, UX-129 social proof for feature adoption"
+    },
+    {
+      "from": "UX-075",
+      "to": "UX-076",
+      "type": "complements",
+      "note": "Both use social influence — UX-075 dynamic norms, UX-076 concrete social proof patterns (reviews, counters)"
+    },
+    {
+      "from": "UX-086",
+      "to": "UX-114",
+      "type": "complements",
+      "note": "Both address chunking — UX-086 theory of grouping info, UX-114 visual implementation of chunks"
+    },
+    {
+      "from": "UX-086",
+      "to": "UX-475",
+      "type": "complements",
+      "note": "Both address chunking — UX-086 cognitive theory, UX-475 reading-psychology application"
+    },
+    {
+      "from": "UX-128",
+      "to": "UX-475",
+      "type": "complements",
+      "note": "Both apply chunking — UX-128 working memory limits, UX-475 chunking for scannable reading"
+    },
+    {
+      "from": "UX-326",
+      "to": "UX-086",
+      "type": "implements",
+      "note": "UX-326 implements chunking theory as form field grouping via proximity"
+    },
+    {
+      "from": "UX-263",
+      "to": "UX-086",
+      "type": "implements",
+      "note": "UX-263 implements chunking by grouping form fields with section headings"
+    },
+    {
+      "from": "UX-111",
+      "to": "UX-107",
+      "type": "complements",
+      "note": "Both address selective attention — UX-111 design for salience, UX-107 create one clear focal point"
+    },
+    {
+      "from": "UX-111",
+      "to": "UX-430",
+      "type": "complements",
+      "note": "Both address visual salience — UX-111 attention theory, UX-430 practical visual hierarchy guidance"
+    },
+    {
+      "from": "UX-109",
+      "to": "UX-430",
+      "type": "complements",
+      "note": "Visual hierarchy as cognitive load tool (UX-109) and making important info salient (UX-430)"
+    },
+    {
+      "from": "UX-082",
+      "to": "UX-473",
+      "type": "complements",
+      "note": "Both address attention management — UX-082 attention residue in multi-panel UIs, UX-473 minimizing competing stimuli"
+    },
+    {
+      "from": "UX-082",
+      "to": "UX-126",
+      "type": "complements",
+      "note": "Both argue against multitasking — UX-082 attention residue from context switching, UX-126 minimize interruptions"
+    },
+    {
+      "from": "UX-099",
+      "to": "UX-474",
+      "type": "complements",
+      "note": "Both address missed content — UX-099 inattentional blindness, UX-474 banner blindness"
+    },
+    {
+      "from": "UX-088",
+      "to": "UX-099",
+      "type": "complements",
+      "note": "Both address attention failures — cognitive tunneling (UX-088) and inattentional blindness (UX-099)"
+    },
+    {
+      "from": "UX-116",
+      "to": "UX-313",
+      "type": "complements",
+      "note": "Same Gestalt principle (Common Region) — UX-116 cognitive theory, UX-313 as enclosure design pattern"
+    },
+    {
+      "from": "UX-312",
+      "to": "UX-116",
+      "type": "implements",
+      "note": "UX-312 implements Common Region specifically for dashboard KPI containers"
+    },
+    {
+      "from": "UX-312",
+      "to": "UX-352",
+      "type": "complements",
+      "note": "Both use enclosure for dashboard hierarchy — UX-312 for KPI containers, UX-352 selective enclosure"
+    },
+    {
+      "from": "UX-117",
+      "to": "UX-351",
+      "type": "complements",
+      "note": "Same Gestalt principle (Similarity) — UX-117 for interactive affordance, UX-351 for encoding function via visual attributes"
+    },
+    {
+      "from": "UX-348",
+      "to": "UX-351",
+      "type": "contradicts",
+      "note": "UX-348 shows what happens when similarity is violated (anti-pattern), UX-351 shows correct application"
+    },
+    {
+      "from": "UX-332",
+      "to": "UX-351",
+      "type": "contradicts",
+      "note": "UX-332 shows similarity exploited as dark pattern — tension with UX-351's positive application"
+    },
+    {
+      "from": "UX-339",
+      "to": "UX-117",
+      "type": "deepens",
+      "note": "UX-339 deepens similarity for accessible affordances using multiple encoding cues"
+    },
+    {
+      "from": "UX-308",
+      "to": "UX-311",
+      "type": "deepens",
+      "note": "UX-308 applies Common Fate specifically to animated data visualization"
+    },
+    {
+      "from": "UX-309",
+      "to": "UX-311",
+      "type": "deepens",
+      "note": "UX-309 applies Common Fate specifically to drag-and-drop interfaces"
+    },
+    {
+      "from": "UX-310",
+      "to": "UX-311",
+      "type": "deepens",
+      "note": "UX-310 applies Common Fate specifically to dropdown/accordion animations"
+    },
+    {
+      "from": "UX-305",
+      "to": "UX-307",
+      "type": "complements",
+      "note": "Both apply Closure — UX-305 in icon/logo design, UX-307 in form design to reduce visual noise"
+    },
+    {
+      "from": "UX-306",
+      "to": "UX-307",
+      "type": "complements",
+      "note": "Both apply Closure to reduce visual noise — UX-306 in charts, UX-307 in forms"
+    },
+    {
+      "from": "UX-328",
+      "to": "UX-331",
+      "type": "deepens",
+      "note": "UX-328 is a specific combination (proximity+similarity+common region for forms) of the general combined approach in UX-331"
+    },
+    {
+      "from": "UX-327",
+      "to": "UX-331",
+      "type": "deepens",
+      "note": "UX-327 is a specific combination (figure-ground+continuation for sidebars) of the general combined approach in UX-331"
+    },
+    {
+      "from": "UX-329",
+      "to": "UX-331",
+      "type": "deepens",
+      "note": "UX-329 is a specific combination (similarity+common fate for dashboards) of the general combined approach in UX-331"
+    },
+    {
+      "from": "UX-330",
+      "to": "UX-331",
+      "type": "complements",
+      "note": "Multistability (ambiguity, UX-330) is the failure mode that combined principles (UX-331) prevent"
+    },
+    {
+      "from": "UX-333",
+      "to": "UX-331",
+      "type": "deepens",
+      "note": "UX-333 applies combined gestalt principles specifically for blind/low-vision accessibility"
+    },
+    {
+      "from": "UX-334",
+      "to": "UX-331",
+      "type": "deepens",
+      "note": "UX-334 applies combined gestalt principles specifically to data visualization accessibility"
+    },
+    {
+      "from": "UX-345",
+      "to": "UX-432",
+      "type": "complements",
+      "note": "Both address proximity as grouping — UX-345 consistent spatial density, UX-432 foundational gestalt proximity"
+    },
+    {
+      "from": "UX-253",
+      "to": "UX-345",
+      "type": "implements",
+      "note": "UX-253 implements proximity principle by placing error messages next to their source fields"
+    },
+    {
+      "from": "UX-304",
+      "to": "UX-345",
+      "type": "contradicts",
+      "note": "UX-304 (buried CTA anti-pattern) shows the consequence of violating proximity principles in UX-345"
+    },
+    {
+      "from": "UX-343",
+      "to": "UX-345",
+      "type": "contradicts",
+      "note": "UX-343 (USPS form misalignment anti-pattern) shows proximity violation, UX-345 shows correct application"
+    },
+    {
+      "from": "UX-403",
+      "to": "UX-345",
+      "type": "complements",
+      "note": "Fitts's Law (UX-403) and Proximity (UX-345) both consider spatial relationships for interaction"
+    },
+    {
+      "from": "UX-114",
+      "to": "UX-483",
+      "type": "complements",
+      "note": "Both address visual grouping — UX-114 chunking into groups, UX-483 gestalt grouping/separation"
+    },
+    {
+      "from": "UX-318",
+      "to": "UX-340",
+      "type": "complements",
+      "note": "Both address figure-ground in dark contexts — UX-318 dark mode inversion, UX-340 neumorphism contrast failure"
+    },
+    {
+      "from": "UX-322",
+      "to": "UX-325",
+      "type": "complements",
+      "note": "Both address figure-ground focal points — UX-322 via disambiguation, UX-325 establishing clear focal layers"
+    },
+    {
+      "from": "UX-193",
+      "to": "UX-318",
+      "type": "complements",
+      "note": "Both address dark mode design — UX-193 practical guidance (dark gray not black), UX-318 figure-ground inversion theory"
+    },
+    {
+      "from": "UX-191",
+      "to": "UX-438",
+      "type": "complements",
+      "note": "Both address contextual help — UX-191 general principle (over static docs), UX-438 tooltip implementation"
+    },
+    {
+      "from": "UX-191",
+      "to": "UX-442",
+      "type": "complements",
+      "note": "Both address contextual help — UX-191 design pattern, UX-442 Nielsen heuristic (help & documentation)"
+    },
+    {
+      "from": "UX-379",
+      "to": "UX-191",
+      "type": "implements",
+      "note": "UX-379 implements contextual help as auto-surfacing per-page help panel"
+    },
+    {
+      "from": "UX-384",
+      "to": "UX-442",
+      "type": "implements",
+      "note": "UX-384 implements help & documentation heuristic as in-app help hub pattern"
+    },
+    {
+      "from": "UX-136",
+      "to": "UX-484",
+      "type": "complements",
+      "note": "Both address label quality — UX-136 concise tab labels, UX-484 information scent in links/labels"
+    },
+    {
+      "from": "UX-382",
+      "to": "UX-484",
+      "type": "complements",
+      "note": "Both address navigation labels — UX-382 front-loading keywords, UX-484 information scent theory"
+    },
+    {
+      "from": "UX-376",
+      "to": "UX-383",
+      "type": "complements",
+      "note": "Both address orientation/wayfinding — UX-376 active state visibility, UX-383 maintaining orientation"
+    },
+    {
+      "from": "UX-378",
+      "to": "UX-383",
+      "type": "complements",
+      "note": "Both address wayfinding — UX-378 breadcrumbs for deep hierarchy, UX-383 orientation in complex apps"
+    },
+    {
+      "from": "UX-087",
+      "to": "UX-383",
+      "type": "complements",
+      "note": "Both address cognitive mapping/wayfinding — UX-087 theory, UX-383 practical orientation patterns"
+    },
+    {
+      "from": "UX-188",
+      "to": "UX-196",
+      "type": "implements",
+      "note": "UX-188 implements flexibility/efficiency heuristic (UX-196) as keyboard shortcut system"
+    },
+    {
+      "from": "UX-211",
+      "to": "UX-196",
+      "type": "complements",
+      "note": "Both address power user efficiency — UX-211 surfacing efficient methods, UX-196 the heuristic principle"
+    },
+    {
+      "from": "UX-225",
+      "to": "UX-232",
+      "type": "complements",
+      "note": "Both address RBAC UX — UX-225 graceful denial, UX-232 permission-aware navigation"
+    },
+    {
+      "from": "UX-238",
+      "to": "UX-225",
+      "type": "complements",
+      "note": "Both address RBAC — UX-238 interface adaptation, UX-225 graceful permission denial"
+    },
+    {
+      "from": "UX-017",
+      "to": "UX-238",
+      "type": "deepens",
+      "note": "UX-017 applies RBAC specifically to dashboard personalization"
+    },
+    {
+      "from": "UX-237",
+      "to": "UX-238",
+      "type": "complements",
+      "note": "Role hierarchy/inheritance (UX-237) and role-based UI adaptation (UX-238) are paired RBAC concerns"
+    },
+    {
+      "from": "UX-258",
+      "to": "UX-422",
+      "type": "implements",
+      "note": "UX-258 implements undo-enables-exploration (UX-422) as toast notification pattern"
+    },
+    {
+      "from": "UX-422",
+      "to": "UX-515",
+      "type": "complements",
+      "note": "Both advocate undo over confirmation — UX-422 for exploration, UX-515 as user control heuristic"
+    },
+    {
+      "from": "UX-258",
+      "to": "UX-515",
+      "type": "implements",
+      "note": "UX-258 implements user control/freedom (UX-515) as undo feedback toast"
+    },
+    {
+      "from": "UX-247",
+      "to": "UX-422",
+      "type": "complements",
+      "note": "Both address error recovery — UX-247 designing recovery paths, UX-422 undo as exploration enabler"
+    },
+    {
+      "from": "UX-145",
+      "to": "UX-257",
+      "type": "complements",
+      "note": "Both address success feedback — UX-145 toast notification pattern, UX-257 success state confirmation"
+    },
+    {
+      "from": "UX-145",
+      "to": "UX-258",
+      "type": "complements",
+      "note": "Both are toast notification patterns — UX-145 for confirmation, UX-258 for undo"
+    },
+    {
+      "from": "UX-299",
+      "to": "UX-359",
+      "type": "complements",
+      "note": "Same concept (Habit Loop) — UX-299 for daily retention, UX-359 for web product engagement"
+    },
+    {
+      "from": "UX-058",
+      "to": "UX-299",
+      "type": "complements",
+      "note": "Both address habit formation — UX-058 feedback loops/reinforcement, UX-299 cue-routine-reward cycles"
+    },
+    {
+      "from": "UX-067",
+      "to": "UX-415",
+      "type": "complements",
+      "note": "Same principle (Peak-End Rule) — UX-067 engineering memorable moments, UX-415 success/error states"
+    },
+    {
+      "from": "UX-176",
+      "to": "UX-368",
+      "type": "complements",
+      "note": "Both address IDEO's three-lens framework — UX-176 human-centered lenses, UX-368 DFV framework"
+    },
+    {
+      "from": "UX-149",
+      "to": "UX-367",
+      "type": "complements",
+      "note": "Same method (How Might We) — UX-149 problem framing, UX-367 structured ideation"
+    },
+    {
+      "from": "UX-162",
+      "to": "UX-363",
+      "type": "complements",
+      "note": "Both are design process frameworks — Double Diamond (UX-162) and IDEO's three spaces (UX-363)"
+    },
+    {
+      "from": "UX-171",
+      "to": "UX-372",
+      "type": "complements",
+      "note": "Both address prototyping — UX-171 fidelity matching, UX-372 rapid prototyping approach"
+    },
+    {
+      "from": "UX-364",
+      "to": "UX-415",
+      "type": "complements",
+      "note": "Both address emotional design — UX-364 for trust/safety/delight, UX-415 peak-end rule for key states"
+    },
+    {
+      "from": "UX-187",
+      "to": "UX-435",
+      "type": "complements",
+      "note": "Both address type scale — UX-187 design system token approach, UX-435 visual hierarchy approach"
+    },
+    {
+      "from": "UX-429",
+      "to": "UX-481",
+      "type": "complements",
+      "note": "Both address F-pattern scanning — UX-429 general scanning design, UX-481 left edge and first lines"
+    },
+    {
+      "from": "UX-429",
+      "to": "UX-501",
+      "type": "complements",
+      "note": "Both address scanning patterns — F-pattern (UX-429) and Z-pattern (UX-501) for different content types"
+    },
+    {
+      "from": "UX-013",
+      "to": "UX-481",
+      "type": "deepens",
+      "note": "UX-013 applies F-pattern and Z-pattern specifically to dashboard visual hierarchy"
+    },
+    {
+      "from": "UX-013",
+      "to": "UX-501",
+      "type": "deepens",
+      "note": "UX-013 applies Z-pattern specifically to dashboard layouts"
+    },
+    {
+      "from": "UX-008",
+      "to": "UX-013",
+      "type": "complements",
+      "note": "Both address dashboard layout — UX-008 information hierarchy, UX-013 scanning patterns"
+    },
+    {
+      "from": "UX-010",
+      "to": "UX-425",
+      "type": "complements",
+      "note": "Both address minimalism — UX-010 data-ink ratio for dashboards, UX-425 aesthetic/minimalist design heuristic"
+    },
+    {
+      "from": "UX-010",
+      "to": "UX-427",
+      "type": "complements",
+      "note": "Both address removing clutter — UX-010 data-ink ratio, UX-427 removing redundant elements"
+    },
+    {
+      "from": "UX-427",
+      "to": "UX-428",
+      "type": "complements",
+      "note": "Both address simplification — UX-427 remove redundant elements, UX-428 reduce without losing capability"
+    },
+    {
+      "from": "UX-003",
+      "to": "UX-011",
+      "type": "complements",
+      "note": "Both address data comparison — UX-003 time-series comparison mode, UX-011 delta indicators"
+    },
+    {
+      "from": "UX-217",
+      "to": "UX-410",
+      "type": "complements",
+      "note": "Both address bulk/batch operations — UX-217 bulk actions, UX-410 multi-select interaction patterns"
+    },
+    {
+      "from": "UX-033",
+      "to": "UX-217",
+      "type": "complements",
+      "note": "Both address batch actions — UX-033 in table context, UX-217 for power users generally"
+    },
+    {
+      "from": "UX-216",
+      "to": "UX-236",
+      "type": "complements",
+      "note": "Both address data export — UX-216 always-available CSV/Excel, UX-236 rich Excel with formatting"
+    },
+    {
+      "from": "UX-508",
+      "to": "UX-510",
+      "type": "complements",
+      "note": "Both address global search — UX-508 federated results, UX-510 persistent search across entities"
+    },
+    {
+      "from": "UX-078",
+      "to": "UX-091",
+      "type": "complements",
+      "note": "Both address System 1 design — UX-078 reducing cognitive load for intuitive UIs, UX-091 routing routine actions to System 1"
+    },
+    {
+      "from": "UX-093",
+      "to": "UX-078",
+      "type": "complements",
+      "note": "Both reduce cognitive load — UX-093 eliminating extraneous load, UX-078 System 1 design for intuition"
+    },
+    {
+      "from": "UX-110",
+      "to": "UX-500",
+      "type": "complements",
+      "note": "Both address working memory limits — UX-110 limiting active elements, UX-500 limiting cognitive demands"
+    },
+    {
+      "from": "UX-124",
+      "to": "UX-500",
+      "type": "complements",
+      "note": "UX-124 (offload to system automation) reduces cognitive demands addressed in UX-500"
+    },
+    {
+      "from": "UX-095",
+      "to": "UX-253",
+      "type": "complements",
+      "note": "Both argue for co-location — UX-095 co-locate labels with referents, UX-253 error messages near source fields"
+    },
+    {
+      "from": "UX-142",
+      "to": "UX-455",
+      "type": "complements",
+      "note": "Both address loading feedback — UX-142 progress bars (determinate/indeterminate), UX-455 spinners for short loads"
+    },
+    {
+      "from": "UX-005",
+      "to": "UX-209",
+      "type": "complements",
+      "note": "Both address persisting user preferences — UX-005 dashboard customization, UX-209 smart product memory"
+    },
+    {
+      "from": "UX-077",
+      "to": "UX-209",
+      "type": "complements",
+      "note": "Both address defaults — UX-077 strategic defaults via status quo bias, UX-209 persisting user configurations"
+    },
+    {
+      "from": "UX-203",
+      "to": "UX-206",
+      "type": "complements",
+      "note": "Both address split-pane layouts — UX-203 overlay vs inline modes, UX-206 resizable panes"
+    },
+    {
+      "from": "UX-023",
+      "to": "UX-025",
+      "type": "complements",
+      "note": "Both address table data alignment — UX-023 general alignment rules, UX-025 monospace for dense numerical display"
+    },
+    {
+      "from": "UX-156",
+      "to": "UX-174",
+      "type": "complements",
+      "note": "Both address content-first design — UX-156 cores and paths, UX-174 separating priority from layout"
+    },
+    {
+      "from": "UX-150",
+      "to": "UX-425",
+      "type": "complements",
+      "note": "Aesthetic-usability (UX-150) and aesthetic/minimalist design heuristic (UX-425) reinforce each other"
+    },
+    {
+      "from": "UX-159",
+      "to": "UX-094",
+      "type": "complements",
+      "note": "Both address expertise levels — UX-159 designing for perpetual intermediates, UX-094 adaptive UI for novice/expert"
+    },
+    {
+      "from": "UX-094",
+      "to": "UX-196",
+      "type": "complements",
+      "note": "Expertise reversal (UX-094) and flexibility/efficiency (UX-196) both address expert-vs-novice needs"
+    },
+    {
+      "from": "UX-068",
+      "to": "UX-108",
+      "type": "complements",
+      "note": "Both address temporal bias — UX-068 present bias in onboarding, UX-108 temporal discounting alignment"
+    },
+    {
+      "from": "UX-069",
+      "to": "UX-073",
+      "type": "complements",
+      "note": "Both leverage behavioral economics for conversion — UX-069 price anchoring/decoy, UX-073 scarcity/urgency"
+    },
+    {
+      "from": "UX-070",
+      "to": "UX-071",
+      "type": "complements",
+      "note": "Both address gradual user commitment — UX-070 multi-step onboarding, UX-071 progressive profiling"
+    },
+    {
+      "from": "UX-246",
+      "to": "UX-376",
+      "type": "complements",
+      "note": "Both address navigation feedback — UX-246 descriptive wizard button labels, UX-376 active state visibility"
+    },
+    {
+      "from": "UX-430",
+      "to": "UX-498",
+      "type": "complements",
+      "note": "Both address visual salience/hierarchy — UX-430 making important info salient, UX-498 size/weight/contrast"
+    },
+    {
+      "from": "UX-435",
+      "to": "UX-496",
+      "type": "complements",
+      "note": "Both address typography systems — UX-435 type scale hierarchy, UX-496 text alignment for readability"
+    },
+    {
+      "from": "UX-435",
+      "to": "UX-497",
+      "type": "complements",
+      "note": "Both address typography — UX-435 type scale, UX-497 font psychology and trust"
+    },
+    {
+      "from": "UX-158",
+      "to": "UX-160",
+      "type": "complements",
+      "note": "Both address IA as distinct discipline — UX-158 define IA first, UX-160 distinguish IA from interaction design"
+    },
+    {
+      "from": "UX-248",
+      "to": "UX-250",
+      "type": "complements",
+      "note": "Both address error messaging — UX-248 plain language with solutions, UX-250 error state with resolution guidance"
+    },
+    {
+      "from": "UX-249",
+      "to": "UX-248",
+      "type": "complements",
+      "note": "Both address error messaging — UX-249 severity categorization, UX-248 constructive language"
+    },
+    {
+      "from": "UX-255",
+      "to": "UX-245",
+      "type": "complements",
+      "note": "Both address confirmation for high-stakes actions — UX-255 opt-out confirmation, UX-245 destructive action dialogs"
+    },
+    {
+      "from": "UX-008",
+      "to": "UX-499",
+      "type": "complements",
+      "note": "Dashboard hierarchy (UX-008) relies on whitespace (UX-499) for cognitive breathing room"
+    },
+    {
+      "from": "UX-395",
+      "to": "UX-489",
+      "type": "complements",
+      "note": "Both address microcopy/CTA labels — UX-395 benefit-oriented labels, UX-489 small words driving behavior"
+    },
+    {
+      "from": "UX-102",
+      "to": "UX-257",
+      "type": "complements",
+      "note": "Both address closing feedback loops — UX-102 micro-interaction feedback, UX-257 success state confirmation"
+    },
+    {
+      "from": "UX-059",
+      "to": "UX-064",
+      "type": "complements",
+      "note": "Both address framing effects — UX-059 positive vs negative framing, UX-064 loss aversion framing"
+    },
+    {
+      "from": "UX-081",
+      "to": "UX-117",
+      "type": "complements",
+      "note": "Both address affordance — UX-081 making interactivity self-evident, UX-117 using similarity for interactive affordance"
+    },
+    {
+      "from": "UX-101",
+      "to": "UX-120",
+      "type": "complements",
+      "note": "Both address mental models — UX-101 bridging expectation gaps, UX-120 leveraging familiar patterns"
+    },
+    {
+      "from": "UX-344",
+      "to": "UX-345",
+      "type": "contradicts",
+      "note": "UX-344 shows proximity breaking at responsive breakpoints — tension with UX-345's consistent density"
+    },
+    {
+      "from": "UX-334",
+      "to": "UX-049",
+      "type": "complements",
+      "note": "Both address multi-dimensional encoding — UX-334 gestalt for data viz accessibility, UX-049 not relying on color alone"
+    },
+    {
+      "from": "UX-508",
+      "to": "UX-104",
+      "type": "implements",
+      "note": "UX-508 federated search implements progressive disclosure by showing results across entity types"
+    },
+    {
+      "from": "UX-026",
+      "to": "UX-027",
+      "type": "complements",
+      "note": "Both address expandable row details — UX-026 inline master-detail, UX-027 sidebar panel alternative"
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "schema_version": 1,
+  "entry_count": 606,
+  "category_count": 31,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "categories": [
+    {
+      "slug": "accessibility",
+      "category": "Accessibility",
+      "description": "Access needs, assistive technology, contrast, keyboard use, semantics, and inclusive interaction.",
+      "cues": [
+        "contrast",
+        "keyboard",
+        "screen reader",
+        "focus",
+        "target size",
+        "color alone",
+        "color vision",
+        "red green",
+        "accessible",
+        "icon and text"
+      ],
+      "count": 12,
+      "file": "accessibility.json"
+    },
+    {
+      "slug": "ai-ml-interface-patterns",
+      "category": "AI/ML Interface Patterns",
+      "description": "Generated, predicted, classified, recommended, or automated behavior and its calibration, control, and recovery.",
+      "cues": [
+        "ai",
+        "automation",
+        "prediction",
+        "recommendation",
+        "confidence",
+        "reliability",
+        "model",
+        "feedback impact"
+      ],
+      "count": 18,
+      "file": "ai-ml-interface-patterns.json"
+    },
+    {
+      "slug": "behavioral-psychology",
+      "category": "Behavioral Psychology",
+      "description": "Decision behavior, motivation, persuasion, defaults, social proof, and habit-forming mechanisms.",
+      "cues": [
+        "motivation",
+        "bias",
+        "nudge",
+        "social proof",
+        "loss aversion",
+        "choice",
+        "habit",
+        "behavior"
+      ],
+      "count": 29,
+      "file": "behavioral-psychology.json"
+    },
+    {
+      "slug": "cognitive-load",
+      "category": "Cognitive Load",
+      "description": "Working memory, comprehension cost, complexity, attention, recognition, and progressive disclosure.",
+      "cues": [
+        "cognitive load",
+        "memory",
+        "complexity",
+        "attention",
+        "overwhelming",
+        "recognition",
+        "mental model"
+      ],
+      "count": 30,
+      "file": "cognitive-load.json"
+    },
+    {
+      "slug": "cognitive-psychology",
+      "category": "Cognitive Psychology",
+      "description": "Perception, attention, memory, pattern recognition, decision-making, and mental-model principles.",
+      "cues": [
+        "attention",
+        "memory",
+        "mental model",
+        "pattern",
+        "choice overload",
+        "recognition",
+        "expectation"
+      ],
+      "count": 22,
+      "file": "cognitive-psychology.json"
+    },
+    {
+      "slug": "component-patterns",
+      "category": "Component Patterns",
+      "description": "Reusable controls and components such as tabs, modals, badges, toggles, trees, and tooltips.",
+      "cues": [
+        "component",
+        "control",
+        "tab",
+        "modal",
+        "toggle",
+        "tooltip",
+        "badge",
+        "accordion",
+        "state",
+        "selected",
+        "clickable",
+        "selection"
+      ],
+      "count": 16,
+      "file": "component-patterns.json"
+    },
+    {
+      "slug": "content-strategy-ux-writing",
+      "category": "Content Strategy & UX Writing",
+      "description": "Interface copy, labels, instructions, tone, plain language, errors, and content sequencing.",
+      "cues": [
+        "copy",
+        "label",
+        "wording",
+        "tone",
+        "plain language",
+        "instructions",
+        "error message",
+        "microcopy",
+        "button label",
+        "cta",
+        "outcome"
+      ],
+      "count": 5,
+      "file": "content-strategy-ux-writing.json"
+    },
+    {
+      "slug": "dashboard-design",
+      "category": "Dashboard Design",
+      "description": "Dashboards, KPI hierarchy, monitoring, comparisons, live data, thresholds, and analytical overview.",
+      "cues": [
+        "dashboard",
+        "kpi",
+        "metric",
+        "trend",
+        "monitoring",
+        "chart",
+        "live data",
+        "threshold"
+      ],
+      "count": 19,
+      "file": "dashboard-design.json"
+    },
+    {
+      "slug": "data-display-tables",
+      "category": "Data Display & Tables",
+      "description": "Tables, dense data, columns, rows, sorting, pagination, comparison, and large datasets.",
+      "cues": [
+        "table",
+        "row",
+        "column",
+        "dense data",
+        "pagination",
+        "virtual scroll",
+        "comparison",
+        "dataset"
+      ],
+      "count": 20,
+      "file": "data-display-tables.json"
+    },
+    {
+      "slug": "design-process-methodology",
+      "category": "Design Process & Methodology",
+      "description": "Research, framing, prototyping, synthesis, validation, design decisions, and team process.",
+      "cues": [
+        "research",
+        "prototype",
+        "usability test",
+        "journey map",
+        "design process",
+        "validation",
+        "framing"
+      ],
+      "count": 30,
+      "file": "design-process-methodology.json"
+    },
+    {
+      "slug": "design-systems-tokens",
+      "category": "Design Systems & Tokens",
+      "description": "Components, variants, tokens, themes, consistency, scales, and design-system governance.",
+      "cues": [
+        "design system",
+        "token",
+        "variant",
+        "theme",
+        "component API",
+        "consistency",
+        "scale"
+      ],
+      "count": 9,
+      "file": "design-systems-tokens.json"
+    },
+    {
+      "slug": "desktop-specific-patterns",
+      "category": "Desktop-Specific Patterns",
+      "description": "Keyboard, hover, menus, windows, panels, density, shortcuts, and desktop conventions.",
+      "cues": [
+        "desktop",
+        "keyboard shortcut",
+        "hover",
+        "menu",
+        "window",
+        "panel",
+        "high density",
+        "split pane"
+      ],
+      "count": 26,
+      "file": "desktop-specific-patterns.json"
+    },
+    {
+      "slug": "enterprise-b2b-patterns",
+      "category": "Enterprise & B2B Patterns",
+      "description": "Expert workflows, administration, roles, permissions, auditability, configuration, and B2B complexity.",
+      "cues": [
+        "enterprise",
+        "admin",
+        "role",
+        "permission",
+        "audit",
+        "configuration",
+        "expert workflow",
+        "b2b"
+      ],
+      "count": 30,
+      "file": "enterprise-b2b-patterns.json"
+    },
+    {
+      "slug": "feedback-error-handling",
+      "category": "Feedback & Error Handling",
+      "description": "System status, validation, errors, recovery, confirmations, warnings, undo, and asynchronous feedback.",
+      "cues": [
+        "error",
+        "recovery",
+        "feedback",
+        "validation",
+        "warning",
+        "confirmation",
+        "status",
+        "undo"
+      ],
+      "count": 17,
+      "file": "feedback-error-handling.json"
+    },
+    {
+      "slug": "forms-input",
+      "category": "Forms & Input",
+      "description": "Fields, labels, validation, input formats, form structure, completion, and data entry.",
+      "cues": [
+        "form",
+        "field",
+        "input",
+        "validation",
+        "label",
+        "required",
+        "data entry",
+        "completion"
+      ],
+      "count": 14,
+      "file": "forms-input.json"
+    },
+    {
+      "slug": "gamification",
+      "category": "Gamification",
+      "description": "Points, rewards, streaks, progress, competition, incentives, and game mechanics.",
+      "cues": [
+        "points",
+        "reward",
+        "streak",
+        "leaderboard",
+        "competition",
+        "incentive",
+        "badge",
+        "gamification"
+      ],
+      "count": 28,
+      "file": "gamification.json"
+    },
+    {
+      "slug": "gestalt-principles",
+      "category": "Gestalt Principles",
+      "description": "Visual grouping through proximity, similarity, continuity, closure, figure-ground, and common region.",
+      "cues": [
+        "grouping",
+        "proximity",
+        "similarity",
+        "continuity",
+        "closure",
+        "figure ground",
+        "common region"
+      ],
+      "count": 55,
+      "file": "gestalt-principles.json"
+    },
+    {
+      "slug": "human-centered-design",
+      "category": "Human-Centered Design",
+      "description": "User goals, real-world context, inclusive participation, research insight, journeys, and ecosystems.",
+      "cues": [
+        "user goal",
+        "context",
+        "inclusive design",
+        "journey",
+        "ecosystem",
+        "research insight",
+        "edge case",
+        "actor",
+        "stakeholder",
+        "service",
+        "backstage",
+        "operational",
+        "handoff"
+      ],
+      "count": 18,
+      "file": "human-centered-design.json"
+    },
+    {
+      "slug": "information-architecture",
+      "category": "Information Architecture",
+      "description": "Navigation, wayfinding, hierarchy, orientation, findability, labels, and content structure.",
+      "cues": [
+        "navigation",
+        "wayfinding",
+        "findability",
+        "orientation",
+        "breadcrumb",
+        "information architecture",
+        "hierarchy"
+      ],
+      "count": 16,
+      "file": "information-architecture.json"
+    },
+    {
+      "slug": "interaction-patterns",
+      "category": "Interaction Patterns",
+      "description": "Affordances, states, direct manipulation, selection, actions, transitions, and interaction behavior.",
+      "cues": [
+        "affordance",
+        "interaction",
+        "selected",
+        "disabled",
+        "drag",
+        "action",
+        "transition",
+        "state",
+        "button",
+        "cta",
+        "clickable"
+      ],
+      "count": 33,
+      "file": "interaction-patterns.json"
+    },
+    {
+      "slug": "internationalization",
+      "category": "Internationalization",
+      "description": "Locale formats, translation, right-to-left direction, text expansion, currency, dates, and cultural adaptation.",
+      "cues": [
+        "rtl",
+        "right to left",
+        "translation",
+        "locale",
+        "currency",
+        "date format",
+        "text expansion",
+        "language"
+      ],
+      "count": 3,
+      "file": "internationalization.json"
+    },
+    {
+      "slug": "layout-visual-hierarchy",
+      "category": "Layout & Visual Hierarchy",
+      "description": "Composition, focal points, hierarchy, scanning, spacing, grouping, salience, and visual weight.",
+      "cues": [
+        "hierarchy",
+        "layout",
+        "focal point",
+        "scan",
+        "spacing",
+        "salience",
+        "visual weight",
+        "clutter"
+      ],
+      "count": 12,
+      "file": "layout-visual-hierarchy.json"
+    },
+    {
+      "slug": "mobile-responsive-patterns",
+      "category": "Mobile & Responsive Patterns",
+      "description": "Touch, gestures, responsive breakpoints, adaptive layouts, bottom navigation, and mobile conventions.",
+      "cues": [
+        "mobile",
+        "responsive",
+        "touch",
+        "gesture",
+        "breakpoint",
+        "adaptive",
+        "bottom navigation",
+        "safe area",
+        "viewport",
+        "tablet",
+        "width",
+        "shrink",
+        "reprioritize"
+      ],
+      "count": 8,
+      "file": "mobile-responsive-patterns.json"
+    },
+    {
+      "slug": "onboarding-empty-states",
+      "category": "Onboarding & Empty States",
+      "description": "First-run experiences, empty and zero states, product tours, examples, and gradual learning.",
+      "cues": [
+        "onboarding",
+        "empty state",
+        "zero state",
+        "first run",
+        "tour",
+        "sample data",
+        "feature discovery"
+      ],
+      "count": 12,
+      "file": "onboarding-empty-states.json"
+    },
+    {
+      "slug": "performance-perception",
+      "category": "Performance & Perception",
+      "description": "Latency, loading indicators, skeletons, progress, response time, and perceived speed.",
+      "cues": [
+        "loading",
+        "latency",
+        "spinner",
+        "skeleton",
+        "progress bar",
+        "response time",
+        "wait",
+        "performance"
+      ],
+      "count": 8,
+      "file": "performance-perception.json"
+    },
+    {
+      "slug": "product-strategy",
+      "category": "Product Strategy",
+      "description": "Product value, feature fit, prioritization, scope, adoption, outcomes, and discovery-delivery choices.",
+      "cues": [
+        "product strategy",
+        "prioritization",
+        "feature fit",
+        "scope",
+        "adoption",
+        "outcome",
+        "roadmap",
+        "value",
+        "fragmented feature",
+        "overlap",
+        "consolidate",
+        "merge capability"
+      ],
+      "count": 16,
+      "file": "product-strategy.json"
+    },
+    {
+      "slug": "reading-psychology",
+      "category": "Reading Psychology",
+      "description": "Readability, scanning, typography, line length, plain language, emphasis, and content comprehension.",
+      "cues": [
+        "readability",
+        "scanning",
+        "typography",
+        "line length",
+        "plain language",
+        "heading",
+        "whitespace",
+        "content"
+      ],
+      "count": 29,
+      "file": "reading-psychology.json"
+    },
+    {
+      "slug": "search-filter-sort",
+      "category": "Search, Filter & Sort",
+      "description": "Search, autocomplete, filtering, sorting, saved views, result finding, and information seeking.",
+      "cues": [
+        "search",
+        "filter",
+        "sort",
+        "autocomplete",
+        "facet",
+        "saved view",
+        "results",
+        "query"
+      ],
+      "count": 11,
+      "file": "search-filter-sort.json"
+    },
+    {
+      "slug": "trust-security-privacy",
+      "category": "Trust, Security & Privacy",
+      "description": "Trust, consent, privacy, authentication, permissions, sensitive data, and high-stakes commitments.",
+      "cues": [
+        "trust",
+        "privacy",
+        "security",
+        "consent",
+        "authentication",
+        "permission",
+        "sensitive data",
+        "commitment"
+      ],
+      "count": 6,
+      "file": "trust-security-privacy.json"
+    },
+    {
+      "slug": "usability-heuristics",
+      "category": "Usability Heuristics",
+      "description": "General usability failures involving status, consistency, control, prevention, recovery, and efficiency.",
+      "cues": [
+        "usability",
+        "heuristic",
+        "system status",
+        "consistency",
+        "user control",
+        "error prevention",
+        "efficiency"
+      ],
+      "count": 34,
+      "file": "usability-heuristics.json"
+    },
+    {
+      "slug": "workflow-step-processes",
+      "category": "Workflow & Step Processes",
+      "description": "Multi-step tasks, progress, approvals, handoffs, branching, bulk work, drafts, and process state.",
+      "cues": [
+        "workflow",
+        "step",
+        "approval",
+        "handoff",
+        "branch",
+        "bulk",
+        "draft",
+        "process",
+        "wizard"
+      ],
+      "count": 20,
+      "file": "workflow-step-processes.json"
+    }
+  ]
+}

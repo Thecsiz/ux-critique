@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "category_slug": "cognitive-psychology",
+  "category": "Cognitive Psychology",
+  "description": "Perception, attention, memory, pattern recognition, decision-making, and mental-model principles.",
+  "count": 22,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-111",
+      "title": "Attention is Selective — Design for Salience",
+      "category": "Cognitive Psychology",
+      "subcategory": "Attention & Perception",
+      "tags": [
+        "attention",
+        "salience",
+        "visual-hierarchy",
+        "focus-management"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Human attention is not a spotlight that sweeps evenly — it is a filter. The visual system operates in two stages: preattentive processing (< 200ms, automatic, parallel) and attentive processing (serial, effortful).",
+      "file": "cognitive-psychology/UX-111-attention-is-selective-design-for-salience.md"
+    },
+    {
+      "id": "UX-112",
+      "title": "Build Mental Models Through Consistent Pattern Reuse",
+      "category": "Cognitive Psychology",
+      "subcategory": "Mental Models",
+      "tags": [
+        "mental-model",
+        "consistency",
+        "affordance",
+        "familiarity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A mental model is the user's internal representation of how a system works. When interactions are consistent, each repetition reinforces the same schema. When patterns vary, users must build multiple mental models — or worse, apply the wrong one and make errors.",
+      "file": "cognitive-psychology/UX-112-build-mental-models-through-consistent-pattern-reuse.md"
+    },
+    {
+      "id": "UX-113",
+      "title": "Choice Overload — Limit Visible Options",
+      "category": "Cognitive Psychology",
+      "subcategory": "Decision Making",
+      "tags": [
+        "hicks-law",
+        "decision-fatigue",
+        "progressive-disclosure",
+        "choice-architecture"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Barry Schwartz's The Paradox of Choice (2004) popularized the counterintuitive finding that more options can reduce satisfaction and decision rate.",
+      "file": "cognitive-psychology/UX-113-choice-overload-limit-visible-options.md"
+    },
+    {
+      "id": "UX-114",
+      "title": "Chunk Content into Visually Distinct Groups",
+      "category": "Cognitive Psychology",
+      "subcategory": "Gestalt Principles",
+      "tags": [
+        "chunking",
+        "proximity",
+        "visual-hierarchy",
+        "whitespace",
+        "cognitive-load"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "George Miller's landmark 1956 paper \"The Magical Number Seven, Plus or Minus Two\" established that human short-term memory can hold approximately 7 (±2) items simultaneously.",
+      "file": "cognitive-psychology/UX-114-chunk-content-into-visually-distinct-groups.md"
+    },
+    {
+      "id": "UX-115",
+      "title": "Cognitive Path of Least Resistance — Make the Intended Path Easiest",
+      "category": "Cognitive Psychology",
+      "subcategory": "Decision Making",
+      "tags": [
+        "defaults",
+        "friction",
+        "nudge"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Humans are cognitive misers: when presented with multiple paths, they tend to take the one requiring the least mental and physical effort. This is not laziness — it is efficient energy allocation.",
+      "file": "cognitive-psychology/UX-115-cognitive-path-of-least-resistance-make-the-intended-path-easiest.md"
+    },
+    {
+      "id": "UX-116",
+      "title": "Gestalt — Law of Common Region for Visual Grouping",
+      "category": "Cognitive Psychology",
+      "subcategory": "Gestalt Principles",
+      "tags": [
+        "proximity",
+        "common-region",
+        "cards",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The Law of Common Region, articulated by Stephen Palmer (1992) as an extension of the original Gestalt principles, states: elements enclosed within the same boundary are perceived as belonging to the same group.",
+      "file": "cognitive-psychology/UX-116-gestalt-law-of-common-region-for-visual-grouping.md"
+    },
+    {
+      "id": "UX-117",
+      "title": "Gestalt — Law of Similarity for Interactive Affordance",
+      "category": "Cognitive Psychology",
+      "subcategory": "Gestalt Principles",
+      "tags": [
+        "proximity",
+        "similarity",
+        "affordance",
+        "consistency"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The Law of Similarity (Wertheimer, 1923) states: elements that share visual characteristics (shape, color, size, texture) are perceived as related or belonging to the same group.",
+      "file": "cognitive-psychology/UX-117-gestalt-law-of-similarity-for-interactive-affordance.md"
+    },
+    {
+      "id": "UX-118",
+      "title": "Gestalt — Uniform Connectedness for Process and Relationship Visualization",
+      "category": "Cognitive Psychology",
+      "subcategory": "Gestalt Principles",
+      "tags": [
+        "proximity",
+        "element-connectedness",
+        "workflow",
+        "data-visualization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Uniform Connectedness was proposed by Stephen Palmer (1992) as an extension of classical Gestalt theory: elements connected by a uniform visual link (line, path, region) are perceived as belonging together more strongly than any other grouping cue.",
+      "file": "cognitive-psychology/UX-118-gestalt-uniform-connectedness-for-process-and-relationship-visualization.md"
+    },
+    {
+      "id": "UX-119",
+      "title": "Goal-Gradient Effect — Show Progress to Drive Completion",
+      "category": "Cognitive Psychology",
+      "subcategory": "Motivation & Behavior",
+      "tags": [
+        "progress-indicator",
+        "motivation",
+        "onboarding"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The Goal-Gradient Effect, first demonstrated in rats by behaviorist Clark Hull (1932) and later extended to human behavior, describes the phenomenon where motivation to complete a task increases as we approach the goal.",
+      "file": "cognitive-psychology/UX-119-goal-gradient-effect-show-progress-to-drive-completion.md"
+    },
+    {
+      "id": "UX-120",
+      "title": "Jakob's Law — Leverage Familiar Patterns From Other Products",
+      "category": "Cognitive Psychology",
+      "subcategory": "Mental Models",
+      "tags": [
+        "jakobs-law",
+        "familiarity",
+        "consistency",
+        "mental-model"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Jakob Nielsen's law, formalized in Usability Engineering (1993) and later popularized via lawsofux.com, states: \"Users spend most of their time on other sites. This means that users prefer your site to work the same way as all the other sites they already know.\"",
+      "file": "cognitive-psychology/UX-120-jakobs-law-leverage-familiar-patterns-from-other-products.md"
+    },
+    {
+      "id": "UX-121",
+      "title": "Law of Prägnanz — Use Simplest Effective Visual Form",
+      "category": "Cognitive Psychology",
+      "subcategory": "Gestalt Principles",
+      "tags": [
+        "pragnanz",
+        "simplicity",
+        "density",
+        "cognitive-load",
+        "proximity"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Prägnanz (German for \"conciseness\" or \"good figure\") is the master principle of Gestalt psychology, articulated by Wertheimer (1923): the mind always perceives the simplest, most stable, most complete form possible.",
+      "file": "cognitive-psychology/UX-121-law-of-pragnanz-use-simplest-effective-visual-form.md"
+    },
+    {
+      "id": "UX-122",
+      "title": "Miller's Law — Chunk Information into Groups of 6-7",
+      "category": "Cognitive Psychology",
+      "subcategory": "Memory & Cognition",
+      "tags": [
+        "millers-law",
+        "chunking",
+        "navigation",
+        "density"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "George Miller's 1956 paper \"The Magical Number Seven, Plus or Minus Two\" is the most cited paper in cognitive psychology. Miller demonstrated that human short-term (working) memory can hold approximately 7 ± 2 items simultaneously.",
+      "file": "cognitive-psychology/UX-122-millers-law-chunk-information-into-groups-of-6-7.md"
+    },
+    {
+      "id": "UX-123",
+      "title": "Mood Influences Decision Quality — Design the Path to Decisions",
+      "category": "Cognitive Psychology",
+      "subcategory": "Decision Making",
+      "tags": [
+        "emotional-design",
+        "decision-fatigue",
+        "friction",
+        "trust"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Psychological research consistently shows that emotional state at the time of decision significantly influences the quality and direction of choices. Isen & Means (1983) demonstrated that positive affect broadens the scope of consideration and improves decision quality.",
+      "file": "cognitive-psychology/UX-123-mood-influences-decision-quality-design-the-path-to-decisions.md"
+    },
+    {
+      "id": "UX-124",
+      "title": "Offload User Tasks Through System Automation",
+      "category": "Cognitive Psychology",
+      "subcategory": "Memory & Cognition",
+      "tags": [
+        "ai-assistance",
+        "cognitive-load",
+        "defaults",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Every task a user must perform manually is cognitive and motor load that could potentially be avoided.",
+      "file": "cognitive-psychology/UX-124-offload-user-tasks-through-system-automation.md"
+    },
+    {
+      "id": "UX-125",
+      "title": "Pattern Recognition and UI Consistency",
+      "category": "Cognitive Psychology",
+      "subcategory": "Mental Models",
+      "tags": [
+        "recognition-over-recall",
+        "consistency",
+        "design-systems",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Pattern recognition is one of the brain's most efficient cognitive operations. Unlike deliberate reasoning, pattern recognition operates pre-consciously (System 1) and requires minimal cognitive effort once patterns are established.",
+      "file": "cognitive-psychology/UX-125-pattern-recognition-and-ui-consistency.md"
+    },
+    {
+      "id": "UX-126",
+      "title": "People Can't Multitask — Minimize Interruptions",
+      "category": "Cognitive Psychology",
+      "subcategory": "Attention & Perception",
+      "tags": [
+        "cognitive-load",
+        "focus-management",
+        "enterprise"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The myth of multitasking has been thoroughly debunked. The human brain cannot perform two cognitively demanding tasks simultaneously — it rapidly switches between them, paying a switch cost each time.",
+      "file": "cognitive-psychology/UX-126-people-cant-multitask-minimize-interruptions.md"
+    },
+    {
+      "id": "UX-127",
+      "title": "Recognition Rather Than Recall",
+      "category": "Cognitive Psychology",
+      "subcategory": "Memory & Cognition",
+      "tags": [
+        "recognition-over-recall",
+        "chunking",
+        "affordance",
+        "discoverability"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Recognition Rather Than Recall is heuristic #6 in Jakob Nielsen's 10 Usability Heuristics (1994): \"Minimize the user's memory load by making objects, actions, and options visible. The user should not have to remember information from one part of the dialogue to another.\"",
+      "file": "cognitive-psychology/UX-127-recognition-rather-than-recall.md"
+    },
+    {
+      "id": "UX-128",
+      "title": "Short-Term Memory Limits — Design for 4-Item Chunks",
+      "category": "Cognitive Psychology",
+      "subcategory": "Memory & Cognition",
+      "tags": [
+        "chunking",
+        "cognitive-load",
+        "density",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "While Miller's original work (1956) suggested 7±2 items in working memory, Nelson Cowan's landmark 2001 paper \"The Magical Number 4 in Short-Term Memory\" revised this estimate downward.",
+      "file": "cognitive-psychology/UX-128-short-term-memory-limits-design-for-4-item-chunks.md"
+    },
+    {
+      "id": "UX-129",
+      "title": "Social Proof and Activity Signals for Feature Adoption",
+      "category": "Cognitive Psychology",
+      "subcategory": "Motivation & Behavior",
+      "tags": [
+        "social-proof",
+        "activation",
+        "trust",
+        "engagement"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Robert Cialdini's principle of social proof (Influence: The Psychology of Persuasion, 1984) describes the human tendency to look to others' behavior as a guide when uncertain. When people don't know what to do, they do what others like them are doing.",
+      "file": "cognitive-psychology/UX-129-social-proof-and-activity-signals-for-feature-adoption.md"
+    },
+    {
+      "id": "UX-130",
+      "title": "Sustained Attention Design — 10-Minute Pause Points",
+      "category": "Cognitive Psychology",
+      "subcategory": "Attention & Perception",
+      "tags": [
+        "attention",
+        "scanning",
+        "engagement",
+        "product-tour",
+        "readability"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Sustained attention — the ability to maintain focus on a single task over time — degrades predictably. Research by Mackworth (1948) established the \"vigilance decrement\": sustained attention performance drops significantly after approximately 20 minutes.",
+      "file": "cognitive-psychology/UX-130-sustained-attention-design-10-minute-pause-points.md"
+    },
+    {
+      "id": "UX-131",
+      "title": "Variable Rewards Drive Authentic Engagement",
+      "category": "Cognitive Psychology",
+      "subcategory": "Motivation & Behavior",
+      "tags": [
+        "variable-rewards",
+        "engagement",
+        "gamification",
+        "motivation",
+        "habit-formation"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "B.F. Skinner's operant conditioning research (1938) established that variable ratio reinforcement schedules — reward delivered after an unpredictable number of actions — produce the highest and most persistent response rates compared to fixed schedules.",
+      "file": "cognitive-psychology/UX-131-variable-rewards-drive-authentic-engagement.md"
+    },
+    {
+      "id": "UX-132",
+      "title": "Visual Appearance Determines Initial Trust",
+      "category": "Cognitive Psychology",
+      "subcategory": "Attention & Perception",
+      "tags": [
+        "trust",
+        "onboarding",
+        "aesthetic-usability"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Gitte Lindgaard's research (2006) demonstrated that humans form initial judgments of website appeal in as little as 50 milliseconds — before any content has been processed consciously. These snap judgments strongly predict sustained trust and engagement with the product.",
+      "file": "cognitive-psychology/UX-132-visual-appearance-determines-initial-trust.md"
+    }
+  ]
+}

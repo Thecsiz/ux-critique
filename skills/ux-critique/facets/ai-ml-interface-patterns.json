@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "category_slug": "ai-ml-interface-patterns",
+  "category": "AI/ML Interface Patterns",
+  "description": "Generated, predicted, classified, recommended, or automated behavior and its calibration, control, and recovery.",
+  "count": 18,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-589",
+      "title": "AI UI Tenets and Traps Framework Overview",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Transparency",
+      "tags": [
+        "heuristic-evaluation",
+        "ai-assistance",
+        "trust",
+        "transparency",
+        "mental-model"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Benko reuses 5 tenets from the original framework (Discreet, Forgiving, Habituating, Responsive, Understandable) and introduces 3 new ones specific to AI:",
+      "file": "ai-ml-interface-patterns/UX-589-ai-ui-tenets-and-traps-framework-overview.md"
+    },
+    {
+      "id": "UX-590",
+      "title": "Poor AI Timing — AI Trap (Discreet Tenet, Guideline G3)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Adaptation",
+      "tags": [
+        "ai-assistance",
+        "feedback",
+        "attention",
+        "cognitive-load",
+        "nudge"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "AI interfaces fall into the Poor AI Timing trap when they interrupt users during focused tasks, surface suggestions at moments when the user cannot act on them, or fail to recognize that the user's current context makes the recommendation irrelevant.",
+      "file": "ai-ml-interface-patterns/UX-590-poor-ai-timing.md"
+    },
+    {
+      "id": "UX-591",
+      "title": "Missing Recovery — AI Trap (Forgiving Tenet, Guideline G9)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Control & Recovery",
+      "tags": [
+        "ai-assistance",
+        "error-recovery",
+        "undo",
+        "feedback",
+        "safety"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Missing Recovery trap when they treat AI output as final, make corrections harder than manual entry, or hide the path to override a decision.",
+      "file": "ai-ml-interface-patterns/UX-591-missing-recovery.md"
+    },
+    {
+      "id": "UX-592",
+      "title": "Disruptive AI Change — AI Trap (Habituating Tenet, Guideline G14)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Adaptation",
+      "tags": [
+        "ai-assistance",
+        "consistency",
+        "habit-formation",
+        "familiarity",
+        "transparency"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "AI interfaces fall into the Disruptive AI Change trap when model updates, algorithm tweaks, or adaptive learning alter the system's behavior in ways that break established user expectations.",
+      "file": "ai-ml-interface-patterns/UX-592-disruptive-ai-change.md"
+    },
+    {
+      "id": "UX-593",
+      "title": "Difficult AI Dismissal — AI Trap (Responsive Tenet, Guideline G8)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Control & Recovery",
+      "tags": [
+        "ai-assistance",
+        "feedback",
+        "progressive-disclosure",
+        "affordance",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Difficult AI Dismissal trap when they make it hard, slow, or emotionally costly to say \"no\" to AI suggestions.",
+      "file": "ai-ml-interface-patterns/UX-593-difficult-ai-dismissal.md"
+    },
+    {
+      "id": "UX-594",
+      "title": "Forced AI Control — AI Trap (Responsive Tenet, Guideline G10)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Control & Recovery",
+      "tags": [
+        "ai-assistance",
+        "safety",
+        "choice-architecture",
+        "dark-patterns",
+        "transparency"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Forced AI Control trap when they automate actions that should require explicit human approval, especially for consequential decisions.",
+      "file": "ai-ml-interface-patterns/UX-594-forced-ai-control.md"
+    },
+    {
+      "id": "UX-595",
+      "title": "Rigid AI — AI Trap (Responsive Tenet, Guideline G17)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Control & Recovery",
+      "tags": [
+        "ai-assistance",
+        "customization",
+        "configuration",
+        "self-determination",
+        "power-users"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Rigid AI trap when they offer no mechanism for users to configure the AI's scope, thresholds, or behavioral rules.",
+      "file": "ai-ml-interface-patterns/UX-595-rigid-ai.md"
+    },
+    {
+      "id": "UX-596",
+      "title": "Dumb AI — AI Trap (Smart Tenet, Guideline G13)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Adaptation",
+      "tags": [
+        "ai-assistance",
+        "habit-formation",
+        "feedback",
+        "engagement",
+        "iteration"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Dumb AI trap when they have no mechanism to incorporate user signals into future behavior, or when they do learn but so slowly that users can't perceive the improvement.",
+      "file": "ai-ml-interface-patterns/UX-596-dumb-ai.md"
+    },
+    {
+      "id": "UX-597",
+      "title": "Hidden AI Abilities — AI Trap (Trustworthy Tenet, Guideline G1)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Transparency",
+      "tags": [
+        "ai-assistance",
+        "discoverability",
+        "mental-model",
+        "transparency",
+        "onboarding"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Hidden AI Abilities trap when they fail to communicate what the AI can and cannot do, leaving users unaware of capabilities that could help them.",
+      "file": "ai-ml-interface-patterns/UX-597-hidden-ai-abilities.md"
+    },
+    {
+      "id": "UX-598",
+      "title": "Invisible AI Reliability Metrics — AI Trap (Trustworthy Tenet, Guideline G2)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Transparency",
+      "tags": [
+        "ai-assistance",
+        "trust",
+        "transparency",
+        "feedback",
+        "metrics"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into this trap when they present AI output without any indication of the system's confidence, accuracy, or reliability context.",
+      "file": "ai-ml-interface-patterns/UX-598-invisible-ai-reliability-metrics.md"
+    },
+    {
+      "id": "UX-599",
+      "title": "Ambiguous Behavior — AI Trap (Trustworthy Tenet, Guideline G11)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Transparency",
+      "tags": [
+        "ai-assistance",
+        "transparency",
+        "mental-model",
+        "trust",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Ambiguous Behavior trap when they present AI decisions as final pronouncements with no insight into the reasoning process.",
+      "file": "ai-ml-interface-patterns/UX-599-ambiguous-behavior.md"
+    },
+    {
+      "id": "UX-600",
+      "title": "Missing User Feedback — AI Trap (Trustworthy Tenet, Guideline G15)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Trust & Bias",
+      "tags": [
+        "ai-assistance",
+        "feedback",
+        "engagement",
+        "trust",
+        "self-determination"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Missing User Feedback trap when they offer no way for users to indicate preferences, rate output quality, or signal that the AI's behavior doesn't match their needs.",
+      "file": "ai-ml-interface-patterns/UX-600-missing-user-feedback.md"
+    },
+    {
+      "id": "UX-601",
+      "title": "Hidden Feedback Impact — AI Trap (Trustworthy Tenet, Guideline G16)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Trust & Bias",
+      "tags": [
+        "ai-assistance",
+        "transparency",
+        "feedback",
+        "trust",
+        "engagement"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Hidden Feedback Impact trap when they accept user feedback but never show how it changes the system's behavior.",
+      "file": "ai-ml-interface-patterns/UX-601-hidden-feedback-impact.md"
+    },
+    {
+      "id": "UX-602",
+      "title": "Ambiguous Change — AI Trap (Trustworthy Tenet, Guideline G18)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Adaptation",
+      "tags": [
+        "ai-assistance",
+        "transparency",
+        "consistency",
+        "onboarding",
+        "trust"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Ambiguous Change trap when they add or update capabilities without informing the user.",
+      "file": "ai-ml-interface-patterns/UX-602-ambiguous-change.md"
+    },
+    {
+      "id": "UX-603",
+      "title": "Social Biases — AI Trap (Unbiased Tenet, Guideline G6)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Trust & Bias",
+      "tags": [
+        "ai-assistance",
+        "ethics",
+        "inclusive-design",
+        "trust",
+        "accessibility"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Social Biases trap when the system's language, recommendations, images, or decisions reinforce harmful stereotypes.",
+      "file": "ai-ml-interface-patterns/UX-603-social-biases.md"
+    },
+    {
+      "id": "UX-604",
+      "title": "Memory Challenge — AI Trap (Understandable Tenet, Guideline G12)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Transparency",
+      "tags": [
+        "ai-assistance",
+        "recognition-over-recall",
+        "cognitive-load",
+        "mental-model",
+        "millers-law"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Memory Challenge trap when they require users to re-state information the system should already know, or when they don't surface prior context that would help the user.",
+      "file": "ai-ml-interface-patterns/UX-604-memory-challenge.md"
+    },
+    {
+      "id": "UX-605",
+      "title": "Expectation Mismatch — AI Trap (Understandable Tenet, Guideline G5)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Trust & Bias",
+      "tags": [
+        "ai-assistance",
+        "mental-model",
+        "jakobs-law",
+        "familiarity",
+        "trust"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "AI interfaces fall into the Expectation Mismatch trap when their behavior doesn't align with the social and cultural norms users expect.",
+      "file": "ai-ml-interface-patterns/UX-605-expectation-mismatch.md"
+    },
+    {
+      "id": "UX-606",
+      "title": "Invisible Element — AI Trap (Understandable Tenet, Guideline G7)",
+      "category": "AI/ML Interface Patterns",
+      "subcategory": "AI Transparency",
+      "tags": [
+        "ai-assistance",
+        "discoverability",
+        "affordance",
+        "progressive-disclosure",
+        "navigation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "AI interfaces fall into the Invisible Element trap when users can't find or invoke AI features at the moment they need them.",
+      "file": "ai-ml-interface-patterns/UX-606-invisible-element.md"
+    }
+  ]
+}

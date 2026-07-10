@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "category_slug": "content-strategy-ux-writing",
+  "category": "Content Strategy & UX Writing",
+  "description": "Interface copy, labels, instructions, tone, plain language, errors, and content sequencing.",
+  "count": 5,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-550",
+      "title": "Microcopy That Reduces Friction — Button Labels, Tooltips, and Inline Help",
+      "category": "Content Strategy & UX Writing",
+      "subcategory": "Microcopy",
+      "tags": [
+        "microcopy",
+        "affordance",
+        "tooltip",
+        "friction",
+        "plain-language",
+        "scanning"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Button labels should describe the outcome, not the action. \"Save Changes\" is better than \"Save.\" \"Delete Account\" is better than \"Delete.\" Users should know what happens before they click. - Inline help prevents errors before they occur.",
+      "file": "content-strategy-ux-writing/UX-550-microcopy-that-reduces-friction.md"
+    },
+    {
+      "id": "UX-551",
+      "title": "Voice and Tone Framework for Product Interfaces",
+      "category": "Content Strategy & UX Writing",
+      "subcategory": "Voice & Tone",
+      "tags": [
+        "microcopy",
+        "consistency",
+        "emotional-design",
+        "feedback",
+        "plain-language"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Voice is defined by 3–5 attributes with clear boundaries. \"Friendly but not casual. Clear but not simplistic. Confident but not arrogant.\" Each attribute needs a spectrum with examples showing what it is and what it isn't. - Tone adapts to emotional context.",
+      "file": "content-strategy-ux-writing/UX-551-voice-and-tone-framework-for-product-interfaces.md"
+    },
+    {
+      "id": "UX-552",
+      "title": "Error Message Writing — Problem, Cause, Solution",
+      "category": "Content Strategy & UX Writing",
+      "subcategory": "Error Messages",
+      "tags": [
+        "error-messages",
+        "microcopy",
+        "error-recovery",
+        "plain-language",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The solution is the most important part. If you can only fit one element, it should be what the user should do next. \"Try again in a few minutes\" is more useful than a perfectly described problem with no path forward. - Match severity to presentation.",
+      "file": "content-strategy-ux-writing/UX-552-error-message-writing-problem-cause-solution.md"
+    },
+    {
+      "id": "UX-553",
+      "title": "Plain Language for Financial and Legal Content",
+      "category": "Content Strategy & UX Writing",
+      "subcategory": "Transactional Content",
+      "tags": [
+        "plain-language",
+        "readability",
+        "trust",
+        "transparency",
+        "scanning"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Short sentences carry complex information better than long ones. A 40-word sentence with two subordinate clauses is harder to parse than two 15-word sentences saying the same thing. Break compound sentences at every natural pause.",
+      "file": "content-strategy-ux-writing/UX-553-plain-language-for-financial-and-legal-content.md"
+    },
+    {
+      "id": "UX-554",
+      "title": "Empty State Content — Educate, Motivate, Guide",
+      "category": "Content Strategy & UX Writing",
+      "subcategory": "Microcopy",
+      "tags": [
+        "empty-state",
+        "microcopy",
+        "onboarding",
+        "activation",
+        "motivation",
+        "content-structure"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "First-use empty states are onboarding surfaces. They teach users what a feature does before they've used it. \"Your transaction history will appear here after you link an account\" is both a description and a prompt. - User-cleared empty states should celebrate, not confuse.",
+      "file": "content-strategy-ux-writing/UX-554-empty-state-content-educate-motivate-guide.md"
+    }
+  ]
+}

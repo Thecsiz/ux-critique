@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "category_slug": "feedback-error-handling",
+  "category": "Feedback & Error Handling",
+  "description": "System status, validation, errors, recovery, confirmations, warnings, undo, and asynchronous feedback.",
+  "count": 17,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-244",
+      "title": "Change Blindness — Mark State Changes Explicitly",
+      "category": "Feedback & Error Handling",
+      "subcategory": "State Communication",
+      "tags": [
+        "banner-blindness",
+        "feedback",
+        "animation",
+        "attention"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "When an interface silently transitions states — a record saves, a filter applies, a background process completes — users have no feedback loop to close. This creates uncertainty: \"Did it work?",
+      "file": "feedback-error-handling/UX-244-change-blindness-mark-state-changes-explicitly.md"
+    },
+    {
+      "id": "UX-245",
+      "title": "Confirmation Dialogs for Destructive Actions",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Error Prevention",
+      "tags": [
+        "destructive-actions",
+        "modal",
+        "error-recovery"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Confirmation dialogs serve two functions: preventing accidental actions and ensuring informed consent. Without them, a single errant click can delete months of work.",
+      "file": "feedback-error-handling/UX-245-confirmation-dialogs-for-destructive-actions.md"
+    },
+    {
+      "id": "UX-246",
+      "title": "Descriptive Wizard Navigation Button Labels",
+      "category": "Feedback & Error Handling",
+      "subcategory": "State Communication",
+      "tags": [
+        "multi-step-form",
+        "affordance",
+        "navigation",
+        "simplicity"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "\"Next\" tells users nothing. \"Review Order\" tells them what they're moving toward. \"Back\" is ambiguous — \"Back to Shipping Info\" is precise and reduces anxiety about losing progress.",
+      "file": "feedback-error-handling/UX-246-descriptive-wizard-navigation-button-labels.md"
+    },
+    {
+      "id": "UX-247",
+      "title": "Design Error Recovery Paths at Every Failure Point",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "error-recovery",
+        "graceful-degradation"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "An unrecoverable error state is a dead end. Users who hit a wall with no guidance either refresh and hope, abandon the task, or lose work. Systematic recovery path design ensures that every failure state has:",
+      "file": "feedback-error-handling/UX-247-design-error-recovery-paths-at-every-failure-point.md"
+    },
+    {
+      "id": "UX-248",
+      "title": "Error Messages — Plain Language with Constructive Solutions",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Error Messaging",
+      "tags": [
+        "error-messages",
+        "plain-language",
+        "microcopy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Most error messages are written by engineers for engineers: \"Error 422,\" \"Invalid request body,\" \"Null pointer exception.\" These are meaningless to users and provide no actionable guidance.",
+      "file": "feedback-error-handling/UX-248-error-messages-plain-language-with-constructive-solutions.md"
+    },
+    {
+      "id": "UX-249",
+      "title": "Error Severity Categorization — Match Presentation to Impact",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Error Messaging",
+      "tags": [
+        "error-recovery",
+        "categorization",
+        "feedback",
+        "visual-hierarchy"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Severity categorization ensures the visual weight of feedback matches the actual impact on the user. Overusing red alerts causes alert fatigue. Using blue informational styling for a critical blocking error causes users to miss it.",
+      "file": "feedback-error-handling/UX-249-error-severity-categorization-match-presentation-to-impact.md"
+    },
+    {
+      "id": "UX-250",
+      "title": "Error State Messaging with Resolution Guidance",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Error Messaging",
+      "tags": [
+        "error-messages",
+        "error-recovery",
+        "empty-state"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Users encountering an error state in a content area are in a state of loss: they came to do something and can't. The messaging must do three jobs simultaneously: explain what happened, reduce anxiety (especially about data safety), and provide concrete next steps.",
+      "file": "feedback-error-handling/UX-250-error-state-messaging-with-resolution-guidance.md"
+    },
+    {
+      "id": "UX-251",
+      "title": "Graceful Degradation for Network Errors",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "graceful-degradation",
+        "performance"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A product that displays a blank screen or crashes when connectivity is lost destroys trust and data. Graceful degradation means:",
+      "file": "feedback-error-handling/UX-251-graceful-degradation-for-network-errors.md"
+    },
+    {
+      "id": "UX-252",
+      "title": "Habituation — Calibrate Alert Frequency to Maintain Urgency",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Notification Design",
+      "tags": [
+        "enterprise",
+        "engagement",
+        "scarcity"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Products that spam users with notifications train them to ignore all notifications. When a genuinely critical alert fires — a security breach, a payment failure, a system outage — users miss it because they've learned the notification stream is noise.",
+      "file": "feedback-error-handling/UX-252-habituation-calibrate-alert-frequency-to-maintain-urgency.md"
+    },
+    {
+      "id": "UX-253",
+      "title": "Inline Error Messages — Proximity to Source Field",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Form Feedback",
+      "tags": [
+        "validation",
+        "proximity",
+        "error-messages",
+        "microcopy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Baymard Institute research shows that remotely placed error messages significantly increase form abandonment and task completion time. Users must visually trace back from a remote error list to find the offending field.",
+      "file": "feedback-error-handling/UX-253-inline-error-messages-proximity-to-source-field.md"
+    },
+    {
+      "id": "UX-254",
+      "title": "Notification Center with Categorization",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Notification Design",
+      "tags": [
+        "enterprise",
+        "categorization",
+        "feedback",
+        "filtering"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "A flat notification list treats all notifications as equally important, which they're not.",
+      "file": "feedback-error-handling/UX-254-notification-center-with-categorization.md"
+    },
+    {
+      "id": "UX-255",
+      "title": "Opt-Out Confirmation for High-Consequence Actions",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Error Prevention",
+      "tags": [
+        "enterprise",
+        "destructive-actions",
+        "safety"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Users often navigate away from forms, editors, or multi-step flows without intending to lose their work. The browser's beforeunload event and in-app route guards can catch these moments. The opt-out confirmation asks: \"Are you sure you want to leave, given what you'll lose?\"",
+      "file": "feedback-error-handling/UX-255-opt-out-confirmation-for-high-consequence-actions.md"
+    },
+    {
+      "id": "UX-256",
+      "title": "Provide Sufficient Context in Notifications",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Notification Design",
+      "tags": [
+        "enterprise",
+        "progressive-disclosure",
+        "affordance",
+        "simplicity"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Contextual notifications reduce unnecessary app opens, respect the user's attention, and make the notification stream actionable from the notification itself. Users can triage at a glance: \"Sarah's comment on the budget report — I'll respond later\" vs.",
+      "file": "feedback-error-handling/UX-256-provide-sufficient-context-in-notifications.md"
+    },
+    {
+      "id": "UX-257",
+      "title": "Success State Confirmation",
+      "category": "Feedback & Error Handling",
+      "subcategory": "State Communication",
+      "tags": [
+        "feedback",
+        "destructive-actions",
+        "progress-indicator"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The absence of success confirmation is a silent failure. Users repeat actions, submit forms twice, or lose confidence in the product when they can't tell whether their action registered.",
+      "file": "feedback-error-handling/UX-257-success-state-confirmation.md"
+    },
+    {
+      "id": "UX-258",
+      "title": "Undo Feedback Toast",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "undo",
+        "feedback",
+        "error-recovery"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Confirmation dialogs (UX-245) interrupt the flow before an action. Undo toasts allow the action to happen and offer a reversal window after. For reversible actions — deletion that goes to trash, archiving, sending a message — undo toasts provide better UX:",
+      "file": "feedback-error-handling/UX-258-undo-feedback-toast.md"
+    },
+    {
+      "id": "UX-259",
+      "title": "Unified Notification and Feedback System",
+      "category": "Feedback & Error Handling",
+      "subcategory": "Notification Design",
+      "tags": [
+        "design-systems",
+        "enterprise",
+        "feedback",
+        "consistency"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A unified system provides: - Consistency — Users learn one feedback language across the entire product - Developer velocity — Engineers reach for standard components rather than building custom - Correctness — Standard components enforce proper severity mapping and accessibility…",
+      "file": "feedback-error-handling/UX-259-unified-notification-and-feedback-system.md"
+    },
+    {
+      "id": "UX-260",
+      "title": "Visibility of System Status",
+      "category": "Feedback & Error Handling",
+      "subcategory": "State Communication",
+      "tags": [
+        "feedback",
+        "discoverability",
+        "loading-states",
+        "progress-indicator",
+        "heuristic-evaluation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Every system process takes time, and every action has a state. Users need to know: - Is the system working on my request? - How long will it take? - Did it succeed or fail?",
+      "file": "feedback-error-handling/UX-260-visibility-of-system-status.md"
+    }
+  ]
+}

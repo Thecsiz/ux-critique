@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "category_slug": "data-display-tables",
+  "category": "Data Display & Tables",
+  "description": "Tables, dense data, columns, rows, sorting, pagination, comparison, and large datasets.",
+  "count": 20,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-020",
+      "title": "Column Management for Comparison Work",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Interaction",
+      "tags": [
+        "layout",
+        "filtering",
+        "configuration",
+        "customization",
+        "tables"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Users doing comparison work need control over which columns appear and in what order. Forcing a fixed column set means users either see irrelevant data or miss the attributes they need to compare.",
+      "file": "data-display-tables/UX-020-column-management-for-comparison-work.md"
+    },
+    {
+      "id": "UX-021",
+      "title": "Column Order Reflecting Data Importance",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Structure",
+      "tags": [
+        "tables",
+        "visual-hierarchy",
+        "scanning",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Users scan tables left to right. Columns placed further right receive exponentially less attention. Default column order should reflect the hierarchy of information importance — identifier first, then the most decision-relevant attributes, then supporting context.",
+      "file": "data-display-tables/UX-021-column-order-reflecting-data-importance.md"
+    },
+    {
+      "id": "UX-022",
+      "title": "Contextual Hover Actions in Data Tables",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Interaction",
+      "tags": [
+        "affordance",
+        "progressive-disclosure",
+        "tables"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Displaying action buttons for every row at all times creates visual noise that competes with the data. Revealing actions on row hover keeps the table scannable at rest while surfacing controls precisely when the user's attention is on that row.",
+      "file": "data-display-tables/UX-022-contextual-hover-actions-in-data-tables.md"
+    },
+    {
+      "id": "UX-023",
+      "title": "Correct Data Alignment in Tables",
+      "category": "Data Display & Tables",
+      "subcategory": "Typography & Formatting",
+      "tags": [
+        "grid",
+        "data-visualization",
+        "typography",
+        "tables",
+        "readability"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Alignment is not aesthetic — it's functional. Right-aligned numbers allow column-level comparison by decimal position. Left-aligned text supports natural reading flow. Centered content in a table breaks both comparison and scanning.",
+      "file": "data-display-tables/UX-023-correct-data-alignment-in-tables.md"
+    },
+    {
+      "id": "UX-024",
+      "title": "Data Tables — Support All Four Core User Tasks by Design",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Structure",
+      "tags": [
+        "tables",
+        "design-thinking",
+        "search",
+        "filtering",
+        "discoverability"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Research identifies four core tasks users perform with tables: find a specific item, compare multiple items, filter/sort to a subset, and discover unexpected patterns. Tables designed for only one task — typically \"find\" — fail the other three.",
+      "file": "data-display-tables/UX-024-data-tables-support-all-four-core-user-tasks-by-design.md"
+    },
+    {
+      "id": "UX-025",
+      "title": "Dense Numerical Display — Monospace and Column Alignment",
+      "category": "Data Display & Tables",
+      "subcategory": "Typography & Formatting",
+      "tags": [
+        "typography",
+        "data-visualization",
+        "tables"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Proportional fonts display digits at varying widths — a \"1\" is narrower than an \"8\". In number columns, this causes decimal points and digits to misalign vertically, making column comparison nearly impossible.",
+      "file": "data-display-tables/UX-025-dense-numerical-display-monospace-and-column-alignment.md"
+    },
+    {
+      "id": "UX-026",
+      "title": "Expandable Row Detail (Inline Master-Detail)",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Interaction",
+      "tags": [
+        "tables",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Full-page navigation to a detail view loses list context — users must navigate back and re-orient. Expandable rows keep the user anchored in the list while revealing detail inline.",
+      "file": "data-display-tables/UX-026-expandable-row-detail-inline-master-detail.md"
+    },
+    {
+      "id": "UX-027",
+      "title": "Expandable Row Details and Sidebar Panels",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Interaction",
+      "tags": [
+        "layout",
+        "enterprise",
+        "filtering"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "When row detail is extensive — multiple sections, media, related records — an inline expansion becomes cramped. A sidebar panel maintains the list view on the left while displaying rich detail on the right, enabling list navigation without losing context.",
+      "file": "data-display-tables/UX-027-expandable-row-details-and-sidebar-panels.md"
+    },
+    {
+      "id": "UX-028",
+      "title": "Frozen Headers and Visual Anchors in Large Tables",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Interaction",
+      "tags": [
+        "tables",
+        "infinite-scroll",
+        "navigation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "As users scroll in a large table, column headers and row identifiers disappear — forcing users to memorize what each column or row represents. Frozen headers eliminate this cognitive tax.",
+      "file": "data-display-tables/UX-028-frozen-headers-and-visual-anchors-in-large-tables.md"
+    },
+    {
+      "id": "UX-029",
+      "title": "Inline Editing with Friction Calibration",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Interaction",
+      "tags": [
+        "affordance",
+        "friction",
+        "validation",
+        "tables"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Navigating to a full form page to change a single value is high-friction overhead. Inline editing reduces the task to: click cell → edit → confirm. However, not all edits should be frictionless — destructive or high-impact edits warrant more friction.",
+      "file": "data-display-tables/UX-029-inline-editing-with-friction-calibration.md"
+    },
+    {
+      "id": "UX-030",
+      "title": "Pagination vs. Infinite Scroll — Choose by Task Type",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Interaction",
+      "tags": [
+        "infinite-scroll",
+        "workflow",
+        "navigation",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Infinite scroll optimizes for browsing and discovery. Pagination optimizes for task-based lookup — finding a specific item, returning to a known position, sharing a specific page of results.",
+      "file": "data-display-tables/UX-030-pagination-vs-infinite-scroll-choose-by-task-type.md"
+    },
+    {
+      "id": "UX-031",
+      "title": "Pagination vs. Virtual Scrolling Decision Framework",
+      "category": "Data Display & Tables",
+      "subcategory": "Performance",
+      "tags": [
+        "infinite-scroll",
+        "performance"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Virtual scrolling renders only the rows currently visible in the viewport, destroying and recreating DOM nodes as the user scrolls.",
+      "file": "data-display-tables/UX-031-pagination-vs-virtual-scrolling-decision-framework.md"
+    },
+    {
+      "id": "UX-032",
+      "title": "Row Density Controls",
+      "category": "Data Display & Tables",
+      "subcategory": "Sorting & Filtering",
+      "tags": [
+        "density",
+        "tables",
+        "customization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Users exist on a spectrum from novice (needs more whitespace, larger targets) to expert (wants maximum data density). A fixed row density serves neither well.",
+      "file": "data-display-tables/UX-032-row-density-controls.md"
+    },
+    {
+      "id": "UX-033",
+      "title": "Row-Level and Batch Actions Design in Tables",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Interaction",
+      "tags": [
+        "bulk-actions",
+        "tables"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Two distinct action patterns serve different use cases: row-level actions (delete this record) and batch actions (delete selected, export selected). Conflating these — or providing only one — forces users into inefficient single-record workflows for bulk tasks.",
+      "file": "data-display-tables/UX-033-row-level-and-batch-actions-design-in-tables.md"
+    },
+    {
+      "id": "UX-034",
+      "title": "Smart Defaults for Sort Order",
+      "category": "Data Display & Tables",
+      "subcategory": "Sorting & Filtering",
+      "tags": [
+        "filtering",
+        "defaults",
+        "tables",
+        "content-priority",
+        "serial-position-effect"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "The default sort order is the most important design decision in a table — it's what 80% of users will see without touching sort controls. The right default surfaces the most actionable data first: most recent items, highest-priority records, or items requiring attention.",
+      "file": "data-display-tables/UX-034-smart-defaults-for-sort-order.md"
+    },
+    {
+      "id": "UX-035",
+      "title": "Sortable Columns with Clear State Indicators",
+      "category": "Data Display & Tables",
+      "subcategory": "Sorting & Filtering",
+      "tags": [
+        "filtering",
+        "tables",
+        "feedback",
+        "affordance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Users need two pieces of information: which columns can be sorted (affordance), and which column is currently sorted in which direction (state).",
+      "file": "data-display-tables/UX-035-sortable-columns-with-clear-state-indicators.md"
+    },
+    {
+      "id": "UX-036",
+      "title": "Tables Over Cards for Dense Multi-Variate Data",
+      "category": "Data Display & Tables",
+      "subcategory": "Table Structure",
+      "tags": [
+        "tables",
+        "filtering",
+        "data-visualization",
+        "layout",
+        "density"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Cards are optimal for content where visual hierarchy varies per item. Tables are optimal for comparing multiple entities across the same set of attributes. When users need to compare five vendors across 12 attributes, cards force serial comparison.",
+      "file": "data-display-tables/UX-036-tables-over-cards-for-dense-multi-variate-data.md"
+    },
+    {
+      "id": "UX-037",
+      "title": "Three-Level Density System for Tables and Lists",
+      "category": "Data Display & Tables",
+      "subcategory": "Sorting & Filtering",
+      "tags": [
+        "density",
+        "design-tokens",
+        "consistency"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A consistent three-level density system across all table and list components ensures predictable behavior when users change density settings. Ad-hoc density handling per component creates inconsistency — users expect changing density to affect all lists, not just some.",
+      "file": "data-display-tables/UX-037-three-level-density-system-for-tables-and-lists.md"
+    },
+    {
+      "id": "UX-038",
+      "title": "Treemap for Hierarchical Quantitative Data",
+      "category": "Data Display & Tables",
+      "subcategory": "Data Visualization",
+      "tags": [
+        "data-visualization",
+        "visual-hierarchy"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Treemaps encode quantity as area within nested rectangles — each parent rectangle is subdivided by its children in proportion to their values. This allows users to see both the hierarchical structure and proportional magnitude simultaneously.",
+      "file": "data-display-tables/UX-038-treemap-for-hierarchical-quantitative-data.md"
+    },
+    {
+      "id": "UX-039",
+      "title": "Virtual Scrolling for Large Datasets",
+      "category": "Data Display & Tables",
+      "subcategory": "Performance",
+      "tags": [
+        "infinite-scroll",
+        "performance"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Rendering 10,000 DOM nodes simultaneously causes severe performance degradation — scroll jank, slow initial paint, high memory consumption. Virtual scrolling solves this by maintaining only 20–50 rendered rows at any time, recycling DOM nodes as the user scrolls.",
+      "file": "data-display-tables/UX-039-virtual-scrolling-for-large-datasets.md"
+    }
+  ]
+}

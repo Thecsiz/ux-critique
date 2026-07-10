@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "category_slug": "layout-visual-hierarchy",
+  "category": "Layout & Visual Hierarchy",
+  "description": "Composition, focal points, hierarchy, scanning, spacing, grouping, salience, and visual weight.",
+  "count": 12,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-425",
+      "title": "Aesthetic and Minimalist Design",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Design Principles",
+      "tags": [
+        "simplicity",
+        "visual-hierarchy",
+        "density"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Every element in a UI competes for attention. Irrelevant elements dilute the signal-to-noise ratio, making the most important information harder to find and process.",
+      "file": "layout-visual-hierarchy/UX-425-aesthetic-and-minimalist-design.md"
+    },
+    {
+      "id": "UX-426",
+      "title": "Avoid False Bottoms — Visual Continuity in Scrollable Views",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Page Composition",
+      "tags": [
+        "scanning",
+        "infinite-scroll",
+        "continuity",
+        "discoverability",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Common causes of false bottoms: - Section ends exactly at the viewport bottom with a visual boundary (border, background change, whitespace) - Content ends with a \"footer-like\" element that signals completion - Grid layouts where the last visible row appears complete",
+      "file": "layout-visual-hierarchy/UX-426-avoid-false-bottoms-visual-continuity-in-scrollable-views.md"
+    },
+    {
+      "id": "UX-427",
+      "title": "Avoid Visual Clutter — Remove Redundant Elements",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Design Principles",
+      "tags": [
+        "density",
+        "graceful-degradation",
+        "simplicity",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Redundancy adds visual weight without adding information value.",
+      "file": "layout-visual-hierarchy/UX-427-avoid-visual-clutter-remove-redundant-elements.md"
+    },
+    {
+      "id": "UX-428",
+      "title": "Avoid Visual Noise — Reduce Without Losing Capability",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Design Principles",
+      "tags": [
+        "density",
+        "simplicity",
+        "design-systems",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Visual noise is distinct from visual clutter (which is about redundant elements).",
+      "file": "layout-visual-hierarchy/UX-428-avoid-visual-noise-reduce-without-losing-capability.md"
+    },
+    {
+      "id": "UX-429",
+      "title": "Design for Scanning — Leverage F-Pattern and Layer-Cake Patterns",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Scanning Patterns",
+      "tags": [
+        "scanning",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Understanding scan patterns lets designers place critical information where eyes actually go:",
+      "file": "layout-visual-hierarchy/UX-429-design-for-scanning-leverage-f-pattern-and-layer-cake.md"
+    },
+    {
+      "id": "UX-430",
+      "title": "Make Important Information Visually Salient",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Visual Hierarchy",
+      "tags": [
+        "salience",
+        "visual-hierarchy",
+        "attention",
+        "emphasis",
+        "content-priority"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Visual salience is controlled through: - Size: larger = more important - Weight: bold > regular > light - Color: higher contrast = more attention; color can signal semantic meaning - Position: top-left gets more attention than bottom-right - Spacing: more whitespace around an…",
+      "file": "layout-visual-hierarchy/UX-430-make-important-information-visually-salient.md"
+    },
+    {
+      "id": "UX-431",
+      "title": "Peripheral Vision Determines Dashboard Character",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Page Composition",
+      "tags": [
+        "dashboard",
+        "scanning",
+        "density"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Users don't form an impression of a dashboard by reading each chart in sequence. They glance at the overall layout and form an immediate impression: - \"This is data-dense and analytical\" - \"This is high-level and executive\" - \"This is alert-focused and operational\"",
+      "file": "layout-visual-hierarchy/UX-431-peripheral-vision-determines-dashboard-character.md"
+    },
+    {
+      "id": "UX-432",
+      "title": "Proximity Creates Grouping — Gestalt Principle",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Gestalt & Grouping",
+      "tags": [
+        "proximity",
+        "visual-hierarchy",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Proximity is the most powerful and subtle grouping tool in design. It works because human visual perception automatically groups nearby elements before any deliberate reading occurs.",
+      "file": "layout-visual-hierarchy/UX-432-proximity-creates-grouping-gestalt-principle.md"
+    },
+    {
+      "id": "UX-433",
+      "title": "Sticky Primary CTAs on Long Pages",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Page Composition",
+      "tags": [
+        "layout",
+        "emphasis",
+        "engagement",
+        "accessibility"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Sticky CTAs reduce: - Scroll-to-find friction for users ready to act - Abandonment from users who can't find the action after reading - Confusion about whether the form has a submit button",
+      "file": "layout-visual-hierarchy/UX-433-sticky-primary-ctas-on-long-pages.md"
+    },
+    {
+      "id": "UX-434",
+      "title": "Visual Hierarchy Through Grouping and Weight",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Visual Hierarchy",
+      "tags": [
+        "visual-hierarchy",
+        "proximity",
+        "emphasis",
+        "typography",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Grouping: place related items near each other; separate different groups (Proximity — UX-432).",
+      "file": "layout-visual-hierarchy/UX-434-visual-hierarchy-through-grouping-and-weight.md"
+    },
+    {
+      "id": "UX-435",
+      "title": "Visual Hierarchy — Establish a Clear Type Scale",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Typography",
+      "tags": [
+        "typography",
+        "visual-hierarchy",
+        "content-structure",
+        "design-systems"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A type scale does two things: 1. Limits choices: prevents ad-hoc sizes that add visual noise 2. Creates hierarchy: each level is visually distinct from the adjacent levels",
+      "file": "layout-visual-hierarchy/UX-435-visual-hierarchy-establish-a-clear-type-scale.md"
+    },
+    {
+      "id": "UX-436",
+      "title": "Von Restorff Effect — Visual Isolation for Primary Actions",
+      "category": "Layout & Visual Hierarchy",
+      "subcategory": "Visual Hierarchy",
+      "tags": [
+        "von-restorff-effect",
+        "emphasis",
+        "attention"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "When all buttons look the same, users must read and evaluate each one to find the primary action. When the primary action is visually isolated through color, fill, size, or position, it captures attention pre-attentively — before deliberate reading.",
+      "file": "layout-visual-hierarchy/UX-436-von-restorff-effect-visual-isolation-for-primary-actions.md"
+    }
+  ]
+}

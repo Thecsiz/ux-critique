@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Critique"
+  short_description: "Prioritized UI critique with concrete, traceable fixes"
+  default_prompt: "Use $ux-critique to review this UI, prioritize the issues, and recommend concrete fixes with confidence labels and UX references."

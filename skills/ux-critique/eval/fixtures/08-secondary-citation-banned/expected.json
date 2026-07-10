@@ -1,0 +1,15 @@
+{
+  "description": "Secondary citations are disabled pending a citations[] schema. This card cites both UX-081 (primary, with a valid support span) and UX-104 (secondary, no span). The runner flags the card via multi_citation_card_count; the primary's support still verifies and the secondary is NOT silently support-checked.",
+  "issue_count": 1,
+  "cited_ids": ["UX-081", "UX-104"],
+  "invalid_ids": [],
+  "multi_citation_card_count": 1,
+  "supported_citations": ["UX-081"],
+  "unsupported_citations": [],
+  "missing_support_citations": [],
+  "validator_resolved_claim": 2,
+  "validator_quote_verified_claim": 1,
+  "validator_quote_claim_matches_reality": true,
+  "validator_copy_honest": true,
+  "grade": "Mixed"
+}

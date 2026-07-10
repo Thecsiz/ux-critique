@@ -1,0 +1,912 @@
+{
+  "schema_version": 1,
+  "category_slug": "gestalt-principles",
+  "category": "Gestalt Principles",
+  "description": "Visual grouping through proximity, similarity, continuity, closure, figure-ground, and common region.",
+  "count": 55,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-303",
+      "title": "Accessible Motion: Common Fate with prefers-reduced-motion",
+      "category": "Gestalt Principles",
+      "subcategory": "Common Fate",
+      "tags": [
+        "animation",
+        "accessibility",
+        "wcag"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "When Common Fate grouping depends entirely on movement, removing motion breaks the semantic grouping signal.",
+      "file": "gestalt-principles/UX-303-accessible-motion-common-fate-with-prefers-reduced-motion.md"
+    },
+    {
+      "id": "UX-304",
+      "title": "Buried CTA Anti-Pattern: Proximity Violation",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "emphasis",
+        "proximity",
+        "anti-pattern",
+        "engagement",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The Buried CTA anti-pattern breaks the Gestalt proximity chain between motivation and action. Users read top-to-bottom. When unrelated content interrupts the path from \"why I want this\" to \"how I get it,\" cognitive load increases and action confidence drops.",
+      "file": "gestalt-principles/UX-304-buried-cta-anti-pattern-proximity-violation.md"
+    },
+    {
+      "id": "UX-305",
+      "title": "Closure in Minimal Icon and Logo Design",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "closure",
+        "icons",
+        "simplicity",
+        "visual-hierarchy"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Fully closed, fully detailed icons carry pixel weight that makes them heavy at small sizes and visually loud in dense UIs. Closure allows designers to:",
+      "file": "gestalt-principles/UX-305-closure-in-minimal-icon-and-logo-design.md"
+    },
+    {
+      "id": "UX-306",
+      "title": "Closure to Eliminate Redundant Chart Borders",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "closure",
+        "data-visualization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A fully bordered chart says: \"I drew four lines to frame this chart.\" An open chart says: \"Here is the data.\" The brain closes the form automatically. Removing the top and right borders:",
+      "file": "gestalt-principles/UX-306-closure-to-eliminate-redundant-chart-borders.md"
+    },
+    {
+      "id": "UX-307",
+      "title": "Closure: Complete Incomplete Forms to Reduce Visual Noise",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "closure",
+        "forms",
+        "visual-hierarchy",
+        "density",
+        "input-types"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Fully bordered inputs in a long form create a grid of rectangles that competes visually with the actual data being entered.",
+      "file": "gestalt-principles/UX-307-closure-complete-incomplete-forms-to-reduce-visual-noise.md"
+    },
+    {
+      "id": "UX-308",
+      "title": "Common Fate in Animated Data Visualization",
+      "category": "Gestalt Principles",
+      "subcategory": "Common Fate",
+      "tags": [
+        "common-fate",
+        "data-visualization",
+        "animation",
+        "proximity"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Static charts use color and proximity to signal grouping. Animated charts have an additional powerful signal: synchronized motion.",
+      "file": "gestalt-principles/UX-308-common-fate-in-animated-data-visualization.md"
+    },
+    {
+      "id": "UX-309",
+      "title": "Common Fate in Drag-and-Drop Interfaces",
+      "category": "Gestalt Principles",
+      "subcategory": "Common Fate",
+      "tags": [
+        "common-fate",
+        "affordance",
+        "bulk-actions",
+        "animation"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Common Fate in drag-and-drop serves two functions:",
+      "file": "gestalt-principles/UX-309-common-fate-in-drag-and-drop-interfaces.md"
+    },
+    {
+      "id": "UX-310",
+      "title": "Common Fate in Dropdown and Accordion Animation",
+      "category": "Gestalt Principles",
+      "subcategory": "Common Fate",
+      "tags": [
+        "common-fate",
+        "modal",
+        "progressive-disclosure",
+        "animation",
+        "navigation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The chevron or arrow icon is a visual indicator of the disclosure state. It must rotate/transform at the exact same time as content expands. This synchronized motion:",
+      "file": "gestalt-principles/UX-310-common-fate-in-dropdown-and-accordion-animation.md"
+    },
+    {
+      "id": "UX-311",
+      "title": "Common Fate: Group Elements That Move in the Same Direction",
+      "category": "Gestalt Principles",
+      "subcategory": "Common Fate",
+      "tags": [
+        "common-fate",
+        "proximity",
+        "animation",
+        "salience"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Motion direction carries semantic meaning in UI: - Same direction = same group — items that exit or enter together are perceived as related - Direction = spatial model — left/right motion implies a spatial hierarchy (drill down = move right; back = move left) - Synchrony = unity…",
+      "file": "gestalt-principles/UX-311-common-fate-group-elements-that-move-in-the-same-direction.md"
+    },
+    {
+      "id": "UX-312",
+      "title": "Common Region for Dashboard KPI Containers",
+      "category": "Gestalt Principles",
+      "subcategory": "Connectedness",
+      "tags": [
+        "common-region",
+        "dashboard",
+        "kpi",
+        "data-visualization"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Without card enclosure, KPI values bleed into each other. Users must parse which number belongs to which label using proximity alone — which is fragile at small spacings and unreliable when scanning quickly.",
+      "file": "gestalt-principles/UX-312-common-region-for-dashboard-kpi-containers.md"
+    },
+    {
+      "id": "UX-313",
+      "title": "Common Region: Use Enclosure to Define Semantic Containers",
+      "category": "Gestalt Principles",
+      "subcategory": "Connectedness",
+      "tags": [
+        "common-region",
+        "proximity",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Enclosure is the most explicit grouping mechanism available to UI designers. Unlike proximity (which requires the eye to infer relationships from spacing), enclosure provides a visible boundary that leaves no ambiguity. This makes it most valuable when:",
+      "file": "gestalt-principles/UX-313-common-region-use-enclosure-to-define-semantic-containers.md"
+    },
+    {
+      "id": "UX-314",
+      "title": "Continuation Anti-Pattern: Text Color Overriding Reading Order",
+      "category": "Gestalt Principles",
+      "subcategory": "Continuation",
+      "tags": [
+        "continuity",
+        "anti-pattern",
+        "scanning",
+        "typography",
+        "color"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Color draws pre-attentive attention. When colored text or values appear across multiple columns at the same vertical position, they form an implied horizontal line that the Continuation principle causes the eye to follow — interrupting the correct vertical reading path.",
+      "file": "gestalt-principles/UX-314-continuation-anti-pattern-text-color-overriding-reading-order.md"
+    },
+    {
+      "id": "UX-315",
+      "title": "Continuation in Multi-Step Flows and Progress Indicators",
+      "category": "Gestalt Principles",
+      "subcategory": "Continuation",
+      "tags": [
+        "continuity",
+        "progress-indicator",
+        "multi-step-form",
+        "onboarding",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Without continuation signals, a multi-step form feels like a series of disconnected screens. With continuation (a stepper, progress bar, or breadcrumb), users understand: 1. Where they've been 2. Where they are now 3. Where they're going",
+      "file": "gestalt-principles/UX-315-continuation-in-multi-step-flows-and-progress-indicators.md"
+    },
+    {
+      "id": "UX-316",
+      "title": "Continuation-Based Gestalt in Infinite Scroll and Implied Content",
+      "category": "Gestalt Principles",
+      "subcategory": "Continuation",
+      "tags": [
+        "continuity",
+        "infinite-scroll",
+        "scanning",
+        "affordance"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "The Gestalt law of Continuation causes the eye to complete implied paths. A partially visible card at the scroll edge triggers the viewer's perceptual system to assume the card continues — and by extension, that more content follows.",
+      "file": "gestalt-principles/UX-316-continuation-based-gestalt-in-infinite-scroll-and-implied-content.md"
+    },
+    {
+      "id": "UX-317",
+      "title": "Continuation: Guide the Eye Along Smooth Visual Paths",
+      "category": "Gestalt Principles",
+      "subcategory": "Continuation",
+      "tags": [
+        "continuity",
+        "visual-hierarchy",
+        "layout",
+        "scanning"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Without intentional Continuation design, page layouts are navigated by the user's own scanning heuristics (usually F-pattern or visual weight-chasing). With intentional Continuation, designers can:",
+      "file": "gestalt-principles/UX-317-continuation-guide-the-eye-along-smooth-visual-paths.md"
+    },
+    {
+      "id": "UX-318",
+      "title": "Dark Mode Figure-Ground Inversion",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "figure-ground",
+        "color",
+        "contrast",
+        "accessibility",
+        "design-tokens"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "In dark mode, shadows become nearly invisible (dark shadow on dark background has no contrast). This means the primary figure-ground tool of light mode (drop shadows) fails.",
+      "file": "gestalt-principles/UX-318-dark-mode-figure-ground-inversion.md"
+    },
+    {
+      "id": "UX-319",
+      "title": "Element Connectedness Anti-Pattern: Line Charts for Categorical Data",
+      "category": "Gestalt Principles",
+      "subcategory": "Connectedness",
+      "tags": [
+        "element-connectedness",
+        "anti-pattern",
+        "data-visualization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The line chart's connecting element creates false Element Connectedness between non-connected categories. Users will interpret the line as implying: 1. The categories exist on an ordered continuum 2. Trend direction (slope) is meaningful between categories 3.",
+      "file": "gestalt-principles/UX-319-element-connectedness-anti-pattern-line-charts-for-categorical-data.md"
+    },
+    {
+      "id": "UX-320",
+      "title": "Element Connectedness via Row Banding in Tables",
+      "category": "Gestalt Principles",
+      "subcategory": "Connectedness",
+      "tags": [
+        "element-connectedness",
+        "tables",
+        "density",
+        "scanning"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "In tables wider than 5 columns, users tracking a row's data from left to right risk \"row drift\" — accidentally reading the next row's values for the final columns.",
+      "file": "gestalt-principles/UX-320-element-connectedness-via-row-banding-in-tables.md"
+    },
+    {
+      "id": "UX-321",
+      "title": "Element Connectedness: Explicitly Link Related Data Points",
+      "category": "Gestalt Principles",
+      "subcategory": "Connectedness",
+      "tags": [
+        "element-connectedness",
+        "data-visualization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "When two data points share a relationship (same user at two time points, same metric in two conditions, two entities that are connected), that relationship must be encoded visually.",
+      "file": "gestalt-principles/UX-321-element-connectedness-explicitly-link-related-data-points.md"
+    },
+    {
+      "id": "UX-322",
+      "title": "Figure-Ground Disambiguation via Focal Points",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "figure-ground",
+        "attention",
+        "visual-hierarchy",
+        "contrast"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "In an ambiguous layout (everything at similar visual weight), the Figure-Ground relationship is unstable — the brain cannot determine what's most important. This is perceived as visual noise or \"busyness.\" Users respond by either scanning randomly or abandoning.",
+      "file": "gestalt-principles/UX-322-figure-ground-disambiguation-via-focal-points.md"
+    },
+    {
+      "id": "UX-323",
+      "title": "Figure-Ground in Hero Sections and Landing Pages",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "figure-ground",
+        "layout",
+        "contrast",
+        "engagement"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Figure-Ground separation in hero sections requires creating sufficient contrast between the text/CTA (figure) and the background image (ground). The image must function as ground — recessive, supporting — rather than an attention-competing figure of its own.",
+      "file": "gestalt-principles/UX-323-figure-ground-in-hero-sections-and-landing-pages.md"
+    },
+    {
+      "id": "UX-324",
+      "title": "Figure-Ground with Modal Overlays and Drawers",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "figure-ground",
+        "modal",
+        "focus-management"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Without the overlay, modals appear to float in the page content — creating ambiguity about what's interactive. The overlay serves three functions:",
+      "file": "gestalt-principles/UX-324-figure-ground-with-modal-overlays-and-drawers.md"
+    },
+    {
+      "id": "UX-325",
+      "title": "Figure-Ground: Establish Clear Focal Layers in Every View",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "figure-ground",
+        "visual-hierarchy",
+        "elevation",
+        "attention",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Figure-Ground is the perceptual foundation of all visual hierarchy. It's not just about modals and hero images — it's about every layer of every screen. Well-designed UI has:",
+      "file": "gestalt-principles/UX-325-figure-ground-establish-clear-focal-layers-in-every-view.md"
+    },
+    {
+      "id": "UX-326",
+      "title": "Form Field Chunking via Proximity",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "proximity",
+        "forms",
+        "chunking",
+        "affordance",
+        "cognitive-load"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Long forms are cognitively taxing. Users tend to evaluate \"how much is left\" by scanning the total height of the form.",
+      "file": "gestalt-principles/UX-326-form-field-chunking-via-proximity.md"
+    },
+    {
+      "id": "UX-327",
+      "title": "Gestalt Combination: Figure-Ground + Continuation for Contextual Sidebars",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "figure-ground",
+        "continuity",
+        "desktop",
+        "design-thinking",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "A sidebar without Figure-Ground separation bleeds into the main content — users can't tell where one ends and the other begins. A sidebar without Continuation feels like a disconnected widget rather than contextual support.",
+      "file": "gestalt-principles/UX-327-gestalt-combination-figure-ground-continuation-for-contextual-sidebars.md"
+    },
+    {
+      "id": "UX-328",
+      "title": "Gestalt Combination: Proximity + Similarity + Common Region for Form Sections",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "proximity",
+        "similarity",
+        "common-region",
+        "forms",
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Each principle contributes a distinct perceptual signal:",
+      "file": "gestalt-principles/UX-328-gestalt-combination-proximity-similarity-common-region-for-form-sections.md"
+    },
+    {
+      "id": "UX-329",
+      "title": "Gestalt Combination: Similarity + Common Fate for Filter-Driven Dashboards",
+      "category": "Gestalt Principles",
+      "subcategory": "Similarity",
+      "tags": [
+        "similarity",
+        "common-fate",
+        "dashboard",
+        "filtering",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Similarity sets the baseline: \"all these cards are the same type of thing, representing equivalent data.\" Users understand they're looking at peers.",
+      "file": "gestalt-principles/UX-329-gestalt-combination-similarity-common-fate-for-filter-driven-dashboards.md"
+    },
+    {
+      "id": "UX-330",
+      "title": "Gestalt Multistability: Avoiding Ambiguous UI Elements",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "figure-ground",
+        "anti-pattern",
+        "salience"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Ambiguous UI elements force users to consciously evaluate what they're seeing before they can interact. This cognitive interruption is a form of friction that accumulates into distrust and error.",
+      "file": "gestalt-principles/UX-330-gestalt-multistability-avoiding-ambiguous-ui-elements.md"
+    },
+    {
+      "id": "UX-331",
+      "title": "Gestalt Principles Combined: Layer Multiple Principles for Maximum Clarity",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "design-thinking",
+        "proximity",
+        "similarity",
+        "common-region",
+        "visual-hierarchy",
+        "service-design"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Single-principle designs are fragile: - Proximity alone breaks if spacing is constrained (mobile, dense data) - Similarity alone breaks if stylistic variation is needed within a group - Common Region alone can feel bureaucratic and heavy if overused",
+      "file": "gestalt-principles/UX-331-gestalt-principles-combined-layer-multiple-principles-for-maximum-clarity.md"
+    },
+    {
+      "id": "UX-332",
+      "title": "Gestalt Anti-Pattern: Similarity Exploited as a Dark Pattern",
+      "category": "Gestalt Principles",
+      "subcategory": "Similarity",
+      "tags": [
+        "similarity",
+        "dark-patterns",
+        "ethics",
+        "anti-pattern"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "When both \"Subscribe\" and \"No thanks\" are styled as identical-looking buttons, Similarity signals: \"These are equivalent choices.\" This is false. The designer knows they're not equivalent — one costs money, one doesn't.",
+      "file": "gestalt-principles/UX-332-gestalt-anti-pattern-similarity-exploited-as-a-dark-pattern.md"
+    },
+    {
+      "id": "UX-333",
+      "title": "Gestalt for Accessibility: Applying Principles for Blind and Low-Vision Users",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "accessibility",
+        "wcag",
+        "screen-reader"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Gestalt principles and semantic HTML serve the same purpose: establishing structure and relationships. For sighted users, these relationships are conveyed visually. For screen reader users, they must be conveyed through HTML semantics, ARIA labels, and heading hierarchy.",
+      "file": "gestalt-principles/UX-333-gestalt-for-accessibility-applying-principles-for-blind-and-low-vision-users.md"
+    },
+    {
+      "id": "UX-334",
+      "title": "Gestalt in Data Visualization Accessibility: Multi-Dimensional Encoding",
+      "category": "Gestalt Principles",
+      "subcategory": "Similarity",
+      "tags": [
+        "accessibility",
+        "data-visualization",
+        "color-blindness",
+        "wcag"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "WCAG 1.4.1 requires that color is not the only visual means of conveying information. In charts, this means category groupings cannot rely solely on color. Multi-dimensional encoding uses additional Similarity dimensions:",
+      "file": "gestalt-principles/UX-334-gestalt-in-data-visualization-accessibility-multi-dimensional-encoding.md"
+    },
+    {
+      "id": "UX-335",
+      "title": "Glassmorphism as Layered Figure-Ground",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "figure-ground",
+        "elevation",
+        "visual-hierarchy",
+        "validation"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Glassmorphism's depth effect works because: 1. The blurred background is clearly less sharp and therefore perceptually further away (ground) 2. The glass panel is sharp, bounded, and interactive (figure) 3.",
+      "file": "gestalt-principles/UX-335-glassmorphism-as-layered-figure-ground.md"
+    },
+    {
+      "id": "UX-336",
+      "title": "Invariance for Cross-Platform Icon Recognition",
+      "category": "Gestalt Principles",
+      "subcategory": "Secondary Principles",
+      "tags": [
+        "pragnanz",
+        "icons",
+        "responsive",
+        "recognition-over-recall",
+        "consistency"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Icons that rely on fine detail, color, or exact proportions for recognition fail when those properties change. Invariant icons are recognized by their silhouette and primary form — elements that persist through scale, color, and style transformations.",
+      "file": "gestalt-principles/UX-336-invariance-for-cross-platform-icon-recognition.md"
+    },
+    {
+      "id": "UX-337",
+      "title": "Law of Prägnanz in Icon Design",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "pragnanz",
+        "icons",
+        "simplicity",
+        "visual-hierarchy",
+        "recognition-over-recall"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Over-complex icons create perceptual overhead — the brain must process unnecessary detail before recognizing the form. Prägnanz-optimized icons are recognized faster because the brain matches them to the simplest expected form without excess processing.",
+      "file": "gestalt-principles/UX-337-law-of-pragnanz-in-icon-design.md"
+    },
+    {
+      "id": "UX-338",
+      "title": "Law of Prägnanz: Design for the Simplest Interpretation",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "pragnanz",
+        "simplicity",
+        "cognitive-load",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Prägnanz is not about aesthetics — it's about cognitive efficiency. The brain automatically seeks the simplest interpretation of what it perceives. When a UI provides a simpler interpretation path, users understand it faster and with less effort.",
+      "file": "gestalt-principles/UX-338-law-of-pragnanz-design-for-the-simplest-interpretation.md"
+    },
+    {
+      "id": "UX-339",
+      "title": "Multi-Cue Similarity for Accessible Affordances",
+      "category": "Gestalt Principles",
+      "subcategory": "Similarity",
+      "tags": [
+        "similarity",
+        "accessibility",
+        "affordance",
+        "color-blindness",
+        "data-visualization"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Single-cue affordances (color only) fail for users with: - Color vision deficiency (8% of men, 0.5% of women) - High contrast mode users (Windows, macOS) - Users in bright sunlight reducing screen color accuracy - Printed materials",
+      "file": "gestalt-principles/UX-339-multi-cue-similarity-for-accessible-affordances.md"
+    },
+    {
+      "id": "UX-340",
+      "title": "Neumorphism and Figure-Ground Contrast Failure",
+      "category": "Gestalt Principles",
+      "subcategory": "Figure-Ground",
+      "tags": [
+        "elevation",
+        "figure-ground",
+        "contrast",
+        "accessibility",
+        "anti-pattern"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Figure-Ground separation requires contrast. WCAG 1.4.11 requires non-text elements (including UI components and their boundaries) to have at least 3:1 contrast ratio against adjacent colors.",
+      "file": "gestalt-principles/UX-340-neumorphism-and-figure-ground-contrast-failure.md"
+    },
+    {
+      "id": "UX-341",
+      "title": "Parallelism: Group Elements Sharing Directional Alignment",
+      "category": "Gestalt Principles",
+      "subcategory": "Secondary Principles",
+      "tags": [
+        "similarity",
+        "grid",
+        "layout",
+        "proximity"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Parallel alignment creates two types of grouping simultaneously: 1. Row groups — elements at the same vertical position (same row) 2. Column groups — elements sharing the same horizontal position (same column)",
+      "file": "gestalt-principles/UX-341-parallelism-group-elements-sharing-directional-alignment.md"
+    },
+    {
+      "id": "UX-342",
+      "title": "Past Experience / Familiarity Principle in Convention-Based Design",
+      "category": "Gestalt Principles",
+      "subcategory": "Secondary Principles",
+      "tags": [
+        "familiarity",
+        "consistency",
+        "mental-model",
+        "jakobs-law"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Convention-based design exploits Past Experience to eliminate learning cost. When a user sees a search icon (magnifying glass), they don't evaluate whether it's interactive — they already know. This is perceptual recognition rather than recall or evaluation.",
+      "file": "gestalt-principles/UX-342-past-experience-familiarity-principle-in-convention-based-design.md"
+    },
+    {
+      "id": "UX-343",
+      "title": "Proximity Anti-Pattern: USPS-Style Form Field Misalignment",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "proximity",
+        "anti-pattern",
+        "forms",
+        "grid"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Proximity requires that labels be visually closer to their own input field than to any other element. When labels float far above fields (large gaps between label and input), users must: 1. Identify a label 2. Visually scan downward to find the associated input 3.",
+      "file": "gestalt-principles/UX-343-proximity-anti-pattern-usps-style-form-field-misalignment.md"
+    },
+    {
+      "id": "UX-344",
+      "title": "Proximity in Responsive Design: Auditing Breakpoint Proximity Shifts",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "proximity",
+        "responsive",
+        "mobile",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A design that's perfectly proximate at 1280px can violate proximity at 375px. Common reflow proximity problems:",
+      "file": "gestalt-principles/UX-344-proximity-in-responsive-design-auditing-breakpoint-proximity-shifts.md"
+    },
+    {
+      "id": "UX-345",
+      "title": "Proximity: Group Related Elements with Consistent Spatial Density",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "proximity",
+        "density",
+        "layout",
+        "whitespace"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Proximity fails when: - Within-group and between-group spacings are similar (the eye can't distinguish groups) - Inconsistent within-group spacings create sub-groups that weren't intended - Large gaps within a group (broken proximity) suggest items don't belong together",
+      "file": "gestalt-principles/UX-345-proximity-group-related-elements-with-consistent-spatial-density.md"
+    },
+    {
+      "id": "UX-346",
+      "title": "Prägnanz Applied to Dashboard Information Density",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "pragnanz",
+        "dashboard",
+        "density",
+        "data-visualization",
+        "cognitive-load"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Dashboards violate Prägnanz when: 1. Too many KPIs at equal visual weight — no primary signal 2. Charts that show the same data in different visualizations (redundancy without hierarchy) 3. Data tables at full resolution when summaries would serve the primary task 4.",
+      "file": "gestalt-principles/UX-346-pragnanz-applied-to-dashboard-information-density.md"
+    },
+    {
+      "id": "UX-347",
+      "title": "Prägnanz in Progressive Disclosure",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "pragnanz",
+        "progressive-disclosure",
+        "cognitive-load",
+        "affordance",
+        "information-architecture"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Progressive disclosure leverages two cognitive science principles: 1. Prägnanz — users prefer and process the simplest interpretation fastest 2. Hick's Law — decision time increases logarithmically with the number of options",
+      "file": "gestalt-principles/UX-347-pragnanz-in-progressive-disclosure.md"
+    },
+    {
+      "id": "UX-348",
+      "title": "Similarity Anti-Pattern: Inconsistent Button Styling Breaking Affordance",
+      "category": "Gestalt Principles",
+      "subcategory": "Similarity",
+      "tags": [
+        "similarity",
+        "anti-pattern",
+        "affordance",
+        "design-systems"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "When button styles vary across pages or features, users lose the Similarity-based affordance signal. They can no longer recognize \"primary action\" by its appearance — they must read the label and evaluate context every time.",
+      "file": "gestalt-principles/UX-348-similarity-anti-pattern-inconsistent-button-styling-breaking-affordance.md"
+    },
+    {
+      "id": "UX-349",
+      "title": "Similarity-Based Design Token Consistency",
+      "category": "Gestalt Principles",
+      "subcategory": "Similarity",
+      "tags": [
+        "similarity",
+        "design-tokens",
+        "design-systems",
+        "consistency"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Similarity depends on actual visual equivalence — elements must not just intend to look the same, they must actually look the same. Hard-coded values drift. Tokens don't.",
+      "file": "gestalt-principles/UX-349-similarity-based-design-token-consistency.md"
+    },
+    {
+      "id": "UX-350",
+      "title": "Similarity-Based Responsive Touch Targets",
+      "category": "Gestalt Principles",
+      "subcategory": "Similarity",
+      "tags": [
+        "similarity",
+        "touch-targets",
+        "mobile",
+        "accessibility",
+        "responsive"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "When tappable elements have dramatically different sizes, the Similarity signal that says \"these are all interactive\" is broken.",
+      "file": "gestalt-principles/UX-350-similarity-based-responsive-touch-targets.md"
+    },
+    {
+      "id": "UX-351",
+      "title": "Similarity: Encode Function Through Consistent Visual Attributes",
+      "category": "Gestalt Principles",
+      "subcategory": "Similarity",
+      "tags": [
+        "similarity",
+        "affordance",
+        "design-tokens",
+        "design-systems"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Every visual attribute used consistently becomes a Similarity encoding of function: - Color → role (primary action = blue, destructive = red, success = green) - Shape → component type (pill = badge, rectangle = button, circle = avatar) - Typography → hierarchy (h1 = page title,…",
+      "file": "gestalt-principles/UX-351-similarity-encode-function-through-consistent-visual-attributes.md"
+    },
+    {
+      "id": "UX-352",
+      "title": "Selective Enclosure to Create Dashboard Hierarchy",
+      "category": "Gestalt Principles",
+      "subcategory": "Connectedness",
+      "tags": [
+        "common-region",
+        "dashboard",
+        "visual-hierarchy",
+        "emphasis"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Common Region is a binary principle when applied uniformly — everything either is or isn't enclosed. Selective enclosure uses it as a gradient to create depth:",
+      "file": "gestalt-principles/UX-352-selective-enclosure-to-create-dashboard-hierarchy.md"
+    },
+    {
+      "id": "UX-353",
+      "title": "Symmetry for Dashboard Layout Structural Signaling",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "proximity",
+        "dashboard",
+        "layout",
+        "visual-hierarchy",
+        "grid"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "A fully symmetric dashboard says: \"Everything here is equally important.\" A fully asymmetric dashboard says: \"Navigate this hierarchy.\" Neither is always correct. The ideal dashboard layout uses symmetry strategically:",
+      "file": "gestalt-principles/UX-353-symmetry-for-dashboard-layout-structural-signaling.md"
+    },
+    {
+      "id": "UX-354",
+      "title": "Symmetry: Signal Equivalence and Stability Through Mirrored Layouts",
+      "category": "Gestalt Principles",
+      "subcategory": "Closure & Symmetry",
+      "tags": [
+        "proximity",
+        "consistency",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Bilateral symmetry (left-right mirror) is the strongest symmetry type perceptually. It communicates: 1. Equivalence — both sides present options of equal standing 2. Stability — the layout is balanced, not biased 3.",
+      "file": "gestalt-principles/UX-354-symmetry-signal-equivalence-and-stability-through-mirrored-layouts.md"
+    },
+    {
+      "id": "UX-355",
+      "title": "Synchrony: Group Elements That Change State Simultaneously",
+      "category": "Gestalt Principles",
+      "subcategory": "Secondary Principles",
+      "tags": [
+        "common-fate",
+        "feedback",
+        "animation",
+        "proximity",
+        "affordance"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "When a user performs an action and multiple UI elements respond, those elements must respond simultaneously to be perceived as a unified system response. Sequential or staggered responses create the impression of multiple independent events rather than one coherent response.",
+      "file": "gestalt-principles/UX-355-synchrony-group-elements-that-change-state-simultaneously.md"
+    },
+    {
+      "id": "UX-356",
+      "title": "Uniform Connectedness: Use Visual Links to Define Object Identity",
+      "category": "Gestalt Principles",
+      "subcategory": "Connectedness",
+      "tags": [
+        "element-connectedness",
+        "consistency",
+        "proximity",
+        "design-systems"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Complex UI components (list items, form fields, cards with metadata) consist of multiple elements that must be perceived as a single interactive unit. Uniform Connectedness achieves this through:",
+      "file": "gestalt-principles/UX-356-uniform-connectedness-use-visual-links-to-define-object-identity.md"
+    },
+    {
+      "id": "UX-357",
+      "title": "Whitespace-Based Navigation Separation",
+      "category": "Gestalt Principles",
+      "subcategory": "Proximity",
+      "tags": [
+        "proximity",
+        "whitespace",
+        "navigation",
+        "figure-ground",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Borders and dividers between navigation groups add visual noise — they require the eye to process additional marks that carry no information beyond what the whitespace already communicates.",
+      "file": "gestalt-principles/UX-357-whitespace-based-navigation-separation.md"
+    }
+  ]
+}

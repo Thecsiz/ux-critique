@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "category_slug": "cognitive-load",
+  "category": "Cognitive Load",
+  "description": "Working memory, comprehension cost, complexity, attention, recognition, and progressive disclosure.",
+  "count": 30,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-081",
+      "title": "Affordance Clarity: Make Interactivity Self-Evident",
+      "category": "Cognitive Load",
+      "subcategory": "Perceptual Processing",
+      "tags": [
+        "affordance",
+        "engagement",
+        "visual-hierarchy",
+        "discoverability",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "An affordance (Don Norman, The Design of Everyday Things, 1988) is a property of an object that suggests how it should be used. A door handle affords pulling; a flat plate affords pushing.",
+      "file": "cognitive-load/UX-081-affordance-clarity-make-interactivity-self-evident.md"
+    },
+    {
+      "id": "UX-082",
+      "title": "Attention Residue Reduction: Minimize Context Switching in Multi-Panel UIs",
+      "category": "Cognitive Load",
+      "subcategory": "Attention Management",
+      "tags": [
+        "attention",
+        "cognitive-load",
+        "focus-management",
+        "desktop",
+        "power-users"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Attention residue (Sophie Leroy, 2009): When you switch from one task to another, part of your attention stays with the previous task — creating \"attention residue.\" This residue reduces cognitive performance on the new task until it dissipates.",
+      "file": "cognitive-load/UX-082-attention-residue-reduction-minimize-context-switching-in-multi-panel-uis.md"
+    },
+    {
+      "id": "UX-083",
+      "title": "Avoid the Redundancy Effect: Don't Duplicate What Users Already Know",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "cognitive-load",
+        "product-tour",
+        "simplicity"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The Redundancy Effect (Sweller et al., 1998, Cognitive Load Theory): Presenting the same information in multiple forms simultaneously increases cognitive load rather than reducing it.",
+      "file": "cognitive-load/UX-083-avoid-the-redundancy-effect-dont-duplicate-what-users-already-know.md"
+    },
+    {
+      "id": "UX-084",
+      "title": "Banner Blindness Prevention: Don't Let Critical Content Look Like an Ad",
+      "category": "Cognitive Load",
+      "subcategory": "Attention Management",
+      "tags": [
+        "banner-blindness",
+        "enterprise",
+        "attention",
+        "visual-hierarchy"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Banner blindness (Nielsen, 1997; Benway, 1998): Users learn to ignore visual elements that look like advertisements, banners, or promotional content — even when the content is important.",
+      "file": "cognitive-load/UX-084-banner-blindness-prevention-dont-let-critical-content-look-like-an-ad.md"
+    },
+    {
+      "id": "UX-085",
+      "title": "Change Blindness Prevention: Make State Changes Unmistakable",
+      "category": "Cognitive Load",
+      "subcategory": "Perceptual Processing",
+      "tags": [
+        "banner-blindness",
+        "feedback",
+        "animation",
+        "discoverability"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Change blindness (Rensink et al., 1997): A perceptual phenomenon where people fail to notice changes in a visual scene, particularly when the change is small, occurs during a visual disruption, or happens outside the current focus of attention.",
+      "file": "cognitive-load/UX-085-change-blindness-prevention-make-state-changes-unmistakable.md"
+    },
+    {
+      "id": "UX-086",
+      "title": "Chunking: Grouping Information Into Meaningful Units",
+      "category": "Cognitive Load",
+      "subcategory": "Memory Load",
+      "tags": [
+        "chunking",
+        "proximity",
+        "information-architecture"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Chunking (George Miller, 1956): The brain groups individual pieces of information into meaningful \"chunks\" for more efficient processing and memory storage.",
+      "file": "cognitive-load/UX-086-chunking-grouping-information-into-meaningful-units.md"
+    },
+    {
+      "id": "UX-087",
+      "title": "Cognitive Mapping Support: Give Users a Map of the System",
+      "category": "Cognitive Load",
+      "subcategory": "Memory Load",
+      "tags": [
+        "mental-model",
+        "navigation",
+        "information-architecture"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A cognitive map is a mental representation of a spatial or conceptual environment. Users build cognitive maps of digital products — they learn where things are, how sections relate, and how to navigate between them.",
+      "file": "cognitive-load/UX-087-cognitive-mapping-support-give-users-a-map-of-the-system.md"
+    },
+    {
+      "id": "UX-088",
+      "title": "Cognitive Tunneling Defense: Protect Critical Info in Stressed Users",
+      "category": "Cognitive Load",
+      "subcategory": "Attention Management",
+      "tags": [
+        "attention",
+        "cognitive-load",
+        "safety"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Cognitive tunneling (also called tunnel vision or attentional tunneling) is a psychological phenomenon where under stress, task demands, or cognitive load, attention narrows to a single focal point, and peripheral or secondary information is missed — even if objectively visible.",
+      "file": "cognitive-load/UX-088-cognitive-tunneling-defense-protect-critical-info-in-stressed-users.md"
+    },
+    {
+      "id": "UX-089",
+      "title": "Cognitive Offloading: Make the Interface a Working Memory Substitute",
+      "category": "Cognitive Load",
+      "subcategory": "Memory Load",
+      "tags": [
+        "chunking",
+        "navigation",
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Cognitive offloading (Risko & Gilbert, 2016) is the use of physical or digital aids to reduce the burden on internal cognitive resources. Writing notes, setting reminders, and using checklists are classic examples.",
+      "file": "cognitive-load/UX-089-cognitive-offloading-make-the-interface-a-working-memory-substitute.md"
+    },
+    {
+      "id": "UX-090",
+      "title": "Decision Fatigue Reduction: Front-Load Critical Choices",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "decision-fatigue",
+        "choice-architecture",
+        "forms",
+        "multi-step-form"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Decision fatigue (Roy Baumeister, 2000s): Decision-making is cognitively expensive, and the quality of decisions deteriorates after extended decision-making. Judges in parole hearings grant more favorable outcomes earlier in the day than later (Danziger et al., 2011).",
+      "file": "cognitive-load/UX-090-decision-fatigue-reduction-front-load-critical-choices.md"
+    },
+    {
+      "id": "UX-091",
+      "title": "Dual-Process Design: Route Routine Actions to System 1",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "dual-process-theory",
+        "ai-assistance",
+        "habit-formation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Kahneman's Dual Process Theory (UX-078 covers the foundational theory). This entry focuses specifically on the design strategy of routing different interaction types to the appropriate cognitive system.",
+      "file": "cognitive-load/UX-091-dual-process-design-route-routine-actions-to-system-1.md"
+    },
+    {
+      "id": "UX-092",
+      "title": "Element Interactivity Management: Decouple Interconnected Decisions",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "cognitive-load",
+        "decision-fatigue",
+        "forms"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Element interactivity (Sweller, Cognitive Load Theory): When multiple information elements must be simultaneously considered because they are interdependent, cognitive load is multiplicatively higher than when each element can be considered independently.",
+      "file": "cognitive-load/UX-092-element-interactivity-management-decouple-interconnected-decisions.md"
+    },
+    {
+      "id": "UX-093",
+      "title": "Eliminate Extraneous Load: Design-Driven Complexity Reduction",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "cognitive-load",
+        "density",
+        "simplicity",
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Extraneous cognitive load (Sweller, Cognitive Load Theory, 1988): Cognitive load caused by the design of the instructional or interface material itself — not by the inherent complexity of the content (intrinsic load) or the construction of new mental schemas (germane load).",
+      "file": "cognitive-load/UX-093-eliminate-extraneous-load-design-driven-complexity-reduction.md"
+    },
+    {
+      "id": "UX-094",
+      "title": "Expertise Reversal Adaptation: Adaptive UI for Novice and Expert Users",
+      "category": "Cognitive Load",
+      "subcategory": "Learning Curves",
+      "tags": [
+        "cognitive-load",
+        "customization",
+        "power-users",
+        "progressive-disclosure"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The Expertise Reversal Effect (Kalyuga et al., 2003, from Cognitive Load Theory): Instructional techniques that reduce cognitive load for novices can increase load for experts.",
+      "file": "cognitive-load/UX-094-expertise-reversal-adaptation-adaptive-ui-for-novice-and-expert-users.md"
+    },
+    {
+      "id": "UX-095",
+      "title": "Fix the Split-Attention Effect: Co-Locate Labels With Their Referents",
+      "category": "Cognitive Load",
+      "subcategory": "Perceptual Processing",
+      "tags": [
+        "cognitive-load",
+        "forms",
+        "tables",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The Split-Attention Effect (Sweller, 1988; Tarmizi & Sweller, 1988): When learners must mentally integrate information from multiple physically separated sources, cognitive load increases because the integration itself requires effort.",
+      "file": "cognitive-load/UX-095-fix-the-split-attention-effect-co-locate-labels-with-their-referents.md"
+    },
+    {
+      "id": "UX-096",
+      "title": "Form Cognitive Load: Structure, Transparency, Clarity, and Support",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "forms",
+        "cognitive-load",
+        "input-types",
+        "validation",
+        "microcopy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Forms impose four categories of cognitive load on users:",
+      "file": "cognitive-load/UX-096-form-cognitive-load-structure-transparency-clarity-and-support.md"
+    },
+    {
+      "id": "UX-097",
+      "title": "Germane Load Support: Design for Schema Building in Learning Interfaces",
+      "category": "Cognitive Load",
+      "subcategory": "Learning Curves",
+      "tags": [
+        "cognitive-load",
+        "mental-model",
+        "product-tour",
+        "onboarding"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Germane load (Sweller, van Merriënboer & Paas, 1998): The cognitive effort devoted to constructing and automating schemas — mental frameworks that organize knowledge for efficient future use. Unlike extraneous load (which is waste), germane load is productive.",
+      "file": "cognitive-load/UX-097-germane-load-support-design-for-schema-building-in-learning-interfaces.md"
+    },
+    {
+      "id": "UX-098",
+      "title": "Hick's Law: Minimize Choices at Decision Points",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "hicks-law",
+        "choice-architecture",
+        "navigation",
+        "cognitive-load"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Hick's Law (W.E. Hick, 1952; R. Hyman, 1953): Decision time increases logarithmically with the number of choices. Formally: T = b × log₂(n + 1) where T = reaction time, n = number of options, b = empirical constant.",
+      "file": "cognitive-load/UX-098-hicks-law-minimize-choices-at-decision-points.md"
+    },
+    {
+      "id": "UX-099",
+      "title": "Inattentional Blindness Mitigation: Don't Rely on Peripheral Visibility",
+      "category": "Cognitive Load",
+      "subcategory": "Attention Management",
+      "tags": [
+        "banner-blindness",
+        "attention",
+        "scanning",
+        "enterprise",
+        "discoverability"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Inattentional blindness (Mack & Rock, 1998; Simons & Chabris, 1999): When attention is focused on a specific task or area, people can fail to notice clearly visible objects or events outside their attention focus — even when those objects are in their visual field.",
+      "file": "cognitive-load/UX-099-inattentional-blindness-mitigation-dont-rely-on-peripheral-visibility.md"
+    },
+    {
+      "id": "UX-100",
+      "title": "Intrinsic Load Management: Scaffold High-Complexity Tasks Sequentially",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "cognitive-load",
+        "progressive-disclosure",
+        "workflow",
+        "multi-step-form"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Intrinsic cognitive load (Sweller, 1988): The inherent complexity of the content or task itself — the number of interacting elements that must be understood simultaneously.",
+      "file": "cognitive-load/UX-100-intrinsic-load-management-scaffold-high-complexity-tasks-sequentially.md"
+    },
+    {
+      "id": "UX-101",
+      "title": "Mental Model Alignment: Bridge the Gap Between User Expectations and System Behavior",
+      "category": "Cognitive Load",
+      "subcategory": "Memory Load",
+      "tags": [
+        "mental-model",
+        "familiarity",
+        "consistency",
+        "discoverability"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "A mental model (Don Norman, 1983) is the user's understanding of how a system works — their internal representation of the system's structure, behavior, and relationships.",
+      "file": "cognitive-load/UX-101-mental-model-alignment-bridge-the-gap-between-user-expectations-and-system-behavior.md"
+    },
+    {
+      "id": "UX-102",
+      "title": "Micro-interaction Feedback: Close the Gulf of Evaluation Instantly",
+      "category": "Cognitive Load",
+      "subcategory": "Perceptual Processing",
+      "tags": [
+        "animation",
+        "feedback",
+        "doherty-threshold"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Don Norman's Gulf of Evaluation (The Design of Everyday Things, 1988): The gap between the actual state of the system and a user's perception of that state. When users act on a system, they need feedback to understand whether the action had the intended effect.",
+      "file": "cognitive-load/UX-102-micro-interaction-feedback-close-the-gulf-of-evaluation-instantly.md"
+    },
+    {
+      "id": "UX-103",
+      "title": "Modality Effect: Pair Visual Content With Audio Narration for Complex Instructions",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "cognitive-load",
+        "accessibility",
+        "content-structure",
+        "product-tour"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The Modality Effect (Sweller; Mayer, Moreno, 1998): Learning is enhanced when visual content is paired with audio narration rather than on-screen text, for complex instructional material.",
+      "file": "cognitive-load/UX-103-modality-effect-pair-visual-content-with-audio-narration-for-complex-instructions.md"
+    },
+    {
+      "id": "UX-104",
+      "title": "Progressive Disclosure: Reveal Complexity on Demand",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "progressive-disclosure",
+        "information-architecture",
+        "cognitive-load",
+        "simplicity",
+        "configuration"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Progressive disclosure (Nielsen, 2006): An interaction design pattern that sequences information and actions so users receive only what they need for their current task, with additional complexity available on demand.",
+      "file": "cognitive-load/UX-104-progressive-disclosure-reveal-complexity-on-demand.md"
+    },
+    {
+      "id": "UX-105",
+      "title": "Recognition Over Recall: Minimize Memory Requirements",
+      "category": "Cognitive Load",
+      "subcategory": "Memory Load",
+      "tags": [
+        "recognition-over-recall",
+        "chunking",
+        "usability-testing",
+        "cognitive-load"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Recognition vs. recall (Nielsen's Heuristic #6): Recognition is identifying a correct item from a presented set; recall is generating the correct answer from memory without cues. Recognition is significantly easier and less cognitively demanding than recall.",
+      "file": "cognitive-load/UX-105-recognition-over-recall-minimize-memory-requirements.md"
+    },
+    {
+      "id": "UX-106",
+      "title": "Schema Exploitation: Leverage Familiar Patterns to Reduce Learning Overhead",
+      "category": "Cognitive Load",
+      "subcategory": "Learning Curves",
+      "tags": [
+        "mental-model",
+        "consistency",
+        "jakobs-law",
+        "familiarity",
+        "recognition-over-recall"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A schema (Bartlett, 1932; Sweller, 1988) is a cognitive framework — a pre-existing organized knowledge structure that allows new information to be processed using existing knowledge. Schemas are built through experience and enable efficient pattern recognition.",
+      "file": "cognitive-load/UX-106-schema-exploitation-leverage-familiar-patterns-to-reduce-learning-overhead.md"
+    },
+    {
+      "id": "UX-107",
+      "title": "Selective Attention Design: Create One Clear Focal Point Per Screen",
+      "category": "Cognitive Load",
+      "subcategory": "Attention Management",
+      "tags": [
+        "attention",
+        "visual-hierarchy",
+        "emphasis",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Selective attention (Treisman, 1964): The brain's ability to focus on a specific subset of available sensory information while filtering out the rest. The visual attention system can be guided by design.",
+      "file": "cognitive-load/UX-107-selective-attention-design-create-one-clear-focal-point-per-screen.md"
+    },
+    {
+      "id": "UX-108",
+      "title": "Temporal Discounting Alignment: Make Immediate Value Visible",
+      "category": "Cognitive Load",
+      "subcategory": "Processing Load",
+      "tags": [
+        "loss-aversion",
+        "activation",
+        "motivation",
+        "onboarding"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Temporal discounting is the tendency to assign lower value to future rewards than to immediate ones, at a steeper-than-rational rate.",
+      "file": "cognitive-load/UX-108-temporal-discounting-alignment-make-immediate-value-visible.md"
+    },
+    {
+      "id": "UX-109",
+      "title": "Visual Hierarchy as Cognitive Load Management",
+      "category": "Cognitive Load",
+      "subcategory": "Perceptual Processing",
+      "tags": [
+        "visual-hierarchy",
+        "typography",
+        "emphasis",
+        "contrast",
+        "cognitive-load"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Visual hierarchy is the organization of design elements to communicate relative importance and guide attention in a specific sequence. It exploits pre-attentive visual processing to guide attention without conscious effort.",
+      "file": "cognitive-load/UX-109-visual-hierarchy-as-cognitive-load-management.md"
+    },
+    {
+      "id": "UX-110",
+      "title": "Working Memory Window Design: Limit Simultaneously Active Elements",
+      "category": "Cognitive Load",
+      "subcategory": "Memory Load",
+      "tags": [
+        "chunking",
+        "cognitive-load",
+        "millers-law",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Working memory is the cognitive system that holds and manipulates information in active consciousness. Unlike long-term memory (effectively unlimited storage), working memory is severely limited:",
+      "file": "cognitive-load/UX-110-working-memory-window-design-limit-simultaneously-active-elements.md"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "category_slug": "accessibility",
+  "category": "Accessibility",
+  "description": "Access needs, assistive technology, contrast, keyboard use, semantics, and inclusive interaction.",
+  "count": 12,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-040",
+      "title": "Color Contrast — Minimum 4.5:1 for Normal Text",
+      "category": "Accessibility",
+      "subcategory": "Color & Contrast",
+      "tags": [
+        "color-blindness",
+        "wcag",
+        "readability",
+        "accessibility",
+        "typography"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The WCAG 2.1 Success Criterion 1.4.3 (Contrast — Minimum) requires a contrast ratio of at least 4.5:1 between text foreground and background for normal-sized text (below 18pt / 14pt bold). Large text (18pt+ or 14pt+ bold) requires 3:1. Enhanced level AAA requires 7:1.",
+      "file": "accessibility/UX-040-color-contrast-minimum-451-for-normal-text.md"
+    },
+    {
+      "id": "UX-041",
+      "title": "Cultural Context in Color and Symbol Interpretation",
+      "category": "Accessibility",
+      "subcategory": "Color & Contrast",
+      "tags": [
+        "color-blindness",
+        "accessibility",
+        "icons"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Color and symbol meaning is not universal — it is culturally constructed. What signals trust in one market can signal danger or mourning in another.",
+      "file": "accessibility/UX-041-cultural-context-in-color-and-symbol-interpretation.md"
+    },
+    {
+      "id": "UX-042",
+      "title": "Data Visualization Accessibility",
+      "category": "Accessibility",
+      "subcategory": "Screen Readers",
+      "tags": [
+        "data-visualization",
+        "accessibility",
+        "screen-reader",
+        "color-blindness"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Data visualizations fail accessibility in multiple simultaneous dimensions: they often encode meaning through color alone, lack text alternatives, are rendered as non-interactive SVG or canvas elements invisible to screen readers, and use small text or low-contrast labels.",
+      "file": "accessibility/UX-042-data-visualization-accessibility.md"
+    },
+    {
+      "id": "UX-043",
+      "title": "Full Keyboard Accessibility for All Interactive Elements",
+      "category": "Accessibility",
+      "subcategory": "Keyboard & Focus",
+      "tags": [
+        "keyboard",
+        "accessibility",
+        "wcag",
+        "focus-management",
+        "affordance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "WCAG 2.1 Success Criterion 2.1.1 (Keyboard) requires that all functionality be operable via keyboard, unless the functionality requires path-dependent input (e.g., freehand drawing).",
+      "file": "accessibility/UX-043-full-keyboard-accessibility-for-all-interactive-elements.md"
+    },
+    {
+      "id": "UX-044",
+      "title": "Keyboard Navigation with Tab Focus Management",
+      "category": "Accessibility",
+      "subcategory": "Keyboard & Focus",
+      "tags": [
+        "keyboard",
+        "focus-management",
+        "accessibility",
+        "navigation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Tab focus management is the practice of controlling which elements receive keyboard focus and in what order when a user presses Tab.",
+      "file": "accessibility/UX-044-keyboard-navigation-with-tab-focus-management.md"
+    },
+    {
+      "id": "UX-045",
+      "title": "Keyboard-Accessible Drag and Drop",
+      "category": "Accessibility",
+      "subcategory": "Keyboard & Focus",
+      "tags": [
+        "affordance",
+        "keyboard",
+        "accessibility",
+        "wcag"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Drag and drop is inherently a mouse-centric interaction. It requires fine motor control over the pointing device — a capability that many users with motor disabilities do not have. Additionally, screen reader users operate primarily via keyboard and cannot initiate drag events.",
+      "file": "accessibility/UX-045-keyboard-accessible-drag-and-drop.md"
+    },
+    {
+      "id": "UX-046",
+      "title": "Keyboard-Navigable Modals and Focus Trapping",
+      "category": "Accessibility",
+      "subcategory": "Keyboard & Focus",
+      "tags": [
+        "modal",
+        "focus-management",
+        "keyboard",
+        "accessibility",
+        "screen-reader"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A modal dialog is a UI pattern that intentionally interrupts the user's workflow to request attention or input. For this pattern to be accessible, focus must be constrained within the modal while it is open — this is called a focus trap.",
+      "file": "accessibility/UX-046-keyboard-navigable-modals-and-focus-trapping.md"
+    },
+    {
+      "id": "UX-047",
+      "title": "Meaningful Alternative Text for Images and Data Visualizations",
+      "category": "Accessibility",
+      "subcategory": "Screen Readers",
+      "tags": [
+        "accessibility",
+        "screen-reader",
+        "wcag"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Alternative text (alt text) is the text description of an image read aloud by screen readers to users who cannot see the image. When alt text is absent, wrong, or generic (\"image.jpg\", \"photo\"), blind and low-vision users lose access to the information the image communicates.",
+      "file": "accessibility/UX-047-meaningful-alternative-text-for-images-and-data-visualizations.md"
+    },
+    {
+      "id": "UX-048",
+      "title": "Minimum Target Size — 44x44px",
+      "category": "Accessibility",
+      "subcategory": "Touch Targets",
+      "tags": [
+        "touch-targets",
+        "mobile",
+        "accessibility",
+        "wcag"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The human fingertip's contact area averages 10–14mm in diameter. Tap targets smaller than 9mm (34px at 96dpi, 44pt at standard iOS resolution) produce significantly elevated error rates — users miss and activate adjacent elements.",
+      "file": "accessibility/UX-048-minimum-target-size-44x44px.md"
+    },
+    {
+      "id": "UX-049",
+      "title": "Never Rely on Color Alone to Convey Information",
+      "category": "Accessibility",
+      "subcategory": "Color & Contrast",
+      "tags": [
+        "color-blindness",
+        "wcag",
+        "accessibility",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "WCAG 2.1 SC 1.4.1 (Use of Color) states: \"Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.\"",
+      "file": "accessibility/UX-049-never-rely-on-color-alone-to-convey-information.md"
+    },
+    {
+      "id": "UX-050",
+      "title": "Semantic HTML and ARIA Roles",
+      "category": "Accessibility",
+      "subcategory": "Screen Readers",
+      "tags": [
+        "screen-reader",
+        "accessibility",
+        "wcag"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Semantic HTML means using HTML elements for their intended purpose: for actions, for navigation, – for headings, for navigation landmarks, for main content, for secondary content, for forms.",
+      "file": "accessibility/UX-050-semantic-html-and-aria-roles.md"
+    },
+    {
+      "id": "UX-051",
+      "title": "Visible Focus Indicators",
+      "category": "Accessibility",
+      "subcategory": "Keyboard & Focus",
+      "tags": [
+        "focus-management",
+        "keyboard",
+        "accessibility",
+        "wcag"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A focus indicator is the visual outline or highlight that shows which element currently has keyboard focus. When a user navigates with Tab, they need to see where they are — without a focus indicator, keyboard navigation is like navigating with your eyes closed.",
+      "file": "accessibility/UX-051-visible-focus-indicators.md"
+    }
+  ]
+}

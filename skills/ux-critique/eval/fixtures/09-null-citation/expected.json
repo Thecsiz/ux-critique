@@ -1,0 +1,17 @@
+{
+  "description": "A finding may survive the explicit validator degrade path with citation null. The renderer must show the no-citation state without inventing a UX ID or Support excerpt.",
+  "issue_count": 1,
+  "cited_ids": [],
+  "invalid_ids": [],
+  "duplicate_citation_ids": [],
+  "multi_citation_card_count": 0,
+  "supported_citations": [],
+  "unsupported_citations": [],
+  "missing_support_citations": [],
+  "validator_resolved_claim": 0,
+  "validator_claim_matches_reality": true,
+  "validator_quote_verified_claim": 0,
+  "validator_quote_claim_matches_reality": true,
+  "validator_copy_honest": true,
+  "grade": "Mixed"
+}

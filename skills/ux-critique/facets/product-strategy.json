@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "category_slug": "product-strategy",
+  "category": "Product Strategy",
+  "description": "Product value, feature fit, prioritization, scope, adoption, outcomes, and discovery-delivery choices.",
+  "count": 16,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-457",
+      "title": "Appetite Setting — Time Budget Before Solution Design",
+      "category": "Product Strategy",
+      "subcategory": "Scoping & Delivery",
+      "tags": [
+        "prioritization",
+        "iteration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Traditional estimates ask \"How long will this take?\" after designing the solution. Appetite-setting inverts this: \"How long are we willing to spend on this?\" before designing anything.",
+      "file": "product-strategy/UX-457-appetite-setting-time-budget-before-solution-design.md"
+    },
+    {
+      "id": "UX-458",
+      "title": "Continuous Research Cadence",
+      "category": "Product Strategy",
+      "subcategory": "Process & Tracking",
+      "tags": [
+        "user-research",
+        "iteration",
+        "feedback"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Teresa Torres' Continuous Discovery Habits framework: \"At minimum, weekly touchpoints with customers, by the product team, in pursuit of a desired outcome.\"",
+      "file": "product-strategy/UX-458-continuous-research-cadence.md"
+    },
+    {
+      "id": "UX-459",
+      "title": "Dual-Track Agile — Continuous Discovery and Delivery",
+      "category": "Product Strategy",
+      "subcategory": "Process & Tracking",
+      "tags": [
+        "user-research",
+        "iteration",
+        "discoverability",
+        "design-thinking"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Two tracks running in parallel: - Discovery track: research → problem definition → solution concepts → validation (1–2 sprints ahead of delivery) - Delivery track: implementation → testing → release of validated work",
+      "file": "product-strategy/UX-459-dual-track-agile-continuous-discovery-and-delivery.md"
+    },
+    {
+      "id": "UX-460",
+      "title": "HEART Framework for UX Quality Measurement",
+      "category": "Product Strategy",
+      "subcategory": "Measurement",
+      "tags": [
+        "metrics"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "HEART stands for: - H — Happiness: user satisfaction, ease of use, NPS (survey-based) - E — Engagement: depth and frequency of use (logins/week, features used per session) - A — Adoption: new users who successfully onboard (% completing key first action) - R — Retention: users…",
+      "file": "product-strategy/UX-460-heart-framework-for-ux-quality-measurement.md"
+    },
+    {
+      "id": "UX-461",
+      "title": "Hill Charts for Progress Tracking",
+      "category": "Product Strategy",
+      "subcategory": "Process & Tracking",
+      "tags": [
+        "metrics",
+        "iteration",
+        "progress-indicator"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The insight: uncertainty is riskier than remaining work. A task that's 90% done but still on the \"figuring it out\" side of the hill is riskier than a task that's 30% done but has a clear execution path.",
+      "file": "product-strategy/UX-461-hill-charts-for-progress-tracking.md"
+    },
+    {
+      "id": "UX-462",
+      "title": "IDEO Iceberg Model for Systems Thinking in Design",
+      "category": "Product Strategy",
+      "subcategory": "Systems Thinking",
+      "tags": [
+        "service-design",
+        "design-thinking"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The four levels: 1. Events (visible): the specific incident or complaint (\"users can't find Help\") 2. Patterns: recurring behaviors that produce the event (\"users always skip the tour\") 3.",
+      "file": "product-strategy/UX-462-ideo-iceberg-model-for-systems-thinking-in-design.md"
+    },
+    {
+      "id": "UX-463",
+      "title": "Identifying and Eliminating Rabbit Holes Before Building",
+      "category": "Product Strategy",
+      "subcategory": "Scoping & Delivery",
+      "tags": [
+        "prioritization",
+        "information-architecture",
+        "iteration",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "From Shape Up: \"A rabbit hole is a question that we know will take disproportionate time to resolve given its value to the project. The solution is to explicitly call out rabbit holes and make a decision about how to handle them before the project starts.\"",
+      "file": "product-strategy/UX-463-identifying-and-eliminating-rabbit-holes-before-building.md"
+    },
+    {
+      "id": "UX-464",
+      "title": "Intrinsic Motivation Over Extrinsic Rewards in Enterprise Tools",
+      "category": "Product Strategy",
+      "subcategory": "Motivation Design",
+      "tags": [
+        "motivation",
+        "enterprise",
+        "engagement",
+        "gamification",
+        "design-thinking"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Self-Determination Theory (Ryan & Deci) identifies three sources of intrinsic motivation: - Autonomy: control over how you do your work - Competence: feeling effective and capable - Relatedness: connection to colleagues and shared goals",
+      "file": "product-strategy/UX-464-intrinsic-motivation-over-extrinsic-rewards-in-enterprise.md"
+    },
+    {
+      "id": "UX-465",
+      "title": "Kano Model for Feature Prioritization",
+      "category": "Product Strategy",
+      "subcategory": "Prioritization",
+      "tags": [
+        "prioritization",
+        "emotional-design"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Must-be (Basic): features users expect. Not having them causes strong dissatisfaction; having them doesn't increase satisfaction. (e.g., basic sorting in a data table, save functionality)",
+      "file": "product-strategy/UX-465-kano-model-for-feature-prioritization.md"
+    },
+    {
+      "id": "UX-466",
+      "title": "Merging Similar Functions — Reduce Feature Fragmentation",
+      "category": "Product Strategy",
+      "subcategory": "Systems Thinking",
+      "tags": [
+        "design-systems",
+        "simplicity",
+        "information-architecture",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Feature fragmentation increases cognitive load (users must learn multiple paths to similar outcomes) and creates maintenance burden (the same capability in 3 places means 3 places to maintain and update).",
+      "file": "product-strategy/UX-466-merging-similar-functions-reduce-feature-fragmentation.md"
+    },
+    {
+      "id": "UX-467",
+      "title": "MoSCoW Prioritization for Release Scoping",
+      "category": "Product Strategy",
+      "subcategory": "Prioritization",
+      "tags": [
+        "prioritization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The four categories: - Must Have: non-negotiable. Release is not viable without these. Failure to deliver = release blocked. - Should Have: important, expected, but won't block release if cut. Deliver if possible. - Could Have: nice to have.",
+      "file": "product-strategy/UX-467-moscow-prioritization-for-release-scoping.md"
+    },
+    {
+      "id": "UX-468",
+      "title": "OKRs for Design Quality Goals",
+      "category": "Product Strategy",
+      "subcategory": "Measurement",
+      "tags": [
+        "metrics",
+        "aesthetic-usability"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "OKRs (Objectives and Key Results): - Objective: qualitative, aspirational goal - Key Results: measurable outcomes that indicate the objective is achieved",
+      "file": "product-strategy/UX-468-okrs-for-design-quality-goals.md"
+    },
+    {
+      "id": "UX-469",
+      "title": "Pareto Principle — Prioritize the 20% Used 80% of the Time",
+      "category": "Product Strategy",
+      "subcategory": "Prioritization",
+      "tags": [
+        "prioritization",
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Most products grow by adding features. Over time, the product has 50 features but the typical user regularly uses 5–10. Design and engineering investment in rarely-used features represents significant misallocation relative to improving the features users rely on daily.",
+      "file": "product-strategy/UX-469-pareto-principle-prioritize-the-20-used-80-of-the-time.md"
+    },
+    {
+      "id": "UX-470",
+      "title": "RICE Scoring for Feature Prioritization",
+      "category": "Product Strategy",
+      "subcategory": "Prioritization",
+      "tags": [
+        "prioritization",
+        "decision-fatigue"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "RICE replaces gut-feel ranking with structured estimation: - Reach: how many users/customers affected per time period? - Impact: how much does it move the metric per person who encounters it? - Confidence: how certain are we about reach and impact estimates?",
+      "file": "product-strategy/UX-470-rice-scoring-for-feature-prioritization.md"
+    },
+    {
+      "id": "UX-471",
+      "title": "Tesler's Law — Absorb Complexity Into the System",
+      "category": "Product Strategy",
+      "subcategory": "Systems Thinking",
+      "tags": [
+        "teslers-law",
+        "cognitive-load",
+        "simplicity",
+        "design-thinking",
+        "friction"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Complexity doesn't disappear when you simplify a UI — it moves. Either the user does cognitive work (making decisions, remembering codes, following procedures) or the system does computational work (inferring intent, applying defaults, automating steps).",
+      "file": "product-strategy/UX-471-teslers-law-absorb-complexity-into-the-system.md"
+    },
+    {
+      "id": "UX-472",
+      "title": "Vertical Slicing — Get One Piece Done First",
+      "category": "Product Strategy",
+      "subcategory": "Scoping & Delivery",
+      "tags": [
+        "iteration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The principle from Basecamp's Shape Up and agile methodology: get one thing working all the way through before moving to the next thing.",
+      "file": "product-strategy/UX-472-vertical-slicing-get-one-piece-done-first.md"
+    }
+  ]
+}

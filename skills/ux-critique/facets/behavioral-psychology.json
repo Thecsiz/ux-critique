@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "category_slug": "behavioral-psychology",
+  "category": "Behavioral Psychology",
+  "description": "Decision behavior, motivation, persuasion, defaults, social proof, and habit-forming mechanisms.",
+  "count": 29,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-052",
+      "title": "Aesthetic-Usability Effect: Perceived Beauty Signals Perceived Quality",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "aesthetic-usability",
+        "onboarding",
+        "trust"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "The Aesthetic-Usability Effect describes users' tendency to perceive aesthetically pleasing designs as more usable, more reliable, and higher quality — even when usability is equivalent or worse.",
+      "file": "behavioral-psychology/UX-052-aesthetic-usability-effect-perceived-beauty-signals-perceived-quality.md"
+    },
+    {
+      "id": "UX-053",
+      "title": "Authority Signals: Badges, Certifications, and Expert Endorsements",
+      "category": "Behavioral Psychology",
+      "subcategory": "Persuasion",
+      "tags": [
+        "trust",
+        "social-proof",
+        "rewards"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Robert Cialdini's principle of Authority (Influence, 1984) describes humans' tendency to comply with, trust, and defer to perceived experts and authority figures. This is an evolved heuristic: deferring to expertise is efficient and often correct.",
+      "file": "behavioral-psychology/UX-053-authority-signals-badges-certifications-and-expert-endorsements.md"
+    },
+    {
+      "id": "UX-054",
+      "title": "Autonomy Bias and User Control as Engagement Driver",
+      "category": "Behavioral Psychology",
+      "subcategory": "Motivation",
+      "tags": [
+        "self-determination",
+        "engagement",
+        "customization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Autonomy is one of the three fundamental psychological needs in Self-Determination Theory (SDT), alongside competence and relatedness (Deci & Ryan, 1985).",
+      "file": "behavioral-psychology/UX-054-autonomy-bias-and-user-control-as-engagement-driver.md"
+    },
+    {
+      "id": "UX-055",
+      "title": "BJ Fogg's Behavior Model: Motivation, Ability, and Prompts",
+      "category": "Behavioral Psychology",
+      "subcategory": "Habit Formation",
+      "tags": [
+        "fogg-behavior-model",
+        "motivation",
+        "nudge"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "BJ Fogg's Behavior Model (B=MAP) proposes that a behavior (B) occurs when three elements converge simultaneously: - M — Motivation (does the person want to do it?) - A — Ability (can the person do it easily?) - P — Prompt (is there a trigger to do it now?)",
+      "file": "behavioral-psychology/UX-055-bj-foggs-behavior-model-motivation-ability-and-prompts.md"
+    },
+    {
+      "id": "UX-056",
+      "title": "Behavioral Irrational Labs 3B Framework: Behavior, Barriers, Benefits",
+      "category": "Behavioral Psychology",
+      "subcategory": "Motivation",
+      "tags": [
+        "nudge",
+        "fogg-behavior-model",
+        "engagement"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The 3B Framework from Irrational Labs (founded by behavioral economist Dan Ariely) is a diagnostic structure for behavior design. Like Fogg's model, it moves product teams from \"users aren't doing X\" to a structured understanding of why, with actionable design interventions.",
+      "file": "behavioral-psychology/UX-056-behavioral-irrational-labs-3b-framework-behavior-barriers-benefits.md"
+    },
+    {
+      "id": "UX-057",
+      "title": "Certainty Effect and Guaranteed Small Wins vs. Variable Large Rewards",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "loss-aversion",
+        "rewards",
+        "gamification",
+        "nudge"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The Certainty Effect is a component of Daniel Kahneman and Amos Tversky's Prospect Theory (1979). It describes people's tendency to overweight certain outcomes relative to probable outcomes, even when the expected value of the probable outcome is higher.",
+      "file": "behavioral-psychology/UX-057-certainty-effect-and-guaranteed-small-wins-vs-variable-large-rewards.md"
+    },
+    {
+      "id": "UX-058",
+      "title": "Feedback Loops and Immediate Reinforcement for Habit Formation",
+      "category": "Behavioral Psychology",
+      "subcategory": "Habit Formation",
+      "tags": [
+        "habit-formation",
+        "animation",
+        "engagement"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A feedback loop is a system where the output of a behavior is fed back to the user in a way that influences the probability of that behavior recurring. In habit psychology, this is the habit loop (Charles Duhigg, The Power of Habit, 2012): Cue → Routine → Reward.",
+      "file": "behavioral-psychology/UX-058-feedback-loops-and-immediate-reinforcement-for-habit-formation.md"
+    },
+    {
+      "id": "UX-059",
+      "title": "Framing Effects: Positive vs. Negative Framing for User Decisions",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "nudge",
+        "loss-aversion",
+        "microcopy",
+        "decision-fatigue"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The Framing Effect (Kahneman & Tversky, 1981) demonstrates that people respond differently to logically equivalent information depending on how it's presented.",
+      "file": "behavioral-psychology/UX-059-framing-effects-positive-vs-negative-framing-for-user-decisions.md"
+    },
+    {
+      "id": "UX-060",
+      "title": "Gamification and Reward Systems for Behavioral Reinforcement",
+      "category": "Behavioral Psychology",
+      "subcategory": "Habit Formation",
+      "tags": [
+        "gamification",
+        "rewards",
+        "engagement"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Gamification applies game-design elements to non-game contexts to increase engagement, motivation, and behavior consistency. At its core, gamification exploits the same psychological mechanisms as games: achievement, progress, competition, and social recognition.",
+      "file": "behavioral-psychology/UX-060-gamification-and-reward-systems-for-behavioral-reinforcement.md"
+    },
+    {
+      "id": "UX-061",
+      "title": "Goal Gradient Effect: Progress Visibility to Accelerate Completion",
+      "category": "Behavioral Psychology",
+      "subcategory": "Motivation",
+      "tags": [
+        "progress-indicator",
+        "motivation",
+        "onboarding"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The Goal Gradient Effect (Hull, 1932; Kivetz et al., 2006) demonstrates that motivation to complete a goal increases as the perceived distance to completion decreases. Animals running toward food run faster as they approach the reward. Humans behave similarly.",
+      "file": "behavioral-psychology/UX-061-goal-gradient-effect-progress-visibility-to-accelerate-completion.md"
+    },
+    {
+      "id": "UX-062",
+      "title": "Hick's Law and Decision Fatigue Reduction",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "hicks-law",
+        "decision-fatigue",
+        "choice-architecture",
+        "navigation",
+        "cognitive-load"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Hick's Law (W.E. Hick, 1952; R. Hyman, 1953): The time to make a decision increases logarithmically with the number of choices available. Formally: T = b × log₂(n + 1) where T is reaction time, n is the number of choices, and b is a constant.",
+      "file": "behavioral-psychology/UX-062-hicks-law-and-decision-fatigue-reduction.md"
+    },
+    {
+      "id": "UX-063",
+      "title": "Liking Principle: Brand Personification and Relatable Design",
+      "category": "Behavioral Psychology",
+      "subcategory": "Persuasion",
+      "tags": [
+        "social-proof",
+        "emotional-design",
+        "trust",
+        "microcopy"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Robert Cialdini's Liking Principle (Influence, 1984): People are more likely to be persuaded by, buy from, and remain loyal to people and things they like.",
+      "file": "behavioral-psychology/UX-063-liking-principle-brand-personification-and-relatable-design.md"
+    },
+    {
+      "id": "UX-064",
+      "title": "Loss Aversion Framing for Upgrades and Warnings",
+      "category": "Behavioral Psychology",
+      "subcategory": "Persuasion",
+      "tags": [
+        "loss-aversion",
+        "activation",
+        "nudge",
+        "error-recovery"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Loss Aversion (Kahneman & Tversky, Prospect Theory, 1979): Losses are psychologically weighted approximately twice as heavily as equivalent gains. \"Losing $100\" feels roughly twice as bad as \"gaining $100\" feels good.",
+      "file": "behavioral-psychology/UX-064-loss-aversion-framing-for-upgrades-and-warnings.md"
+    },
+    {
+      "id": "UX-065",
+      "title": "Nudge Theory and Choice Architecture Design",
+      "category": "Behavioral Psychology",
+      "subcategory": "Persuasion",
+      "tags": [
+        "nudge",
+        "choice-architecture",
+        "defaults"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Nudge Theory (Thaler & Sunstein, Nudge, 2008): A nudge is any aspect of choice architecture that alters people's behavior in a predictable way without forbidding options or significantly changing economic incentives.",
+      "file": "behavioral-psychology/UX-065-nudge-theory-and-choice-architecture-design.md"
+    },
+    {
+      "id": "UX-066",
+      "title": "Paradox of Choice: Curated Paths and Reduced Option Sets",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "hicks-law",
+        "decision-fatigue",
+        "content-priority",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Barry Schwartz's Paradox of Choice (2004) argues that, beyond a certain point, increasing the number of choices decreases well-being and satisfaction. More choices cause: 1. Analysis paralysis: Users can't decide and abandon the task entirely 2.",
+      "file": "behavioral-psychology/UX-066-paradox-of-choice-curated-paths-and-reduced-option-sets.md"
+    },
+    {
+      "id": "UX-067",
+      "title": "Peak-End Rule: Engineering Memorable Session Moments",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "peak-end-rule",
+        "chunking",
+        "emotional-design",
+        "onboarding"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "The Peak-End Rule (Kahneman, Fredrickson et al., 1993): People's retrospective evaluation of an experience is determined largely by two moments: 1. The peak — the most intensely felt moment (positive or negative) 2. The end — how the experience concludes",
+      "file": "behavioral-psychology/UX-067-peak-end-rule-engineering-memorable-session-moments.md"
+    },
+    {
+      "id": "UX-068",
+      "title": "Present Bias and Immediate Value Delivery in Onboarding",
+      "category": "Behavioral Psychology",
+      "subcategory": "Motivation",
+      "tags": [
+        "loss-aversion",
+        "onboarding",
+        "activation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Present Bias (behavioral economics term): Humans consistently overweight immediate rewards relative to future rewards, even when the future reward is objectively larger.",
+      "file": "behavioral-psychology/UX-068-present-bias-and-immediate-value-delivery-in-onboarding.md"
+    },
+    {
+      "id": "UX-069",
+      "title": "Price Anchoring and Decoy Pricing Architecture",
+      "category": "Behavioral Psychology",
+      "subcategory": "Persuasion",
+      "tags": [
+        "anchoring",
+        "nudge",
+        "engagement"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Price Anchoring (Kahneman & Tversky, 1974): The first price presented in a context becomes the reference point against which all subsequent prices are evaluated. A $99/month plan seems expensive in isolation but affordable next to a $299/month plan.",
+      "file": "behavioral-psychology/UX-069-price-anchoring-and-decoy-pricing-architecture.md"
+    },
+    {
+      "id": "UX-070",
+      "title": "Progressive Commitment via Multi-Step Onboarding",
+      "category": "Behavioral Psychology",
+      "subcategory": "Persuasion",
+      "tags": [
+        "commitment",
+        "consistency",
+        "onboarding",
+        "activation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Progressive commitment exploits two psychological mechanisms:",
+      "file": "behavioral-psychology/UX-070-progressive-commitment-via-multi-step-onboarding.md"
+    },
+    {
+      "id": "UX-071",
+      "title": "Progressive Profiling: Gradually Building User Data Over Time",
+      "category": "Behavioral Psychology",
+      "subcategory": "Motivation",
+      "tags": [
+        "commitment",
+        "customization",
+        "onboarding",
+        "friction"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Progressive profiling is the practice of collecting user data incrementally over multiple sessions or interactions rather than all at once during signup.",
+      "file": "behavioral-psychology/UX-071-progressive-profiling-gradually-building-user-data-over-time.md"
+    },
+    {
+      "id": "UX-072",
+      "title": "Reciprocity Through Value-First Product Design",
+      "category": "Behavioral Psychology",
+      "subcategory": "Persuasion",
+      "tags": [
+        "social-proof",
+        "activation",
+        "engagement"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Reciprocity (Cialdini, 1984): When someone gives us something of value, we feel a psychological obligation to return the favor. This is a deeply embedded social norm — across all human cultures, gifts create obligations.",
+      "file": "behavioral-psychology/UX-072-reciprocity-through-value-first-product-design.md"
+    },
+    {
+      "id": "UX-073",
+      "title": "Scarcity and Urgency Signals for Faster Decision-Making",
+      "category": "Behavioral Psychology",
+      "subcategory": "Persuasion",
+      "tags": [
+        "scarcity",
+        "engagement"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Scarcity principle (Cialdini, 1984): Opportunities seem more valuable when their availability is limited. Objects and experiences become more desirable when they are rare or becoming unavailable.",
+      "file": "behavioral-psychology/UX-073-scarcity-and-urgency-signals-for-faster-decision-making.md"
+    },
+    {
+      "id": "UX-074",
+      "title": "Scarcity of Social Demand: FOMO and Real-Time Activity Signals",
+      "category": "Behavioral Psychology",
+      "subcategory": "Social Influence",
+      "tags": [
+        "scarcity",
+        "social-proof",
+        "feedback"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "FOMO (Fear of Missing Out) is a form of social anxiety triggered by the perception that others are having rewarding experiences that you're not part of.",
+      "file": "behavioral-psychology/UX-074-scarcity-of-social-demand-fomo-and-real-time-activity-signals.md"
+    },
+    {
+      "id": "UX-075",
+      "title": "Social Norms and Dynamic Norms for Behavior Change",
+      "category": "Behavioral Psychology",
+      "subcategory": "Social Influence",
+      "tags": [
+        "social-proof",
+        "nudge",
+        "ethics"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Social norms are the unwritten rules about how members of a group behave. Humans are deeply motivated to conform to perceived group norms — it's an evolutionary mechanism for social belonging and coordination.",
+      "file": "behavioral-psychology/UX-075-social-norms-and-dynamic-norms-for-behavior-change.md"
+    },
+    {
+      "id": "UX-076",
+      "title": "Social Proof Patterns: Reviews, Counters, and Activity Feeds",
+      "category": "Behavioral Psychology",
+      "subcategory": "Social Influence",
+      "tags": [
+        "social-proof",
+        "trust"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Social proof (Cialdini, 1984): When people are uncertain how to behave, they look to others' behavior as a guide. \"If that many people are doing it, it must be right.\"",
+      "file": "behavioral-psychology/UX-076-social-proof-patterns-reviews-counters-and-activity-feeds.md"
+    },
+    {
+      "id": "UX-077",
+      "title": "Status Quo Bias and Strategic Default Settings",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "loss-aversion",
+        "defaults",
+        "choice-architecture",
+        "configuration"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Status quo bias (Samuelson & Zeckhauser, 1988): People disproportionately prefer the current state of affairs (the status quo).",
+      "file": "behavioral-psychology/UX-077-status-quo-bias-and-strategic-default-settings.md"
+    },
+    {
+      "id": "UX-078",
+      "title": "System 1 Design: Reducing Cognitive Load for Intuitive UIs",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "dual-process-theory",
+        "familiarity",
+        "cognitive-load",
+        "recognition-over-recall"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Daniel Kahneman's Dual Process Theory (Thinking, Fast and Slow, 2011):",
+      "file": "behavioral-psychology/UX-078-system-1-design-reducing-cognitive-load-for-intuitive-uis.md"
+    },
+    {
+      "id": "UX-079",
+      "title": "The Endowment Effect: Ownership Psychology in Onboarding",
+      "category": "Behavioral Psychology",
+      "subcategory": "Cognitive Bias",
+      "tags": [
+        "endowment-effect",
+        "onboarding",
+        "engagement",
+        "customization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The Endowment Effect (Thaler, 1980; Kahneman, Knetsch & Thaler, 1990): People assign greater value to things they own than to identical things they don't own.",
+      "file": "behavioral-psychology/UX-079-the-endowment-effect-ownership-psychology-in-onboarding.md"
+    },
+    {
+      "id": "UX-080",
+      "title": "Zeigarnik Effect: Unfinished Tasks Drive Return Engagement",
+      "category": "Behavioral Psychology",
+      "subcategory": "Motivation",
+      "tags": [
+        "zeigarnik-effect",
+        "engagement",
+        "progress-indicator"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The Zeigarnik Effect (Bluma Zeigarnik, 1927): People remember and think about uncompleted tasks more than completed ones.",
+      "file": "behavioral-psychology/UX-080-zeigarnik-effect-unfinished-tasks-drive-return-engagement.md"
+    }
+  ]
+}

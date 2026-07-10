@@ -1,0 +1,4250 @@
+{
+  "generated_at": "2026-06-19T03:36:02.448Z",
+  "count": 606,
+  "highest_id": "UX-606",
+  "gaps": [],
+  "ids": {
+    "UX-001": {
+      "title": "Alert and Threshold-Based Notifications",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-002": {
+      "title": "Card Component Anatomy for Dashboard KPIs",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-003": {
+      "title": "Comparison Mode for Time-Series Data",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-004": {
+      "title": "Contextual Filtering and Date Ranges on Dashboards",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-005": {
+      "title": "Dashboard Customization and Personalization",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-006": {
+      "title": "Dashboard Hover Tooltips for Contextual Detail on Demand",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-007": {
+      "title": "Dashboard Type and Audience Matching",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-008": {
+      "title": "Dashboard Information Hierarchy",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-009": {
+      "title": "Data Freshness Indicators",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-010": {
+      "title": "Data-Ink Ratio and Anti-Clutter",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-011": {
+      "title": "Delta Indicators and Contextual Comparisons",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-012": {
+      "title": "Design Dashboards Around User Goals — Not Available Data",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-013": {
+      "title": "F-Pattern and Z-Pattern Dashboard Visual Hierarchy",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-014": {
+      "title": "Metrics Bar — KPI Highlight Row",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-015": {
+      "title": "Pause/Freeze Option for Live Data Streams",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-016": {
+      "title": "Preattentive Attributes for Fast Visual Processing in Dashboards",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-017": {
+      "title": "Role-Based Dashboard Personalization",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-018": {
+      "title": "Sparklines for Inline Trend Visualization",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-019": {
+      "title": "Subtle Micro-Animations for Live Data Updates",
+      "category": "Dashboard Design",
+      "category_slug": "dashboard-design",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-020": {
+      "title": "Column Management for Comparison Work",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-021": {
+      "title": "Column Order Reflecting Data Importance",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-022": {
+      "title": "Contextual Hover Actions in Data Tables",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-023": {
+      "title": "Correct Data Alignment in Tables",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-024": {
+      "title": "Data Tables — Support All Four Core User Tasks by Design",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-025": {
+      "title": "Dense Numerical Display — Monospace and Column Alignment",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-026": {
+      "title": "Expandable Row Detail (Inline Master-Detail)",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-027": {
+      "title": "Expandable Row Details and Sidebar Panels",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-028": {
+      "title": "Frozen Headers and Visual Anchors in Large Tables",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-029": {
+      "title": "Inline Editing with Friction Calibration",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-030": {
+      "title": "Pagination vs. Infinite Scroll — Choose by Task Type",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-031": {
+      "title": "Pagination vs. Virtual Scrolling Decision Framework",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-032": {
+      "title": "Row Density Controls",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-033": {
+      "title": "Row-Level and Batch Actions Design in Tables",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-034": {
+      "title": "Smart Defaults for Sort Order",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-035": {
+      "title": "Sortable Columns with Clear State Indicators",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-036": {
+      "title": "Tables Over Cards for Dense Multi-Variate Data",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-037": {
+      "title": "Three-Level Density System for Tables and Lists",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-038": {
+      "title": "Treemap for Hierarchical Quantitative Data",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-039": {
+      "title": "Virtual Scrolling for Large Datasets",
+      "category": "Data Display & Tables",
+      "category_slug": "data-display-tables",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-040": {
+      "title": "Color Contrast — Minimum 4.5:1 for Normal Text",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-041": {
+      "title": "Cultural Context in Color and Symbol Interpretation",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-042": {
+      "title": "Data Visualization Accessibility",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-043": {
+      "title": "Full Keyboard Accessibility for All Interactive Elements",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-044": {
+      "title": "Keyboard Navigation with Tab Focus Management",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-045": {
+      "title": "Keyboard-Accessible Drag and Drop",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-046": {
+      "title": "Keyboard-Navigable Modals and Focus Trapping",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-047": {
+      "title": "Meaningful Alternative Text for Images and Data Visualizations",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-048": {
+      "title": "Minimum Target Size — 44x44px",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-049": {
+      "title": "Never Rely on Color Alone to Convey Information",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-050": {
+      "title": "Semantic HTML and ARIA Roles",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-051": {
+      "title": "Visible Focus Indicators",
+      "category": "Accessibility",
+      "category_slug": "accessibility",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-052": {
+      "title": "Aesthetic-Usability Effect: Perceived Beauty Signals Perceived Quality",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-053": {
+      "title": "Authority Signals: Badges, Certifications, and Expert Endorsements",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-054": {
+      "title": "Autonomy Bias and User Control as Engagement Driver",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-055": {
+      "title": "BJ Fogg's Behavior Model: Motivation, Ability, and Prompts",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-056": {
+      "title": "Behavioral Irrational Labs 3B Framework: Behavior, Barriers, Benefits",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-057": {
+      "title": "Certainty Effect and Guaranteed Small Wins vs. Variable Large Rewards",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-058": {
+      "title": "Feedback Loops and Immediate Reinforcement for Habit Formation",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-059": {
+      "title": "Framing Effects: Positive vs. Negative Framing for User Decisions",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-060": {
+      "title": "Gamification and Reward Systems for Behavioral Reinforcement",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-061": {
+      "title": "Goal Gradient Effect: Progress Visibility to Accelerate Completion",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-062": {
+      "title": "Hick's Law and Decision Fatigue Reduction",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-063": {
+      "title": "Liking Principle: Brand Personification and Relatable Design",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-064": {
+      "title": "Loss Aversion Framing for Upgrades and Warnings",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-065": {
+      "title": "Nudge Theory and Choice Architecture Design",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-066": {
+      "title": "Paradox of Choice: Curated Paths and Reduced Option Sets",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-067": {
+      "title": "Peak-End Rule: Engineering Memorable Session Moments",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-068": {
+      "title": "Present Bias and Immediate Value Delivery in Onboarding",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-069": {
+      "title": "Price Anchoring and Decoy Pricing Architecture",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-070": {
+      "title": "Progressive Commitment via Multi-Step Onboarding",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-071": {
+      "title": "Progressive Profiling: Gradually Building User Data Over Time",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-072": {
+      "title": "Reciprocity Through Value-First Product Design",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-073": {
+      "title": "Scarcity and Urgency Signals for Faster Decision-Making",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-074": {
+      "title": "Scarcity of Social Demand: FOMO and Real-Time Activity Signals",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-075": {
+      "title": "Social Norms and Dynamic Norms for Behavior Change",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-076": {
+      "title": "Social Proof Patterns: Reviews, Counters, and Activity Feeds",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-077": {
+      "title": "Status Quo Bias and Strategic Default Settings",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-078": {
+      "title": "System 1 Design: Reducing Cognitive Load for Intuitive UIs",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-079": {
+      "title": "The Endowment Effect: Ownership Psychology in Onboarding",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-080": {
+      "title": "Zeigarnik Effect: Unfinished Tasks Drive Return Engagement",
+      "category": "Behavioral Psychology",
+      "category_slug": "behavioral-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-081": {
+      "title": "Affordance Clarity: Make Interactivity Self-Evident",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-082": {
+      "title": "Attention Residue Reduction: Minimize Context Switching in Multi-Panel UIs",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-083": {
+      "title": "Avoid the Redundancy Effect: Don't Duplicate What Users Already Know",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-084": {
+      "title": "Banner Blindness Prevention: Don't Let Critical Content Look Like an Ad",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-085": {
+      "title": "Change Blindness Prevention: Make State Changes Unmistakable",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-086": {
+      "title": "Chunking: Grouping Information Into Meaningful Units",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-087": {
+      "title": "Cognitive Mapping Support: Give Users a Map of the System",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-088": {
+      "title": "Cognitive Tunneling Defense: Protect Critical Info in Stressed Users",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-089": {
+      "title": "Cognitive Offloading: Make the Interface a Working Memory Substitute",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-090": {
+      "title": "Decision Fatigue Reduction: Front-Load Critical Choices",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-091": {
+      "title": "Dual-Process Design: Route Routine Actions to System 1",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-092": {
+      "title": "Element Interactivity Management: Decouple Interconnected Decisions",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-093": {
+      "title": "Eliminate Extraneous Load: Design-Driven Complexity Reduction",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-094": {
+      "title": "Expertise Reversal Adaptation: Adaptive UI for Novice and Expert Users",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-095": {
+      "title": "Fix the Split-Attention Effect: Co-Locate Labels With Their Referents",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-096": {
+      "title": "Form Cognitive Load: Structure, Transparency, Clarity, and Support",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-097": {
+      "title": "Germane Load Support: Design for Schema Building in Learning Interfaces",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-098": {
+      "title": "Hick's Law: Minimize Choices at Decision Points",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-099": {
+      "title": "Inattentional Blindness Mitigation: Don't Rely on Peripheral Visibility",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-100": {
+      "title": "Intrinsic Load Management: Scaffold High-Complexity Tasks Sequentially",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-101": {
+      "title": "Mental Model Alignment: Bridge the Gap Between User Expectations and System Behavior",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-102": {
+      "title": "Micro-interaction Feedback: Close the Gulf of Evaluation Instantly",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-103": {
+      "title": "Modality Effect: Pair Visual Content With Audio Narration for Complex Instructions",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-104": {
+      "title": "Progressive Disclosure: Reveal Complexity on Demand",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-105": {
+      "title": "Recognition Over Recall: Minimize Memory Requirements",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-106": {
+      "title": "Schema Exploitation: Leverage Familiar Patterns to Reduce Learning Overhead",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-107": {
+      "title": "Selective Attention Design: Create One Clear Focal Point Per Screen",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-108": {
+      "title": "Temporal Discounting Alignment: Make Immediate Value Visible",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-109": {
+      "title": "Visual Hierarchy as Cognitive Load Management",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-110": {
+      "title": "Working Memory Window Design: Limit Simultaneously Active Elements",
+      "category": "Cognitive Load",
+      "category_slug": "cognitive-load",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-111": {
+      "title": "Attention is Selective — Design for Salience",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-112": {
+      "title": "Build Mental Models Through Consistent Pattern Reuse",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-113": {
+      "title": "Choice Overload — Limit Visible Options",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-114": {
+      "title": "Chunk Content into Visually Distinct Groups",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-115": {
+      "title": "Cognitive Path of Least Resistance — Make the Intended Path Easiest",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-116": {
+      "title": "Gestalt — Law of Common Region for Visual Grouping",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-117": {
+      "title": "Gestalt — Law of Similarity for Interactive Affordance",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-118": {
+      "title": "Gestalt — Uniform Connectedness for Process and Relationship Visualization",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-119": {
+      "title": "Goal-Gradient Effect — Show Progress to Drive Completion",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-120": {
+      "title": "Jakob's Law — Leverage Familiar Patterns From Other Products",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-121": {
+      "title": "Law of Prägnanz — Use Simplest Effective Visual Form",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-122": {
+      "title": "Miller's Law — Chunk Information into Groups of 6-7",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-123": {
+      "title": "Mood Influences Decision Quality — Design the Path to Decisions",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-124": {
+      "title": "Offload User Tasks Through System Automation",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-125": {
+      "title": "Pattern Recognition and UI Consistency",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-126": {
+      "title": "People Can't Multitask — Minimize Interruptions",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-127": {
+      "title": "Recognition Rather Than Recall",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-128": {
+      "title": "Short-Term Memory Limits — Design for 4-Item Chunks",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-129": {
+      "title": "Social Proof and Activity Signals for Feature Adoption",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-130": {
+      "title": "Sustained Attention Design — 10-Minute Pause Points",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-131": {
+      "title": "Variable Rewards Drive Authentic Engagement",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-132": {
+      "title": "Visual Appearance Determines Initial Trust",
+      "category": "Cognitive Psychology",
+      "category_slug": "cognitive-psychology",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-133": {
+      "title": "Accordion — Collapsible Sections for Occasionally Needed Content",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-134": {
+      "title": "Badge / Tag / Chip — Semantic Color and Label Consistency",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-135": {
+      "title": "Combobox / Autocomplete for Long-List Dropdowns",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-136": {
+      "title": "Descriptive, Concise Tab Labels",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-137": {
+      "title": "Disable, Don't Hide, Irrelevant Menu Items",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-138": {
+      "title": "Distinct Visual States for Clickable, Selected, and Plain Elements",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-139": {
+      "title": "Modals — Reserve for Critical Focus-Required Interactions",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-140": {
+      "title": "Nonmodal Side Panels as Default for Non-Critical Interactions",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-141": {
+      "title": "Popovers for Interactive Supplemental Content",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-142": {
+      "title": "Progress Bar — Determinate and Indeterminate Patterns",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-143": {
+      "title": "Search Input Component Design Standards",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-144": {
+      "title": "Tabs — Use Only for Clear Independent Content Groupings",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-145": {
+      "title": "Toast Notifications — Transient Confirmation for Completed Actions",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-146": {
+      "title": "Toggle / Switch — Immediate-Effect Binary Settings",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-147": {
+      "title": "Tooltips — Supplementary Clarification, Not Critical Information",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-148": {
+      "title": "Tree View for Hierarchical Data Navigation",
+      "category": "Component Patterns",
+      "category_slug": "component-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-149": {
+      "title": "\"How Might We\" Problem Framing",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-150": {
+      "title": "Aesthetic-Usability Effect — Visual Polish Affects Perceived Usability",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-151": {
+      "title": "Affinity Diagrams for Research Synthesis",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-152": {
+      "title": "Breadboarding for Interaction Flow Design",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-153": {
+      "title": "Card Sorting for User-Centric Information Architecture",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-154": {
+      "title": "Conduct Deep User Research with End-Users, Not Just Executives",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-155": {
+      "title": "Contextual Inquiry — User Research in Real Environments",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-156": {
+      "title": "Cores and Paths — Design From the Core Content Outward",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-157": {
+      "title": "Customer Journey Mapping for End-to-End Workflow Design",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-158": {
+      "title": "Define Information Architecture Before Designing",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-159": {
+      "title": "Design for the Perpetual Intermediate",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-160": {
+      "title": "Distinguish IA from Interaction Design — Design Both Explicitly",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-161": {
+      "title": "Diverge Before Converging — Separation of Ideation and Evaluation",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-162": {
+      "title": "Double Diamond Design Process",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-163": {
+      "title": "Empathy Mapping for Research Synthesis",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-164": {
+      "title": "Goal-Directed Design — Design for Goals, Not Tasks",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-165": {
+      "title": "Group Decision-Making Failure Modes — Structured Decision Processes",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-166": {
+      "title": "Integrate UX Design Sprint Ahead of Development",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-167": {
+      "title": "Low-Fidelity Wireframes Early to Drive Critical Decisions",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-168": {
+      "title": "Nielsen's 10 Usability Heuristics — Evaluation Framework",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-169": {
+      "title": "Personas — Archetypal User Models Built from Research",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-170": {
+      "title": "Process-Oriented Journey Maps for Enterprise Systems",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-171": {
+      "title": "Prototype Fidelity Matching the Question",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-172": {
+      "title": "Quantify UX ROI — Measure Productivity Impact",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-173": {
+      "title": "Radical Collaboration — Multidisciplinary Product Teams",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-174": {
+      "title": "Separate Page Content Priority From Visual Layout Decisions",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-175": {
+      "title": "Show Don't Tell — Living Documentation",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-176": {
+      "title": "The Three Lenses of Human-Centered Design",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-177": {
+      "title": "Three Types of User Goals (Experience / End / Life)",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-178": {
+      "title": "Usability Testing Methodology",
+      "category": "Design Process & Methodology",
+      "category_slug": "design-process-methodology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-179": {
+      "title": "Component Variants via Properties (Not Separate Components)",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-180": {
+      "title": "Composition Over Configuration in Design Systems",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-181": {
+      "title": "Consistency and Standards",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-182": {
+      "title": "Semantic Color Tokens for Dark Mode Theme Switching",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-183": {
+      "title": "8pt Grid Spatial System",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-184": {
+      "title": "Status Badge and State Indicator System",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-185": {
+      "title": "Status Color Consistency",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-186": {
+      "title": "Three-Layer Design Token Architecture",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-187": {
+      "title": "Typographic Scale Principles",
+      "category": "Design Systems & Tokens",
+      "category_slug": "design-systems-tokens",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-188": {
+      "title": "Comprehensive Keyboard Shortcut System",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-189": {
+      "title": "Context Menu Placement and Consistency",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-190": {
+      "title": "Context-Sensitive Menu Content",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-191": {
+      "title": "Contextual Help Over Static Documentation",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-192": {
+      "title": "Contextual Toolbar Actions",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-193": {
+      "title": "Dark Mode — Dark Gray, Not Pure Black",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-194": {
+      "title": "Desktop-First Design for Enterprise Applications",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-195": {
+      "title": "Elevation Through Lightness in Dark Mode",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-196": {
+      "title": "Flexibility and Efficiency — Power User Acceleration",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-197": {
+      "title": "Help Users Track Actions and Thought Processes — Audit Logs and Notes",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-198": {
+      "title": "High Information Density for Expert Enterprise Users",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-199": {
+      "title": "High-Density Interface Design Principles",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-200": {
+      "title": "Master-Detail Side-by-Side Layout",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-201": {
+      "title": "Menu Design — Predictable Hierarchy, Keyboard Shortcuts",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-202": {
+      "title": "Multiple Pathways to the Same Goal",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-203": {
+      "title": "Overlay vs. Inline Split Pane Modes",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-204": {
+      "title": "Panel Docking and Undocking",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-205": {
+      "title": "Quick Access Toolbar (QAT)",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-206": {
+      "title": "Resizable Split-Pane Layout",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-207": {
+      "title": "Responsive Layout for Enterprise Desktop",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-208": {
+      "title": "Ribbon/Tab-Based Toolbar for Feature-Rich Applications",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-209": {
+      "title": "Smart Product Memory — Persist User Configurations",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-210": {
+      "title": "Sovereign Posture — Design for Full-Attention Desktop Apps",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-211": {
+      "title": "Surface Efficient Methods In Context — Combat the Productivity Plateau",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-212": {
+      "title": "Toolbars — Frequency, Context, Grouping",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-213": {
+      "title": "Visual Density Control (Application-Level)",
+      "category": "Desktop-Specific Patterns",
+      "category_slug": "desktop-specific-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-214": {
+      "title": "Activity Log UI with Filterable Timeline",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-215": {
+      "title": "Admin Panel Multi-Column Interface",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-216": {
+      "title": "Always-Available CSV/Excel Export",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-217": {
+      "title": "Bulk Actions for Power Users",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-218": {
+      "title": "Comprehensive Audit Trail Architecture",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-219": {
+      "title": "Consistent Date and Number Formatting",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-220": {
+      "title": "Coordinate Transitions Across Multiple Tools and Workspaces",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-221": {
+      "title": "Design for Interruption — Autosave and Session Resumability",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-222": {
+      "title": "Ease Transition Between Primary and Secondary Information",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-223": {
+      "title": "End-User Customization Without IT Involvement",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-224": {
+      "title": "Enterprise Onboarding — Self-Service Success Without Training",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-225": {
+      "title": "Graceful Permission Denial",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-226": {
+      "title": "Guided Import with Template, Mapping, and Repair",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-227": {
+      "title": "Hierarchical Settings Architecture",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-228": {
+      "title": "Impersonation and Support View Mode",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-229": {
+      "title": "Inline Tooltips and Contextual Help for Admin UIs",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-230": {
+      "title": "Instant Preview for UI Configuration Changes",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-231": {
+      "title": "Mobile-Aware Layouts for Field Workers",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-232": {
+      "title": "Permission-Aware Navigation Design",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-233": {
+      "title": "Permission-Based UI Rendering (Least Privilege)",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-234": {
+      "title": "Print and Export Formatting",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-235": {
+      "title": "Reduce Clutter Without Reducing Capability",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-236": {
+      "title": "Rich Excel Export with Conditional Formatting",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-237": {
+      "title": "Role Hierarchy and Permission Inheritance",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-238": {
+      "title": "Role-Based Interface Adaptation (RBAC in UI)",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-239": {
+      "title": "Role-Resource-Action Permission Matrix",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-240": {
+      "title": "Surface Frequent Admin Actions Prominently",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-241": {
+      "title": "Target Consumer-Grade Usability Standards in Enterprise Products",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-242": {
+      "title": "Tenant Isolation and Context Clarity",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-243": {
+      "title": "White-Label and Theme Customization for B2B SaaS",
+      "category": "Enterprise & B2B Patterns",
+      "category_slug": "enterprise-b2b-patterns",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-244": {
+      "title": "Change Blindness — Mark State Changes Explicitly",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-245": {
+      "title": "Confirmation Dialogs for Destructive Actions",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-246": {
+      "title": "Descriptive Wizard Navigation Button Labels",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-247": {
+      "title": "Design Error Recovery Paths at Every Failure Point",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-248": {
+      "title": "Error Messages — Plain Language with Constructive Solutions",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-249": {
+      "title": "Error Severity Categorization — Match Presentation to Impact",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-250": {
+      "title": "Error State Messaging with Resolution Guidance",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-251": {
+      "title": "Graceful Degradation for Network Errors",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-252": {
+      "title": "Habituation — Calibrate Alert Frequency to Maintain Urgency",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-253": {
+      "title": "Inline Error Messages — Proximity to Source Field",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-254": {
+      "title": "Notification Center with Categorization",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-255": {
+      "title": "Opt-Out Confirmation for High-Consequence Actions",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-256": {
+      "title": "Provide Sufficient Context in Notifications",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-257": {
+      "title": "Success State Confirmation",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-258": {
+      "title": "Undo Feedback Toast",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-259": {
+      "title": "Unified Notification and Feedback System",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-260": {
+      "title": "Visibility of System Status",
+      "category": "Feedback & Error Handling",
+      "category_slug": "feedback-error-handling",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-261": {
+      "title": "Appropriate Control Selection for Form Inputs",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-262": {
+      "title": "Enterprise Form Design",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-263": {
+      "title": "Group Related Form Fields With Section Headings",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-264": {
+      "title": "Inline Validation — Validate on Field Blur, Not on Keystroke",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-265": {
+      "title": "Keep Forms as Short as Possible — Eliminate Unnecessary Fields",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-266": {
+      "title": "Match Input Field Type and Size to Expected Input",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-267": {
+      "title": "Never Use Placeholder Text as a Substitute for Labels",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-268": {
+      "title": "Parkinson's Law — Constrain Forms and Workflows to Reduce Task Inflation",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-269": {
+      "title": "Postel's Law — Accept Varied Input, Output Consistent Data",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-270": {
+      "title": "Prioritized Multi-Error Display",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-271": {
+      "title": "Progress Communication in Multi-Step Forms",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-272": {
+      "title": "Save & Resume for Long Forms",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-273": {
+      "title": "Single-Column Form Layouts and Logical Field Sequencing",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-274": {
+      "title": "Smart Defaults in Forms and Configuration",
+      "category": "Forms & Input",
+      "category_slug": "forms-input",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-275": {
+      "title": "Achievement Badge Design: Meaningful Milestones vs. Participation Trophies",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-276": {
+      "title": "Autonomy Design: Branching Paths and Meaningful Choices",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-277": {
+      "title": "Bartle Player Types: Design for Achievers, Explorers, Socializers, and Competitors",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-278": {
+      "title": "Beyond PBL: Design for Intrinsic Motivation, Not Just Points and Badges",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-279": {
+      "title": "Epic Meaning and Calling: Connecting Features to Purpose",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-280": {
+      "title": "Ethical Gamification vs. Dark Patterns: Design for Mutual Benefit",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-281": {
+      "title": "Experience Points and Level Systems for Mastery Progression",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-282": {
+      "title": "Flow State Design: Calibrating Challenge to Skill Level",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-283": {
+      "title": "Investment Mechanics: Building Switching Costs Through Value Accumulation",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-284": {
+      "title": "Loss Aversion Engineering: Protecting Progress and Investment",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-285": {
+      "title": "Narrative and Hero's Journey in Product UX",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 2,
+      "verifiability": "felt"
+    },
+    "UX-286": {
+      "title": "Octalysis Human-Focused Design: Map All 8 Core Drives",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-287": {
+      "title": "Onboarding as Game Level: Early Win-States and Step-by-Step Tutorials",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-288": {
+      "title": "Ownership and Possession: Customization as Engagement Mechanic",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-289": {
+      "title": "Personalized Challenges and Adaptive Difficulty for Sustained Engagement",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-290": {
+      "title": "Progress Visualization with the Zeigarnik Effect",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-291": {
+      "title": "Quest and Mission Design: Daily Tasks and Objective Systems",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-292": {
+      "title": "Scarcity and Impatience: Creating Urgency Through Rarity Design",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 2,
+      "verifiability": "felt"
+    },
+    "UX-293": {
+      "title": "Self-Determination Theory: Design for Autonomy, Competence, and Relatedness",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-294": {
+      "title": "Skill Trees and Mastery Paths in SaaS Feature Adoption",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 2,
+      "verifiability": "mixed"
+    },
+    "UX-295": {
+      "title": "Social Competition Architecture: Leaderboards That Motivate Without Demoralizing",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-296": {
+      "title": "Social Proof and Relatedness: Connecting Users to Community",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-297": {
+      "title": "Streak Mechanics and Loss Aversion for Daily Retention",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-298": {
+      "title": "Team Challenges and Cooperative Goals for Social Cohesion",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-299": {
+      "title": "The Habit Loop: Design Cue-Routine-Reward Cycles for Daily Active Use",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-300": {
+      "title": "Tiered Reward Systems and Loyalty Progression",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-301": {
+      "title": "Unpredictability and Curiosity: Discovery Features and Easter Eggs",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 2,
+      "verifiability": "felt"
+    },
+    "UX-302": {
+      "title": "Variable Reward Schedules: The Hook Model's Variable Reward Phase",
+      "category": "Gamification",
+      "category_slug": "gamification",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-303": {
+      "title": "Accessible Motion: Common Fate with prefers-reduced-motion",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-304": {
+      "title": "Buried CTA Anti-Pattern: Proximity Violation",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-305": {
+      "title": "Closure in Minimal Icon and Logo Design",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-306": {
+      "title": "Closure to Eliminate Redundant Chart Borders",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-307": {
+      "title": "Closure: Complete Incomplete Forms to Reduce Visual Noise",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-308": {
+      "title": "Common Fate in Animated Data Visualization",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-309": {
+      "title": "Common Fate in Drag-and-Drop Interfaces",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-310": {
+      "title": "Common Fate in Dropdown and Accordion Animation",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-311": {
+      "title": "Common Fate: Group Elements That Move in the Same Direction",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-312": {
+      "title": "Common Region for Dashboard KPI Containers",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-313": {
+      "title": "Common Region: Use Enclosure to Define Semantic Containers",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-314": {
+      "title": "Continuation Anti-Pattern: Text Color Overriding Reading Order",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-315": {
+      "title": "Continuation in Multi-Step Flows and Progress Indicators",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-316": {
+      "title": "Continuation-Based Gestalt in Infinite Scroll and Implied Content",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-317": {
+      "title": "Continuation: Guide the Eye Along Smooth Visual Paths",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-318": {
+      "title": "Dark Mode Figure-Ground Inversion",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-319": {
+      "title": "Element Connectedness Anti-Pattern: Line Charts for Categorical Data",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-320": {
+      "title": "Element Connectedness via Row Banding in Tables",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-321": {
+      "title": "Element Connectedness: Explicitly Link Related Data Points",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-322": {
+      "title": "Figure-Ground Disambiguation via Focal Points",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-323": {
+      "title": "Figure-Ground in Hero Sections and Landing Pages",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-324": {
+      "title": "Figure-Ground with Modal Overlays and Drawers",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-325": {
+      "title": "Figure-Ground: Establish Clear Focal Layers in Every View",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-326": {
+      "title": "Form Field Chunking via Proximity",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-327": {
+      "title": "Gestalt Combination: Figure-Ground + Continuation for Contextual Sidebars",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-328": {
+      "title": "Gestalt Combination: Proximity + Similarity + Common Region for Form Sections",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-329": {
+      "title": "Gestalt Combination: Similarity + Common Fate for Filter-Driven Dashboards",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-330": {
+      "title": "Gestalt Multistability: Avoiding Ambiguous UI Elements",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-331": {
+      "title": "Gestalt Principles Combined: Layer Multiple Principles for Maximum Clarity",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-332": {
+      "title": "Gestalt Anti-Pattern: Similarity Exploited as a Dark Pattern",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-333": {
+      "title": "Gestalt for Accessibility: Applying Principles for Blind and Low-Vision Users",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-334": {
+      "title": "Gestalt in Data Visualization Accessibility: Multi-Dimensional Encoding",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-335": {
+      "title": "Glassmorphism as Layered Figure-Ground",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-336": {
+      "title": "Invariance for Cross-Platform Icon Recognition",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-337": {
+      "title": "Law of Prägnanz in Icon Design",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-338": {
+      "title": "Law of Prägnanz: Design for the Simplest Interpretation",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-339": {
+      "title": "Multi-Cue Similarity for Accessible Affordances",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-340": {
+      "title": "Neumorphism and Figure-Ground Contrast Failure",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-341": {
+      "title": "Parallelism: Group Elements Sharing Directional Alignment",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-342": {
+      "title": "Past Experience / Familiarity Principle in Convention-Based Design",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-343": {
+      "title": "Proximity Anti-Pattern: USPS-Style Form Field Misalignment",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-344": {
+      "title": "Proximity in Responsive Design: Auditing Breakpoint Proximity Shifts",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-345": {
+      "title": "Proximity: Group Related Elements with Consistent Spatial Density",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-346": {
+      "title": "Prägnanz Applied to Dashboard Information Density",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-347": {
+      "title": "Prägnanz in Progressive Disclosure",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-348": {
+      "title": "Similarity Anti-Pattern: Inconsistent Button Styling Breaking Affordance",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-349": {
+      "title": "Similarity-Based Design Token Consistency",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-350": {
+      "title": "Similarity-Based Responsive Touch Targets",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-351": {
+      "title": "Similarity: Encode Function Through Consistent Visual Attributes",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-352": {
+      "title": "Selective Enclosure to Create Dashboard Hierarchy",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-353": {
+      "title": "Symmetry for Dashboard Layout Structural Signaling",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-354": {
+      "title": "Symmetry: Signal Equivalence and Stability Through Mirrored Layouts",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-355": {
+      "title": "Synchrony: Group Elements That Change State Simultaneously",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-356": {
+      "title": "Uniform Connectedness: Use Visual Links to Define Object Identity",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-357": {
+      "title": "Whitespace-Based Navigation Separation",
+      "category": "Gestalt Principles",
+      "category_slug": "gestalt-principles",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-358": {
+      "title": "Analogous Inspiration: Learning from Adjacent Industries to Unlock Novel Solutions",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-359": {
+      "title": "Behavioral Design: The Habit Loop for Web Product Engagement",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-360": {
+      "title": "Co-Creation and Participatory Design: Designing With Users, Not For Them",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-361": {
+      "title": "Contextual Inquiry: Observing Users in Their Natural Environment",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-362": {
+      "title": "Creative Confidence: Building a Team Culture of Human-Centered Innovation",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-363": {
+      "title": "IDEO's Inspiration-Ideation-Implementation: Three Overlapping Spaces of Design",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-364": {
+      "title": "Emotional Design: Designing for Trust, Safety, and Delight",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-365": {
+      "title": "Empathy Mapping: Says, Thinks, Feels, Does",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-366": {
+      "title": "Extreme Users Research: Designing for Edge Cases to Improve Core Experiences",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-367": {
+      "title": "'\"How Might We\" Questions for Structured Ideation'",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-368": {
+      "title": "IDEO's Desirability-Feasibility-Viability (DFV) Framework",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-369": {
+      "title": "Inclusive Design: Designing for the Full Spectrum of Human Diversity",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-370": {
+      "title": "'Insight Synthesis: From Research to Actionable \"How We See It\" Statements'",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-371": {
+      "title": "Journey Mapping: Visualizing the End-to-End User Experience",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-372": {
+      "title": "Rapid Prototyping: Rough, Rapid, and Right",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-373": {
+      "title": "Storytelling as a Design and Communication Tool",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-374": {
+      "title": "Systems Thinking: Mapping the Product Ecosystem, Not Just the Screen",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-375": {
+      "title": "Three Types of Research: Generative, Evaluative, and Validating",
+      "category": "Human-Centered Design",
+      "category_slug": "human-centered-design",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-376": {
+      "title": "Active State Visibility in Navigation",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-377": {
+      "title": "Always Expose Navigation on Desktop — No Hamburger Menus",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-378": {
+      "title": "Breadcrumbs for Deep Navigation Hierarchies",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-379": {
+      "title": "Contextual \"Help for This Page\" Auto-Surfacing",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-380": {
+      "title": "Contextual Secondary Navigation via Tabs",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-381": {
+      "title": "Deep Linking and URL State Persistence",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-382": {
+      "title": "Front-Load Navigation Labels With Information-Rich Keywords",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-383": {
+      "title": "Help Users Maintain Orientation in Complex Applications",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-384": {
+      "title": "In-App Help Panel (Help Hub)",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-385": {
+      "title": "In-Page Navigation for Long Single-Page Views",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-386": {
+      "title": "Left-Side Vertical Navigation for Complex Information Architectures",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-387": {
+      "title": "Progressive Disclosure for Complex Feature Sets",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-388": {
+      "title": "Recently Viewed Records and Resume Incomplete Workflows",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-389": {
+      "title": "Reducing Distance Between Intent and Action",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-390": {
+      "title": "Search as Primary Navigation",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-391": {
+      "title": "Three-Level Navigation — Global / Contextual / Local",
+      "category": "Information Architecture",
+      "category_slug": "information-architecture",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-392": {
+      "title": "Affordances — Make Interaction Cues Visible",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-393": {
+      "title": "AI Suggestion Autocomplete — Ghost Text Pattern",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-394": {
+      "title": "Appropriate Friction for AI-Powered Actions",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-395": {
+      "title": "Benefit-Oriented CTA Labels",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-396": {
+      "title": "Contextual Menus — Efficiency Accelerators, Not Primary Pathways",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-397": {
+      "title": "Design Every Interactive State — Not Just the Happy Path",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-398": {
+      "title": "Direct Manipulation — Act Directly on UI Elements",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-399": {
+      "title": "Dirty State Indicators and Unsaved Change Warnings",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-400": {
+      "title": "Disabled State Design with Explanatory Tooltips",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-401": {
+      "title": "Eliminate Excise — Remove Non-Goal-Serving Work",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-402": {
+      "title": "Exposing Options vs. Hiding in Dropdowns for Primary Choices",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-403": {
+      "title": "Fitts's Law — Size and Proximity of Action Targets",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-404": {
+      "title": "Highlighting Recommended Options — Reduce Analysis Paralysis",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-405": {
+      "title": "Human-in-the-Loop Copilot Pattern for AI",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-406": {
+      "title": "Implementation Model vs. Mental Model — Bridge the Gap",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-407": {
+      "title": "Inline Action Disclosure (Hover Reveal)",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-408": {
+      "title": "Microinteraction Four-Component Model",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-409": {
+      "title": "Modal Editing Selection Framework (Inline / Modal / Full Page)",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-410": {
+      "title": "Multi-Select with Shift+Click and Ctrl+Click",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-411": {
+      "title": "Notification Center for High-Volume Events",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-412": {
+      "title": "Notifications — Indicators, Validations, and Notifications Taxonomy",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-413": {
+      "title": "Opt-Out Defaults for Beneficial Settings",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-414": {
+      "title": "Optimistic UI Updates",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-415": {
+      "title": "Peak-End Rule — Design Success States and Error Recovery With Care",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-416": {
+      "title": "Presence Indicators for Collaborative Editing",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-417": {
+      "title": "Progressive Disclosure — Show Core Features First, Defer Specialized Options",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-418": {
+      "title": "Slide-Over Panels as Non-Blocking Modal Alternatives",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-419": {
+      "title": "Soft Delete / Trash Pattern for Recoverable Deletion",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-420": {
+      "title": "Transitions and Animations — 150-300ms for State Changes",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-421": {
+      "title": "Transparency About AI Limitations",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-422": {
+      "title": "Undo Enables Exploration",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-423": {
+      "title": "Version History for Collaborative Content",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-424": {
+      "title": "Visible Drag Affordances and Drop Zone Feedback",
+      "category": "Interaction Patterns",
+      "category_slug": "interaction-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-425": {
+      "title": "Aesthetic and Minimalist Design",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-426": {
+      "title": "Avoid False Bottoms — Visual Continuity in Scrollable Views",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-427": {
+      "title": "Avoid Visual Clutter — Remove Redundant Elements",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-428": {
+      "title": "Avoid Visual Noise — Reduce Without Losing Capability",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-429": {
+      "title": "Design for Scanning — Leverage F-Pattern and Layer-Cake Patterns",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-430": {
+      "title": "Make Important Information Visually Salient",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-431": {
+      "title": "Peripheral Vision Determines Dashboard Character",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-432": {
+      "title": "Proximity Creates Grouping — Gestalt Principle",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-433": {
+      "title": "Sticky Primary CTAs on Long Pages",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-434": {
+      "title": "Visual Hierarchy Through Grouping and Weight",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-435": {
+      "title": "Visual Hierarchy — Establish a Clear Type Scale",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-436": {
+      "title": "Von Restorff Effect — Visual Isolation for Primary Actions",
+      "category": "Layout & Visual Hierarchy",
+      "category_slug": "layout-visual-hierarchy",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-437": {
+      "title": "Celebratory Empty States (Zero-State Completion)",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 3,
+      "verifiability": "felt"
+    },
+    "UX-438": {
+      "title": "Contextual Tooltip Help System",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-439": {
+      "title": "Empty States — Communicate System Status Honestly",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-440": {
+      "title": "First-Run Experience and Pre-Populated Samples",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-441": {
+      "title": "Gradual Engagement — Demonstrate Value Before Commitment",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-442": {
+      "title": "Help and Documentation — Contextual and Task-Focused",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-443": {
+      "title": "Learnability Through Concrete Examples",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-444": {
+      "title": "Progressive Onboarding (Feature Discovery Over Time)",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-445": {
+      "title": "Promote Learnability Through In-Context Tips and Cues",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-446": {
+      "title": "Promote Learning by Doing — Safe Exploration",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-447": {
+      "title": "Role-Based Onboarding Flows",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-448": {
+      "title": "Skippable, Optional Product Tours",
+      "category": "Onboarding & Empty States",
+      "category_slug": "onboarding-empty-states",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-449": {
+      "title": "Doherty Threshold — Target Sub-400ms Response for Interactive Operations",
+      "category": "Performance & Perception",
+      "category_slug": "performance-perception",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-450": {
+      "title": "Match Loading Indicator to Operation Type and Duration",
+      "category": "Performance & Perception",
+      "category_slug": "performance-perception",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-451": {
+      "title": "Perceived Progress Reduces Wait Frustration",
+      "category": "Performance & Perception",
+      "category_slug": "performance-perception",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-452": {
+      "title": "Performance Budgeting for Data-Heavy Interfaces",
+      "category": "Performance & Perception",
+      "category_slug": "performance-perception",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-453": {
+      "title": "Progress Bars for Deterministic Operations",
+      "category": "Performance & Perception",
+      "category_slug": "performance-perception",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-454": {
+      "title": "Skeleton Screens for Full-Page Loads (2-10 Seconds)",
+      "category": "Performance & Perception",
+      "category_slug": "performance-perception",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-455": {
+      "title": "Spinners for Short, Simple Loading States",
+      "category": "Performance & Perception",
+      "category_slug": "performance-perception",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-456": {
+      "title": "Time Perception — Accurate Estimates Reduce Frustration",
+      "category": "Performance & Perception",
+      "category_slug": "performance-perception",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-457": {
+      "title": "Appetite Setting — Time Budget Before Solution Design",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-458": {
+      "title": "Continuous Research Cadence",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-459": {
+      "title": "Dual-Track Agile — Continuous Discovery and Delivery",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-460": {
+      "title": "HEART Framework for UX Quality Measurement",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-461": {
+      "title": "Hill Charts for Progress Tracking",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-462": {
+      "title": "IDEO Iceberg Model for Systems Thinking in Design",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-463": {
+      "title": "Identifying and Eliminating Rabbit Holes Before Building",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-464": {
+      "title": "Intrinsic Motivation Over Extrinsic Rewards in Enterprise Tools",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-465": {
+      "title": "Kano Model for Feature Prioritization",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-466": {
+      "title": "Merging Similar Functions — Reduce Feature Fragmentation",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-467": {
+      "title": "MoSCoW Prioritization for Release Scoping",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-468": {
+      "title": "OKRs for Design Quality Goals",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-469": {
+      "title": "Pareto Principle — Prioritize the 20% Used 80% of the Time",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-470": {
+      "title": "RICE Scoring for Feature Prioritization",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-471": {
+      "title": "Tesler's Law — Absorb Complexity Into the System",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-472": {
+      "title": "Vertical Slicing — Get One Piece Done First",
+      "category": "Product Strategy",
+      "category_slug": "product-strategy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-473": {
+      "title": "Attention Distraction: Minimize Competing Stimuli During Reading Tasks",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-474": {
+      "title": "Banner Blindness: Avoid Ad-Like Visual Patterns in Critical UI",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-475": {
+      "title": "Chunking: Break Content into Scannable, Meaningful Units",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-476": {
+      "title": "Cognitive Fluency: Easy to Read = Easy to Trust",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-477": {
+      "title": "Color Coding for Scanning: Use Hue to Encode Status and Category",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-478": {
+      "title": "Contrast Sensitivity: Meet WCAG Standards for All Text",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-479": {
+      "title": "Dark Mode vs. Light Mode: Default to Light for Readability",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-480": {
+      "title": "Dual Coding: Pair Text with Semantically Aligned Visuals",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-481": {
+      "title": "F-Pattern Scanning: Design for the Left Edge and First Lines",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-482": {
+      "title": "Fitts's Law: Make Interactive Text Targets Large and Accessible",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-483": {
+      "title": "Gestalt Principles: Group Related Content, Separate Unrelated Content",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-484": {
+      "title": "Information Scent: Make Links and Labels Predictive of Destination",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-485": {
+      "title": "Inverted Pyramid Writing: Lead with the Conclusion",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-486": {
+      "title": "Keyword Emphasis: Bold Key Phrases to Support Scanning",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-487": {
+      "title": "Layer-Cake Scanning: Make Headings Do the Navigation Work",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-488": {
+      "title": "Line Height and Spacing: Vertical Rhythm Reduces Reading Fatigue",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-489": {
+      "title": "Microcopy: Small Words Drive Big Behavioral Outcomes",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-490": {
+      "title": "Optimal Line Length: 45-75 Characters for Maximum Readability",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-491": {
+      "title": "Plain Language: Replace Jargon with Clarity",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-492": {
+      "title": "Progressive Disclosure: Show Complexity Gradually",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-493": {
+      "title": "Scannability vs. Credibility: Balance Brevity with Sufficient Depth",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-494": {
+      "title": "Scannable Lists: Use Bullets and Numbers for Parallel Information",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-495": {
+      "title": "Serial Position Effect: Put Critical Items First or Last",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-496": {
+      "title": "Text Alignment: Left-Align Body Text, Avoid Justified and Centered for Long Copy",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-497": {
+      "title": "Typography Psychology: Font Choice Signals Trust and Affects Comprehension",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-498": {
+      "title": "Visual Hierarchy: Size, Weight, and Contrast Guide Reading Order",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-499": {
+      "title": "Whitespace: Cognitive Breathing Room Improves Comprehension",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-500": {
+      "title": "Working Memory Constraints: Limit Active Cognitive Demands",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-501": {
+      "title": "Z-Pattern Layout: Guide Attention on Low-Text Pages",
+      "category": "Reading Psychology",
+      "category_slug": "reading-psychology",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-502": {
+      "title": "Autocomplete and Autosuggestion in Search",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-503": {
+      "title": "Design for All Four Information-Seeking Modes",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-504": {
+      "title": "Faceted Filtering Over Browse Hierarchies",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-505": {
+      "title": "Faceted Search — Show Filters and Results Simultaneously",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-506": {
+      "title": "Filter Categories — Appropriate, Predictable, and Prioritized",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-507": {
+      "title": "Filter Panel Persistence and Active Filter Badges",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-508": {
+      "title": "Global Search with Federated Results",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-509": {
+      "title": "Per-Column Filtering and Global Search",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-510": {
+      "title": "Persistent Global Search Across All Entities",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-511": {
+      "title": "Provide Navigation Alongside Search — Not Search Alone",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-512": {
+      "title": "Saved Filters and Search Views",
+      "category": "Search, Filter & Sort",
+      "category_slug": "search-filter-sort",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-513": {
+      "title": "Map Between System and Real World — Natural Mapping for Controls",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-514": {
+      "title": "Match Between System and the Real World",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-515": {
+      "title": "User Control and Freedom — Undo Over Confirmation",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-516": {
+      "title": "Approval Status Visualization",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-517": {
+      "title": "Asynchronous Bulk Processing with Job Monitoring",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-518": {
+      "title": "Bulk Import Five-Stage Workflow",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-519": {
+      "title": "Conditional Approval Routing",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-520": {
+      "title": "Conditional Branching in Workflows",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-521": {
+      "title": "Context-Aware Undo Scope",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "mixed"
+    },
+    "UX-522": {
+      "title": "Cross-Page Bulk Selection",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-523": {
+      "title": "Define Information Carried Between Workflow Steps",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-524": {
+      "title": "Delegation and Backup Approvers",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-525": {
+      "title": "Eligibility Transparency in Bulk Actions",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-526": {
+      "title": "Flexible and Fluid Pathways Through Complex Workflows",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-527": {
+      "title": "Linear vs. Selective Undo Models",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-528": {
+      "title": "Multi-Level Undo in Visual/Configuration Builders",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-529": {
+      "title": "Prioritized Work Queue with Status Visibility",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-530": {
+      "title": "Self-Sufficient Wizard Steps — Include Relevant Context Per Step",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-531": {
+      "title": "Staged Disclosure for Linear Multi-Step Processes",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-532": {
+      "title": "Wizard Step Indicators — Communicate the Full Process",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-533": {
+      "title": "Wizard vs. Inline Bulk Workflow Selection",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-534": {
+      "title": "Wizards — Use for Novice Users and Infrequent Complex Processes",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-535": {
+      "title": "Zeigarnik Effect — Persist Incomplete Tasks and Draft States",
+      "category": "Workflow & Step Processes",
+      "category_slug": "workflow-step-processes",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-536": {
+      "title": "Responsive Breakpoint Strategy and Content Priority Shifting",
+      "category": "Mobile & Responsive Patterns",
+      "category_slug": "mobile-responsive-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-537": {
+      "title": "Touch Gesture Vocabulary and Discoverability",
+      "category": "Mobile & Responsive Patterns",
+      "category_slug": "mobile-responsive-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-538": {
+      "title": "Bottom Navigation and Thumb-Zone Design",
+      "category": "Mobile & Responsive Patterns",
+      "category_slug": "mobile-responsive-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-539": {
+      "title": "Mobile Form Design — Single-Input Steppers Over Long Scrolling Forms",
+      "category": "Mobile & Responsive Patterns",
+      "category_slug": "mobile-responsive-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-540": {
+      "title": "Sheet and Bottom Sheet Patterns for Mobile Context",
+      "category": "Mobile & Responsive Patterns",
+      "category_slug": "mobile-responsive-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-541": {
+      "title": "Adaptive Layout vs Responsive Layout",
+      "category": "Mobile & Responsive Patterns",
+      "category_slug": "mobile-responsive-patterns",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-542": {
+      "title": "Pull-to-Refresh and Infinite Scroll Patterns",
+      "category": "Mobile & Responsive Patterns",
+      "category_slug": "mobile-responsive-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-543": {
+      "title": "Safe Area and Notch-Aware Layout Design",
+      "category": "Mobile & Responsive Patterns",
+      "category_slug": "mobile-responsive-patterns",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-544": {
+      "title": "Visibility of System Status (Nielsen Heuristic #1)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-545": {
+      "title": "Consistency and Standards (Nielsen Heuristic #4)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-546": {
+      "title": "Error Prevention (Nielsen Heuristic #5)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-547": {
+      "title": "Flexibility and Efficiency of Use (Nielsen Heuristic #7)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-548": {
+      "title": "Help Users Recognize, Diagnose, and Recover from Errors (Nielsen Heuristic #9)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-549": {
+      "title": "Help and Documentation (Nielsen Heuristic #10)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-550": {
+      "title": "Microcopy That Reduces Friction — Button Labels, Tooltips, and Inline Help",
+      "category": "Content Strategy & UX Writing",
+      "category_slug": "content-strategy-ux-writing",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-551": {
+      "title": "Voice and Tone Framework for Product Interfaces",
+      "category": "Content Strategy & UX Writing",
+      "category_slug": "content-strategy-ux-writing",
+      "practicality": 4,
+      "verifiability": "felt"
+    },
+    "UX-552": {
+      "title": "Error Message Writing — Problem, Cause, Solution",
+      "category": "Content Strategy & UX Writing",
+      "category_slug": "content-strategy-ux-writing",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-553": {
+      "title": "Plain Language for Financial and Legal Content",
+      "category": "Content Strategy & UX Writing",
+      "category_slug": "content-strategy-ux-writing",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-554": {
+      "title": "Empty State Content — Educate, Motivate, Guide",
+      "category": "Content Strategy & UX Writing",
+      "category_slug": "content-strategy-ux-writing",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-555": {
+      "title": "Trust Signal Hierarchy for Financial Interfaces",
+      "category": "Trust, Security & Privacy",
+      "category_slug": "trust-security-privacy",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-556": {
+      "title": "Progressive Permission Requests — Ask in Context, Not Upfront",
+      "category": "Trust, Security & Privacy",
+      "category_slug": "trust-security-privacy",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-557": {
+      "title": "Authentication Flow UX — Balancing Security and Friction",
+      "category": "Trust, Security & Privacy",
+      "category_slug": "trust-security-privacy",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-558": {
+      "title": "Privacy Dashboard and Data Transparency Patterns",
+      "category": "Trust, Security & Privacy",
+      "category_slug": "trust-security-privacy",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-559": {
+      "title": "Secure Data Entry — Masking, Revealing, and Confirming Sensitive Input",
+      "category": "Trust, Security & Privacy",
+      "category_slug": "trust-security-privacy",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-560": {
+      "title": "Consent Pattern Design — Granular Control Over Data Sharing",
+      "category": "Trust, Security & Privacy",
+      "category_slug": "trust-security-privacy",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-561": {
+      "title": "Right-to-Left Layout Mirroring",
+      "category": "Internationalization",
+      "category_slug": "internationalization",
+      "practicality": 3,
+      "verifiability": "checkable"
+    },
+    "UX-562": {
+      "title": "Text Expansion and Contraction Across Languages",
+      "category": "Internationalization",
+      "category_slug": "internationalization",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-563": {
+      "title": "Locale-Aware Number, Date, and Currency Formatting",
+      "category": "Internationalization",
+      "category_slug": "internationalization",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-564": {
+      "title": "UI Tenets and Traps Framework Overview",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 4,
+      "verifiability": "checkable"
+    },
+    "UX-565": {
+      "title": "Uncomprehended Element — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-566": {
+      "title": "Invisible Element — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-567": {
+      "title": "Memory Challenge — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-568": {
+      "title": "Effectively Invisible Element — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-569": {
+      "title": "Inviting Dead End — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-570": {
+      "title": "Distraction — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-571": {
+      "title": "Poor Grouping — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-572": {
+      "title": "Ambiguous Feedback — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-573": {
+      "title": "Forced Syntax — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-574": {
+      "title": "Physical Challenge — UI Trap (Comfortable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-575": {
+      "title": "Accidental Activation — UI Trap (Comfortable Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-576": {
+      "title": "Slow or No Response — UI Trap (Responsive Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-577": {
+      "title": "Unnecessary Navigation — UI Trap (Efficient Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-578": {
+      "title": "Information Overload — UI Trap (Efficient Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-579": {
+      "title": "System Amnesia — UI Trap (Efficient Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-580": {
+      "title": "Bad Prediction — UI Trap (Efficient Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-581": {
+      "title": "Irreversible Action — UI Trap (Forgiving Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-582": {
+      "title": "Unwanted Disclosure — UI Trap (Discreet Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-583": {
+      "title": "Data Loss — UI Trap (Protective Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-584": {
+      "title": "Ambiguous Home — UI Trap (Habituating Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-585": {
+      "title": "Gratuitous Redundancy — UI Trap (Habituating Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-586": {
+      "title": "Variable Outcome — UI Trap (Habituating Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-587": {
+      "title": "Inconsistent Element — UI Trap (Habituating Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-588": {
+      "title": "Unattractive Appearance — UI Trap (Beautiful Tenet)",
+      "category": "Usability Heuristics",
+      "category_slug": "usability-heuristics",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-589": {
+      "title": "AI UI Tenets and Traps Framework Overview",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 4,
+      "verifiability": "mixed"
+    },
+    "UX-590": {
+      "title": "Poor AI Timing — AI Trap (Discreet Tenet, Guideline G3)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-591": {
+      "title": "Missing Recovery — AI Trap (Forgiving Tenet, Guideline G9)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-592": {
+      "title": "Disruptive AI Change — AI Trap (Habituating Tenet, Guideline G14)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "mixed"
+    },
+    "UX-593": {
+      "title": "Difficult AI Dismissal — AI Trap (Responsive Tenet, Guideline G8)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-594": {
+      "title": "Forced AI Control — AI Trap (Responsive Tenet, Guideline G10)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-595": {
+      "title": "Rigid AI — AI Trap (Responsive Tenet, Guideline G17)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-596": {
+      "title": "Dumb AI — AI Trap (Smart Tenet, Guideline G13)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-597": {
+      "title": "Hidden AI Abilities — AI Trap (Trustworthy Tenet, Guideline G1)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-598": {
+      "title": "Invisible AI Reliability Metrics — AI Trap (Trustworthy Tenet, Guideline G2)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-599": {
+      "title": "Ambiguous Behavior — AI Trap (Trustworthy Tenet, Guideline G11)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-600": {
+      "title": "Missing User Feedback — AI Trap (Trustworthy Tenet, Guideline G15)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-601": {
+      "title": "Hidden Feedback Impact — AI Trap (Trustworthy Tenet, Guideline G16)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-602": {
+      "title": "Ambiguous Change — AI Trap (Trustworthy Tenet, Guideline G18)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-603": {
+      "title": "Social Biases — AI Trap (Unbiased Tenet, Guideline G6)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-604": {
+      "title": "Memory Challenge — AI Trap (Understandable Tenet, Guideline G12)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    },
+    "UX-605": {
+      "title": "Expectation Mismatch — AI Trap (Understandable Tenet, Guideline G5)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "felt"
+    },
+    "UX-606": {
+      "title": "Invisible Element — AI Trap (Understandable Tenet, Guideline G7)",
+      "category": "AI/ML Interface Patterns",
+      "category_slug": "ai-ml-interface-patterns",
+      "practicality": 5,
+      "verifiability": "checkable"
+    }
+  }
+}

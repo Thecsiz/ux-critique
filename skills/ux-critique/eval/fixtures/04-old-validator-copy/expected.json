@@ -1,0 +1,9 @@
+{
+  "description": "Regression guard for the honest-validator-copy change: this output uses the RETIRED 'X validated' wording, so the runner's honesty check must flag it (validator_copy_honest=false). This is the only place the old copy intentionally survives — never copy it into real output. The 'validated' line is not 'N IDs resolved', so the resolved-claim parses as null.",
+  "issue_count": 1,
+  "cited_ids": ["UX-081"],
+  "invalid_ids": [],
+  "validator_resolved_claim": null,
+  "validator_copy_honest": false,
+  "grade": "Mixed"
+}

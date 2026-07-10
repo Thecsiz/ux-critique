@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "category_slug": "search-filter-sort",
+  "category": "Search, Filter & Sort",
+  "description": "Search, autocomplete, filtering, sorting, saved views, result finding, and information seeking.",
+  "count": 11,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-502",
+      "title": "Autocomplete and Autosuggestion in Search",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Search Patterns",
+      "tags": [
+        "autocomplete",
+        "search",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Autocomplete benefits: - Reduces typing effort (user selects from suggestions vs. typing full query) - Corrects misspellings and variations - Reveals what's searchable (discovery) - Speeds navigation for experienced users",
+      "file": "search-filter-sort/UX-502-autocomplete-and-autosuggestion-in-search.md"
+    },
+    {
+      "id": "UX-503",
+      "title": "Design for All Four Information-Seeking Modes",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Information-Seeking",
+      "tags": [
+        "scanning",
+        "search"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Known-item seeking: user knows what they want; search by name/ID. Design: global search with high-precision results.",
+      "file": "search-filter-sort/UX-503-design-for-all-four-information-seeking-modes.md"
+    },
+    {
+      "id": "UX-504",
+      "title": "Faceted Filtering Over Browse Hierarchies",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Filter Design",
+      "tags": [
+        "filtering",
+        "search",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Faceted filtering's advantages: - Users don't need to know the taxonomy — they filter by known attributes - Multiple criteria can be combined and removed independently - The result set updates dynamically as filters are added - Each applied filter shows the remaining count",
+      "file": "search-filter-sort/UX-504-faceted-filtering-over-browse-hierarchies.md"
+    },
+    {
+      "id": "UX-505",
+      "title": "Faceted Search — Show Filters and Results Simultaneously",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Filter Design",
+      "tags": [
+        "filtering",
+        "search"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The pattern: filter panel (persistent, left) + results (right). Applying a filter updates results instantly without navigating to a new page.",
+      "file": "search-filter-sort/UX-505-faceted-search-show-filters-and-results-simultaneously.md"
+    },
+    {
+      "id": "UX-506",
+      "title": "Filter Categories — Appropriate, Predictable, and Prioritized",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Filter Design",
+      "tags": [
+        "filtering",
+        "categorization",
+        "prioritization",
+        "discoverability"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Filter design principles: 1. Appropriate: filter dimensions should match how users mentally categorize the data 2. Predictable: users should be able to correctly predict what results a filter will return 3. Prioritized: most-used filters first; rarely-used filters last or hidden",
+      "file": "search-filter-sort/UX-506-filter-categories-appropriate-predictable-and-prioritized.md"
+    },
+    {
+      "id": "UX-507",
+      "title": "Filter Panel Persistence and Active Filter Badges",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Filter Design",
+      "tags": [
+        "navigation",
+        "filtering",
+        "rewards",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Active filter badges solve two problems: 1. Visibility: user can always see what filters are applied without opening the filter panel 2. Easy removal: click the X on a badge to remove that specific filter without going back to the panel",
+      "file": "search-filter-sort/UX-507-filter-panel-persistence-and-active-filter-badges.md"
+    },
+    {
+      "id": "UX-508",
+      "title": "Global Search with Federated Results",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Search Patterns",
+      "tags": [
+        "search",
+        "navigation"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "In applications with multiple entity types (contacts, projects, invoices, documents), users often don't know which \"section\" contains what they need. Federated search eliminates the need to know the IA — they just search and find.",
+      "file": "search-filter-sort/UX-508-global-search-with-federated-results.md"
+    },
+    {
+      "id": "UX-509",
+      "title": "Per-Column Filtering and Global Search",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Filter Design",
+      "tags": [
+        "filtering",
+        "tables",
+        "search"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Global search and column filters serve different needs: - Global search: \"find anything with 'Acme'\" — scans all columns - Column filter: \"show only Overdue items\" — precise attribute filter",
+      "file": "search-filter-sort/UX-509-per-column-filtering-and-global-search.md"
+    },
+    {
+      "id": "UX-510",
+      "title": "Persistent Global Search Across All Entities",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Search Patterns",
+      "tags": [
+        "search",
+        "navigation",
+        "filtering"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Persistent global search means: - Available on every page (always in the header) - Searches across all entity types - Accessible via keyboard shortcut from anywhere",
+      "file": "search-filter-sort/UX-510-persistent-global-search-across-all-entities.md"
+    },
+    {
+      "id": "UX-511",
+      "title": "Provide Navigation Alongside Search — Not Search Alone",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Search Patterns",
+      "tags": [
+        "search",
+        "navigation",
+        "scanning",
+        "discoverability"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "NNGroup research consistently shows that some users prefer to search while others prefer to navigate, and the same user may switch modes based on their current task.",
+      "file": "search-filter-sort/UX-511-provide-navigation-alongside-search-not-search-alone.md"
+    },
+    {
+      "id": "UX-512",
+      "title": "Saved Filters and Search Views",
+      "category": "Search, Filter & Sort",
+      "subcategory": "Filter Persistence",
+      "tags": [
+        "filtering",
+        "navigation",
+        "simplicity",
+        "power-users"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Saved filters: - Eliminate repeated filter setup for common queries - Allow teams to share views (\"All Q3 Renewals\") - Improve consistency when multiple users need the same filtered view - Reduce navigation overhead for experienced users",
+      "file": "search-filter-sort/UX-512-saved-filters-and-search-views.md"
+    }
+  ]
+}

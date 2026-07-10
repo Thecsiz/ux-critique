@@ -1,0 +1,13 @@
+{
+  "description": "Read-depth critique whose support_excerpt IS a verbatim span of UX-081. The runner reads the entry file off disk and confirms the span (supported). Uses the new read-depth receipt format ('quote-verified').",
+  "issue_count": 1,
+  "cited_ids": ["UX-081"],
+  "invalid_ids": [],
+  "supported_citations": ["UX-081"],
+  "unsupported_citations": [],
+  "validator_resolved_claim": 1,
+  "validator_quote_verified_claim": 1,
+  "validator_quote_claim_matches_reality": true,
+  "validator_copy_honest": true,
+  "grade": "Mixed"
+}

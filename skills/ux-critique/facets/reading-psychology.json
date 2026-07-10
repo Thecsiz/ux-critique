@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "category_slug": "reading-psychology",
+  "category": "Reading Psychology",
+  "description": "Readability, scanning, typography, line length, plain language, emphasis, and content comprehension.",
+  "count": 29,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-473",
+      "title": "Attention Distraction: Minimize Competing Stimuli During Reading Tasks",
+      "category": "Reading Psychology",
+      "subcategory": "Attention & Memory",
+      "tags": [
+        "attention",
+        "focus-management",
+        "scanning",
+        "cognitive-load"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Attention research shows that any moving, blinking, or color-changing element in peripheral vision draws attention away from the focal task. This is involuntary — users can't simply \"ignore\" movement.",
+      "file": "reading-psychology/UX-473-attention-distraction-minimize-competing-stimuli-during.md"
+    },
+    {
+      "id": "UX-474",
+      "title": "Banner Blindness: Avoid Ad-Like Visual Patterns in Critical UI",
+      "category": "Reading Psychology",
+      "subcategory": "Attention & Memory",
+      "tags": [
+        "banner-blindness",
+        "emphasis",
+        "visual-hierarchy",
+        "attention"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Users have been trained by years of web browsing to ignore rectangular colored boxes at the top of pages, especially with: - Bright colors (yellows, oranges) - Exclamation points and promotional language - Images or illustrations within banners - \"Close\" X buttons (signals…",
+      "file": "reading-psychology/UX-474-banner-blindness-avoid-ad-like-visual-patterns-in-critical.md"
+    },
+    {
+      "id": "UX-475",
+      "title": "Chunking: Break Content into Scannable, Meaningful Units",
+      "category": "Reading Psychology",
+      "subcategory": "Comprehension",
+      "tags": [
+        "chunking",
+        "cognitive-load",
+        "scanning",
+        "content-structure"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Chunking is a fundamental reading psychology principle that applies to: - Form design (group related fields) - Data tables (group related columns) - Navigation (group related items) - Written content (paragraphs, sections, bullets) - Number formatting (555-123-4567 vs.",
+      "file": "reading-psychology/UX-475-chunking-break-content-into-scannable-meaningful-units.md"
+    },
+    {
+      "id": "UX-476",
+      "title": "Cognitive Fluency: Easy to Read = Easy to Trust",
+      "category": "Reading Psychology",
+      "subcategory": "UX Writing",
+      "tags": [
+        "dual-process-theory",
+        "trust",
+        "readability",
+        "typography"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "The fluency heuristic: \"If it's easy to understand, it's probably true and trustworthy.\"",
+      "file": "reading-psychology/UX-476-cognitive-fluency-easy-to-read-easy-to-trust.md"
+    },
+    {
+      "id": "UX-477",
+      "title": "Color Coding for Scanning: Use Hue to Encode Status and Category",
+      "category": "Reading Psychology",
+      "subcategory": "Visual Layout",
+      "tags": [
+        "color",
+        "feedback",
+        "scanning",
+        "accessibility"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Pre-attentive processing: certain visual attributes are processed by the visual system in parallel (simultaneously), before conscious attention is directed. Color is one such attribute.",
+      "file": "reading-psychology/UX-477-color-coding-for-scanning-use-hue-to-encode-status-and.md"
+    },
+    {
+      "id": "UX-478",
+      "title": "Contrast Sensitivity: Meet WCAG Standards for All Text",
+      "category": "Reading Psychology",
+      "subcategory": "Accessibility",
+      "tags": [
+        "contrast",
+        "wcag",
+        "accessibility",
+        "readability",
+        "color"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The WCAG contrast standards are not just for accessibility compliance — they reflect genuine readability research.",
+      "file": "reading-psychology/UX-478-contrast-sensitivity-meet-wcag-standards-for-all-text.md"
+    },
+    {
+      "id": "UX-479",
+      "title": "Dark Mode vs. Light Mode: Default to Light for Readability",
+      "category": "Reading Psychology",
+      "subcategory": "Visual Layout",
+      "tags": [
+        "color",
+        "readability",
+        "accessibility",
+        "typography"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Light mode advantages: - Better long-form reading comprehension in normal lighting (research-backed) - Better for users with astigmatism (dark text on light background causes less halation) - More consistent with print conventions (black text on white paper)",
+      "file": "reading-psychology/UX-479-dark-mode-vs-light-mode-default-to-light-for-readability.md"
+    },
+    {
+      "id": "UX-480",
+      "title": "Dual Coding: Pair Text with Semantically Aligned Visuals",
+      "category": "Reading Psychology",
+      "subcategory": "Comprehension",
+      "tags": [
+        "data-visualization",
+        "icons",
+        "readability",
+        "chunking"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Dual coding works when: - The visual is semantically aligned (icon reinforces the label's meaning) - Both channels convey the same information (not different information)",
+      "file": "reading-psychology/UX-480-dual-coding-pair-text-with-semantically-aligned-visuals.md"
+    },
+    {
+      "id": "UX-481",
+      "title": "F-Pattern Scanning: Design for the Left Edge and First Lines",
+      "category": "Reading Psychology",
+      "subcategory": "Scanning Patterns",
+      "tags": [
+        "scanning",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The F-pattern emerges when content lacks structural cues (headings, bullets) — users fall back to scanning the left edge to find relevant information.",
+      "file": "reading-psychology/UX-481-f-pattern-scanning-design-for-the-left-edge-and-first-lines.md"
+    },
+    {
+      "id": "UX-482",
+      "title": "Fitts's Law: Make Interactive Text Targets Large and Accessible",
+      "category": "Reading Psychology",
+      "subcategory": "Text Formatting",
+      "tags": [
+        "fitts-law",
+        "scanning",
+        "touch-targets",
+        "accessibility",
+        "mobile"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Text links in running copy are often small targets. On mobile devices with imprecise touch, links that span a few characters at 14px font size are nearly impossible to tap accurately.",
+      "file": "reading-psychology/UX-482-fittss-law-make-interactive-text-targets-large-and.md"
+    },
+    {
+      "id": "UX-483",
+      "title": "Gestalt Principles: Group Related Content, Separate Unrelated Content",
+      "category": "Reading Psychology",
+      "subcategory": "Visual Layout",
+      "tags": [
+        "proximity",
+        "similarity",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Proximity: nearby elements are perceived as a group. Use consistent spacing to signal relationships.",
+      "file": "reading-psychology/UX-483-gestalt-principles-group-related-content-separate-unrelated.md"
+    },
+    {
+      "id": "UX-484",
+      "title": "Information Scent: Make Links and Labels Predictive of Destination",
+      "category": "Reading Psychology",
+      "subcategory": "UX Writing",
+      "tags": [
+        "scanning",
+        "navigation",
+        "forms",
+        "consistency"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Users decide whether to follow a link based on the \"scent\" it provides — how well it predicts that the destination will satisfy their information need.",
+      "file": "reading-psychology/UX-484-information-scent-make-links-and-labels-predictive-of.md"
+    },
+    {
+      "id": "UX-485",
+      "title": "Inverted Pyramid Writing: Lead with the Conclusion",
+      "category": "Reading Psychology",
+      "subcategory": "Comprehension",
+      "tags": [
+        "scanning",
+        "plain-language",
+        "content-structure"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Online reading is non-linear. NNGroup research shows most users scan rather than read fully.",
+      "file": "reading-psychology/UX-485-inverted-pyramid-writing-lead-with-the-conclusion.md"
+    },
+    {
+      "id": "UX-486",
+      "title": "Keyword Emphasis: Bold Key Phrases to Support Scanning",
+      "category": "Reading Psychology",
+      "subcategory": "Text Formatting",
+      "tags": [
+        "content-structure",
+        "emphasis",
+        "scanning",
+        "readability"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "F-pattern scanning and layer-cake scanning research both show that users' eyes skip around looking for hooks. Bold text is a visual hook — it breaks the gray texture of paragraph text and draws the eye.",
+      "file": "reading-psychology/UX-486-keyword-emphasis-bold-key-phrases-to-support-scanning.md"
+    },
+    {
+      "id": "UX-487",
+      "title": "Layer-Cake Scanning: Make Headings Do the Navigation Work",
+      "category": "Reading Psychology",
+      "subcategory": "Scanning Patterns",
+      "tags": [
+        "scanning",
+        "content-structure",
+        "navigation",
+        "categorization"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The layer-cake pattern is what happens when content is well-structured with headings. Users scan headings to locate relevant sections, then read those sections. This is more efficient than the F-pattern (which emerges when content lacks headings).",
+      "file": "reading-psychology/UX-487-layer-cake-scanning-make-headings-do-the-navigation-work.md"
+    },
+    {
+      "id": "UX-488",
+      "title": "Line Height and Spacing: Vertical Rhythm Reduces Reading Fatigue",
+      "category": "Reading Psychology",
+      "subcategory": "Typography",
+      "tags": [
+        "readability",
+        "typography"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Reading involves rhythmic eye movement. Proper line height supports this rhythm: - Too tight: eyes have difficulty distinguishing the current line from adjacent lines - Too loose: the visual continuity between lines is lost; reading feels disjointed - Optimal: 1.4–1.6× for body…",
+      "file": "reading-psychology/UX-488-line-height-and-spacing-vertical-rhythm-reduces-reading.md"
+    },
+    {
+      "id": "UX-489",
+      "title": "Microcopy: Small Words Drive Big Behavioral Outcomes",
+      "category": "Reading Psychology",
+      "subcategory": "UX Writing",
+      "tags": [
+        "microcopy",
+        "emphasis",
+        "forms",
+        "nudge"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Microcopy operates at moments of maximum user uncertainty: right before submitting, right after an error, during a confusing field. At these moments, the right words reduce anxiety, clarify action, and build trust. The wrong words (or no words) create doubt and abandonment.",
+      "file": "reading-psychology/UX-489-microcopy-small-words-drive-big-behavioral-outcomes.md"
+    },
+    {
+      "id": "UX-490",
+      "title": "Optimal Line Length: 45-75 Characters for Maximum Readability",
+      "category": "Reading Psychology",
+      "subcategory": "Typography",
+      "tags": [
+        "readability",
+        "typography",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The line length principle originates in print typography and has been confirmed for screen reading: - Too short ( 90 chars): the eye must travel too far to find the next line; tracking errors increase - Optimal (45–75 chars): comfortable saccade distance; smooth reading rhythm",
+      "file": "reading-psychology/UX-490-optimal-line-length-45-75-characters-for-maximum-readability.md"
+    },
+    {
+      "id": "UX-491",
+      "title": "Plain Language: Replace Jargon with Clarity",
+      "category": "Reading Psychology",
+      "subcategory": "UX Writing",
+      "tags": [
+        "plain-language",
+        "simplicity",
+        "readability"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "The US government's Plain Language Act defines it as \"communication that the audience can understand the first time they read or hear it.\" The same principle applies to software:",
+      "file": "reading-psychology/UX-491-plain-language-replace-jargon-with-clarity.md"
+    },
+    {
+      "id": "UX-492",
+      "title": "Progressive Disclosure: Show Complexity Gradually",
+      "category": "Reading Psychology",
+      "subcategory": "Comprehension",
+      "tags": [
+        "progressive-disclosure",
+        "cognitive-load",
+        "scanning",
+        "readability",
+        "density"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "The same principle as progressive disclosure for features (UX-387, UX-417), but applied specifically to text and explanatory content: - Default: minimal text — labels, values, essential instructions - On demand: explanations, context, caveats, examples - Deep dive: full…",
+      "file": "reading-psychology/UX-492-progressive-disclosure-show-complexity-gradually.md"
+    },
+    {
+      "id": "UX-493",
+      "title": "Scannability vs. Credibility: Balance Brevity with Sufficient Depth",
+      "category": "Reading Psychology",
+      "subcategory": "UX Writing",
+      "tags": [
+        "scanning",
+        "trust",
+        "elevation",
+        "plain-language"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Scannability demands: short sentences, bullets, front-loaded information, no padding.",
+      "file": "reading-psychology/UX-493-scannability-vs-credibility-balance-brevity-with-sufficient.md"
+    },
+    {
+      "id": "UX-494",
+      "title": "Scannable Lists: Use Bullets and Numbers for Parallel Information",
+      "category": "Reading Psychology",
+      "subcategory": "Text Formatting",
+      "tags": [
+        "layout",
+        "content-structure",
+        "scanning"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Use numbered lists when: - Order matters (steps in a process) - Quantity matters (there are exactly 4 requirements) - Reference needed (\"see step 3\")",
+      "file": "reading-psychology/UX-494-scannable-lists-use-bullets-and-numbers-for-parallel.md"
+    },
+    {
+      "id": "UX-495",
+      "title": "Serial Position Effect: Put Critical Items First or Last",
+      "category": "Reading Psychology",
+      "subcategory": "Attention & Memory",
+      "tags": [
+        "serial-position-effect",
+        "chunking",
+        "content-structure"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Primacy effect: the first item gets the most attention and is rehearsed more. Recency effect: the last item is freshest in short-term memory. Middle items: receive less attention, are less likely to be noticed or recalled.",
+      "file": "reading-psychology/UX-495-serial-position-effect-put-critical-items-first-or-last.md"
+    },
+    {
+      "id": "UX-496",
+      "title": "Text Alignment: Left-Align Body Text, Avoid Justified and Centered for Long Copy",
+      "category": "Reading Psychology",
+      "subcategory": "Typography",
+      "tags": [
+        "grid",
+        "readability"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Left-aligned: consistent left edge gives the eye a predictable anchor for beginning each new line. Standard for all body text.",
+      "file": "reading-psychology/UX-496-text-alignment-left-align-body-text-avoid-justified-and.md"
+    },
+    {
+      "id": "UX-497",
+      "title": "Typography Psychology: Font Choice Signals Trust and Affects Comprehension",
+      "category": "Reading Psychology",
+      "subcategory": "Typography",
+      "tags": [
+        "typography",
+        "trust",
+        "emotional-design",
+        "readability"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Typography psychology research and design convention establish these associations:",
+      "file": "reading-psychology/UX-497-typography-psychology-font-choice-signals-trust-and-affects.md"
+    },
+    {
+      "id": "UX-498",
+      "title": "Visual Hierarchy: Size, Weight, and Contrast Guide Reading Order",
+      "category": "Reading Psychology",
+      "subcategory": "Visual Layout",
+      "tags": [
+        "visual-hierarchy",
+        "scanning",
+        "density",
+        "emphasis",
+        "contrast"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Three primary hierarchy tools: - Size: larger = more important. A 2× size difference creates a strong priority signal. - Weight: bold > regular > light. Bold text draws the eye before regular text. - Contrast: high contrast text demands attention; low contrast text recedes.",
+      "file": "reading-psychology/UX-498-visual-hierarchy-size-weight-and-contrast-guide-reading.md"
+    },
+    {
+      "id": "UX-499",
+      "title": "Whitespace: Cognitive Breathing Room Improves Comprehension",
+      "category": "Reading Psychology",
+      "subcategory": "Visual Layout",
+      "tags": [
+        "whitespace",
+        "readability",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Studies on whitespace and reading comprehension show that appropriate whitespace: - Increases comprehension by up to 20% - Reduces cognitive load (fewer visual elements competing for attention) - Signals relationships through proximity (UX-432) - Communicates quality (cramped…",
+      "file": "reading-psychology/UX-499-whitespace-cognitive-breathing-room-improves-comprehension.md"
+    },
+    {
+      "id": "UX-500",
+      "title": "Working Memory Constraints: Limit Active Cognitive Demands",
+      "category": "Reading Psychology",
+      "subcategory": "Comprehension",
+      "tags": [
+        "chunking",
+        "cognitive-load",
+        "millers-law",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Working memory is the mental workspace used for active processing. When it's full: - Users lose track of what they were doing - Error rates increase - Users need to re-read content they've already processed - Task completion time increases - Frustration and abandonment increase",
+      "file": "reading-psychology/UX-500-working-memory-constraints-limit-active-cognitive-demands.md"
+    },
+    {
+      "id": "UX-501",
+      "title": "Z-Pattern Layout: Guide Attention on Low-Text Pages",
+      "category": "Reading Psychology",
+      "subcategory": "Scanning Patterns",
+      "tags": [
+        "scanning",
+        "layout",
+        "visual-hierarchy"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The Z-pattern emerges on low-content pages because there's no text structure (headings, bullets) to guide scanning. The eye defaults to a zigzag pattern influenced by the overall layout.",
+      "file": "reading-psychology/UX-501-z-pattern-layout-guide-attention-on-low-text-pages.md"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "category_slug": "dashboard-design",
+  "category": "Dashboard Design",
+  "description": "Dashboards, KPI hierarchy, monitoring, comparisons, live data, thresholds, and analytical overview.",
+  "count": 19,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-001",
+      "title": "Alert and Threshold-Based Notifications",
+      "category": "Dashboard Design",
+      "subcategory": "Data Display",
+      "tags": [
+        "feedback",
+        "kpi",
+        "enterprise"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Users can't continuously watch dashboards. Threshold alerts shift the cognitive load from vigilance to exception handling — users trust the system to surface anomalies and focus attention only when action is needed.",
+      "file": "dashboard-design/UX-001-alert-and-threshold-based-notifications.md"
+    },
+    {
+      "id": "UX-002",
+      "title": "Card Component Anatomy for Dashboard KPIs",
+      "category": "Dashboard Design",
+      "subcategory": "Dashboard Components",
+      "tags": [
+        "kpi",
+        "cards",
+        "metrics",
+        "dashboard",
+        "density"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "KPI cards are the most scanned element on any dashboard. Consistent anatomy — label, value, delta, trend sparkline — reduces the cognitive work of interpreting each card. When card structure varies, users must re-learn the reading pattern for each metric.",
+      "file": "dashboard-design/UX-002-card-component-anatomy-for-dashboard-kpis.md"
+    },
+    {
+      "id": "UX-003",
+      "title": "Comparison Mode for Time-Series Data",
+      "category": "Dashboard Design",
+      "subcategory": "Data Display",
+      "tags": [
+        "filtering",
+        "data-visualization",
+        "kpi",
+        "progressive-disclosure"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Raw values are rarely meaningful without context. \"Revenue: $1.2M\" is uninformative without a reference point. Comparison mode gives users the ability to overlay prior periods, benchmarks, or targets — transforming data points into signals.",
+      "file": "dashboard-design/UX-003-comparison-mode-for-time-series-data.md"
+    },
+    {
+      "id": "UX-004",
+      "title": "Contextual Filtering and Date Ranges on Dashboards",
+      "category": "Dashboard Design",
+      "subcategory": "Filtering & Interaction",
+      "tags": [
+        "filtering",
+        "categorization",
+        "progressive-disclosure",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Global filters on dashboards change the context for all displayed data simultaneously. When filters are buried or require multiple steps, users stop using them — defaulting to a single static view that may not match their actual question.",
+      "file": "dashboard-design/UX-004-contextual-filtering-and-date-ranges-on-dashboards.md"
+    },
+    {
+      "id": "UX-005",
+      "title": "Dashboard Customization and Personalization",
+      "category": "Dashboard Design",
+      "subcategory": "Personalization",
+      "tags": [
+        "customization",
+        "permissions",
+        "configuration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "No single dashboard layout serves all users equally. A financial analyst needs different defaults than an ops manager. Customization shifts cognitive ownership to the user — they feel the dashboard is theirs, increasing engagement and return frequency.",
+      "file": "dashboard-design/UX-005-dashboard-customization-and-personalization.md"
+    },
+    {
+      "id": "UX-006",
+      "title": "Dashboard Hover Tooltips for Contextual Detail on Demand",
+      "category": "Dashboard Design",
+      "subcategory": "Filtering & Interaction",
+      "tags": [
+        "tooltip",
+        "affordance",
+        "layout",
+        "progressive-disclosure",
+        "data-visualization"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Charts display trends and patterns — not precise values. Tooltips bridge the gap between visual encoding and precise data, enabling users to answer \"what exactly is this value?\" without drilling into a separate view.",
+      "file": "dashboard-design/UX-006-dashboard-hover-tooltips-for-contextual-detail-on-demand.md"
+    },
+    {
+      "id": "UX-007",
+      "title": "Dashboard Type and Audience Matching",
+      "category": "Dashboard Design",
+      "subcategory": "Layout & Strategy",
+      "tags": [
+        "design-thinking",
+        "personas",
+        "dashboard"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Dashboards serve fundamentally different purposes: operational (real-time monitoring), analytical (pattern exploration), and strategic (KPI tracking). Designing without matching type to audience produces dashboards that look right but fail in use.",
+      "file": "dashboard-design/UX-007-dashboard-type-and-audience-matching.md"
+    },
+    {
+      "id": "UX-008",
+      "title": "Dashboard Information Hierarchy",
+      "category": "Dashboard Design",
+      "subcategory": "Layout & Strategy",
+      "tags": [
+        "visual-hierarchy",
+        "layout",
+        "scanning",
+        "information-architecture",
+        "emphasis"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Users scan dashboards in an F or Z pattern before reading anything in detail. Critical information placed in top-left and top-center zones is seen first. Tufte's data-ink ratio principle applies: every element must earn its space by supporting a decision.",
+      "file": "dashboard-design/UX-008-dashboard-information-hierarchy.md"
+    },
+    {
+      "id": "UX-009",
+      "title": "Data Freshness Indicators",
+      "category": "Dashboard Design",
+      "subcategory": "Data Display",
+      "tags": [
+        "feedback",
+        "trust"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Users make decisions based on dashboard data. When data is stale and users don't know it, they may act on outdated information. A timestamp or freshness indicator is a trust signal — it shows the system is transparent about what it knows and when it knew it.",
+      "file": "dashboard-design/UX-009-data-freshness-indicators.md"
+    },
+    {
+      "id": "UX-010",
+      "title": "Data-Ink Ratio and Anti-Clutter",
+      "category": "Dashboard Design",
+      "subcategory": "Visual Design",
+      "tags": [
+        "data-visualization",
+        "density",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Tufte's data-ink ratio measures the proportion of pixels used to represent actual data vs. non-data decoration. Gridlines, 3D effects, background fills, and decorative borders all reduce the ratio — competing with data for visual attention without contributing information.",
+      "file": "dashboard-design/UX-010-data-ink-ratio-and-anti-clutter.md"
+    },
+    {
+      "id": "UX-011",
+      "title": "Delta Indicators and Contextual Comparisons",
+      "category": "Dashboard Design",
+      "subcategory": "Data Display",
+      "tags": [
+        "filtering",
+        "performance",
+        "progressive-disclosure"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Raw values require users to perform mental math to assess performance. Delta indicators pre-compute the comparison and display it as a directional cue — reducing cognitive load and speeding interpretation.",
+      "file": "dashboard-design/UX-011-delta-indicators-and-contextual-comparisons.md"
+    },
+    {
+      "id": "UX-012",
+      "title": "Design Dashboards Around User Goals — Not Available Data",
+      "category": "Dashboard Design",
+      "subcategory": "Layout & Strategy",
+      "tags": [
+        "design-thinking",
+        "filtering",
+        "information-architecture"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "The most common dashboard failure mode: displaying all available data rather than the data needed to answer specific questions. This produces information overload — users can't identify signal amid noise.",
+      "file": "dashboard-design/UX-012-design-dashboards-around-user-goals-not-available-data.md"
+    },
+    {
+      "id": "UX-013",
+      "title": "F-Pattern and Z-Pattern Dashboard Visual Hierarchy",
+      "category": "Dashboard Design",
+      "subcategory": "Layout & Strategy",
+      "tags": [
+        "scanning",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Eye-tracking studies show users scan text-heavy pages in an F-pattern and image/data-heavy pages in a Z-pattern. Dashboards primarily follow Z-pattern scanning: top-left → top-right → diagonal → bottom-left → bottom-right.",
+      "file": "dashboard-design/UX-013-f-pattern-and-z-pattern-dashboard-visual-hierarchy.md"
+    },
+    {
+      "id": "UX-014",
+      "title": "Metrics Bar — KPI Highlight Row",
+      "category": "Dashboard Design",
+      "subcategory": "Dashboard Components",
+      "tags": [
+        "dashboard",
+        "kpi",
+        "data-visualization"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The metrics bar is the dashboard's subject line — it answers \"how are we doing right now?\" before the user reads any detail. Consistent placement at the top creates a reliable scanning pattern. Users build a mental model of the bar and detect anomalies at a glance once familiar.",
+      "file": "dashboard-design/UX-014-metrics-bar-kpi-highlight-row.md"
+    },
+    {
+      "id": "UX-015",
+      "title": "Pause/Freeze Option for Live Data Streams",
+      "category": "Dashboard Design",
+      "subcategory": "Data Display",
+      "tags": [
+        "feedback",
+        "perceived-performance",
+        "performance",
+        "user-research"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Live dashboards that update constantly prevent users from reading the data — values change before analysis is complete. A pause/freeze control lets users freeze the view at a moment of interest, analyze it, then resume.",
+      "file": "dashboard-design/UX-015-pause-freeze-option-for-live-data-streams.md"
+    },
+    {
+      "id": "UX-016",
+      "title": "Preattentive Attributes for Fast Visual Processing in Dashboards",
+      "category": "Dashboard Design",
+      "subcategory": "Visual Design",
+      "tags": [
+        "salience",
+        "color",
+        "density",
+        "recognition-over-recall"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Preattentive attributes — color, size, shape, orientation, motion — are processed before conscious attention in under 250ms. Using them deliberately allows critical information to \"pop\" from a dense display instantly.",
+      "file": "dashboard-design/UX-016-preattentive-attributes-for-fast-visual-processing-in-dashboards.md"
+    },
+    {
+      "id": "UX-017",
+      "title": "Role-Based Dashboard Personalization",
+      "category": "Dashboard Design",
+      "subcategory": "Personalization",
+      "tags": [
+        "permissions",
+        "customization",
+        "defaults",
+        "enterprise"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A CFO and a regional sales manager looking at the same revenue data need entirely different contexts, granularity, and actions. Role-based defaults reduce configuration burden on individual users while ensuring the first experience is relevant.",
+      "file": "dashboard-design/UX-017-role-based-dashboard-personalization.md"
+    },
+    {
+      "id": "UX-018",
+      "title": "Sparklines for Inline Trend Visualization",
+      "category": "Dashboard Design",
+      "subcategory": "Data Display",
+      "tags": [
+        "data-visualization",
+        "progressive-disclosure"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Sparklines are small, data-dense trend lines embedded within text or table cells. They communicate directional trend at a glance — up, down, volatile, stable — without requiring a separate chart.",
+      "file": "dashboard-design/UX-018-sparklines-for-inline-trend-visualization.md"
+    },
+    {
+      "id": "UX-019",
+      "title": "Subtle Micro-Animations for Live Data Updates",
+      "category": "Dashboard Design",
+      "subcategory": "Visual Design",
+      "tags": [
+        "animation",
+        "feedback",
+        "banner-blindness"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "When values update silently, users can't distinguish a real change from a refresh artifact. Micro-animations on value changes signal that a change occurred and direct attention to the updated element.",
+      "file": "dashboard-design/UX-019-subtle-micro-animations-for-live-data-updates.md"
+    }
+  ]
+}

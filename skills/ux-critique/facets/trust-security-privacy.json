@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "category_slug": "trust-security-privacy",
+  "category": "Trust, Security & Privacy",
+  "description": "Trust, consent, privacy, authentication, permissions, sensitive data, and high-stakes commitments.",
+  "count": 6,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-555",
+      "title": "Trust Signal Hierarchy for Financial Interfaces",
+      "category": "Trust, Security & Privacy",
+      "subcategory": "Trust Signals",
+      "tags": [
+        "trust",
+        "social-proof",
+        "transparency",
+        "emphasis",
+        "aesthetic-usability"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Trust signals must be layered, contextual, and proportional to the anxiety of the moment.",
+      "file": "trust-security-privacy/UX-555-trust-signal-hierarchy-for-financial-interfaces.md"
+    },
+    {
+      "id": "UX-556",
+      "title": "Progressive Permission Requests — Ask in Context, Not Upfront",
+      "category": "Trust, Security & Privacy",
+      "subcategory": "Privacy Patterns",
+      "tags": [
+        "trust",
+        "progressive-disclosure",
+        "onboarding",
+        "transparency",
+        "nudge"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The core principle: request permissions at the moment the user is performing an action that requires them, and clearly explain the value exchange.",
+      "file": "trust-security-privacy/UX-556-progressive-permission-requests.md"
+    },
+    {
+      "id": "UX-557",
+      "title": "Authentication Flow UX — Balancing Security and Friction",
+      "category": "Trust, Security & Privacy",
+      "subcategory": "Authentication",
+      "tags": [
+        "trust",
+        "forms",
+        "friction",
+        "accessibility",
+        "safety"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Authentication flow design must match the security requirement to the friction budget while optimizing every step for speed and clarity.",
+      "file": "trust-security-privacy/UX-557-authentication-flow-ux.md"
+    },
+    {
+      "id": "UX-558",
+      "title": "Privacy Dashboard and Data Transparency Patterns",
+      "category": "Trust, Security & Privacy",
+      "subcategory": "Data Transparency",
+      "tags": [
+        "trust",
+        "transparency",
+        "permissions",
+        "accessibility",
+        "plain-language"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A privacy dashboard should make data practices visible, understandable, and controllable — not just compliant.",
+      "file": "trust-security-privacy/UX-558-privacy-dashboard-and-data-transparency-patterns.md"
+    },
+    {
+      "id": "UX-559",
+      "title": "Secure Data Entry — Masking, Revealing, and Confirming Sensitive Input",
+      "category": "Trust, Security & Privacy",
+      "subcategory": "Privacy Patterns",
+      "tags": [
+        "forms",
+        "safety",
+        "trust",
+        "validation",
+        "accessibility"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Each sensitive data type requires a tailored masking and reveal strategy based on its risk profile and verification needs.",
+      "file": "trust-security-privacy/UX-559-secure-data-entry-masking-revealing-confirming.md"
+    },
+    {
+      "id": "UX-560",
+      "title": "Consent Pattern Design — Granular Control Over Data Sharing",
+      "category": "Trust, Security & Privacy",
+      "subcategory": "Data Transparency",
+      "tags": [
+        "trust",
+        "transparency",
+        "ethics",
+        "dark-patterns",
+        "safety",
+        "forms",
+        "accessibility"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Give \"Accept\" and \"Reject\" equal visual weight. Both options should be styled as primary buttons or both as secondary buttons. If one is visually dominant, the design is nudging rather than informing. - Default to opt-out for non-essential data collection.",
+      "file": "trust-security-privacy/UX-560-consent-pattern-design-granular-control-over-data-sharing.md"
+    }
+  ]
+}

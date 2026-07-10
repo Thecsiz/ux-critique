@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "category_slug": "internationalization",
+  "category": "Internationalization",
+  "description": "Locale formats, translation, right-to-left direction, text expansion, currency, dates, and cultural adaptation.",
+  "count": 3,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-561",
+      "title": "Right-to-Left Layout Mirroring",
+      "category": "Internationalization",
+      "subcategory": "Layout Direction",
+      "tags": [
+        "layout",
+        "accessibility",
+        "responsive",
+        "inclusive-design"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Mirror layout, not just text — Navigation sidebar moves to the right. Back arrow points right (→). Progress bars fill from right to left. Breadcrumbs read right to left.",
+      "file": "internationalization/UX-561-right-to-left-layout-mirroring.md"
+    },
+    {
+      "id": "UX-562",
+      "title": "Text Expansion and Contraction Across Languages",
+      "category": "Internationalization",
+      "subcategory": "Text & Formatting",
+      "tags": [
+        "typography",
+        "layout",
+        "responsive",
+        "microcopy"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Expect 30–200% expansion for short strings — Button labels, menu items, and form labels expand the most. Design these with at least 50% extra space or use flexible widths.",
+      "file": "internationalization/UX-562-text-expansion-and-contraction-across-languages.md"
+    },
+    {
+      "id": "UX-563",
+      "title": "Locale-Aware Number, Date, and Currency Formatting",
+      "category": "Internationalization",
+      "subcategory": "Text & Formatting",
+      "tags": [
+        "typography",
+        "forms",
+        "accessibility",
+        "consistency"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Never hardcode number separators — Don't write number.toFixed(2).replace(/\\B(?=(\\d{3})+(?!\\d))/g, ','). Use Intl.NumberFormat instead. It knows that Germany uses . for grouping and , for decimals.",
+      "file": "internationalization/UX-563-locale-aware-number-date-and-currency-formatting.md"
+    }
+  ]
+}

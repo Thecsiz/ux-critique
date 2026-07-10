@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "category_slug": "workflow-step-processes",
+  "category": "Workflow & Step Processes",
+  "description": "Multi-step tasks, progress, approvals, handoffs, branching, bulk work, drafts, and process state.",
+  "count": 20,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-516",
+      "title": "Approval Status Visualization",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Approval Workflows",
+      "tags": [
+        "workflow",
+        "feedback",
+        "data-visualization",
+        "progress-indicator"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Approval status visualization serves both the submitter and the approver: - Submitters see progress and expected next steps without emailing for updates - Approvers see what's in their queue and the full context of what they're approving - Managers see pipeline state and…",
+      "file": "workflow-step-processes/UX-516-approval-status-visualization.md"
+    },
+    {
+      "id": "UX-517",
+      "title": "Asynchronous Bulk Processing with Job Monitoring",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Bulk Operations",
+      "tags": [
+        "bulk-actions",
+        "feedback",
+        "workflow"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Synchronous blocking for long operations: - Prevents users from doing other work - Browser timeouts can kill the operation - No visibility into progress or errors",
+      "file": "workflow-step-processes/UX-517-asynchronous-bulk-processing-with-job-monitoring.md"
+    },
+    {
+      "id": "UX-518",
+      "title": "Bulk Import Five-Stage Workflow",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Task Continuity",
+      "tags": [
+        "enterprise",
+        "workflow",
+        "validation"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The five stages: 1. Upload: accept file, detect format, show preview of first rows 2. Field mapping: map source columns to destination fields; suggest matches 3. Validation: check data quality without committing; surface all issues 4.",
+      "file": "workflow-step-processes/UX-518-bulk-import-five-stage-workflow.md"
+    },
+    {
+      "id": "UX-519",
+      "title": "Conditional Approval Routing",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Approval Workflows",
+      "tags": [
+        "forms",
+        "workflow",
+        "configuration",
+        "ai-assistance"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Conditional approval routing: - Removes the need for submitters to know routing rules - Ensures compliance with organizational policy automatically - Adapts to organizational complexity without per-case manual routing - Reduces bottlenecks (small requests don't need executive…",
+      "file": "workflow-step-processes/UX-519-conditional-approval-routing.md"
+    },
+    {
+      "id": "UX-520",
+      "title": "Conditional Branching in Workflows",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Workflow Design",
+      "tags": [
+        "forms",
+        "workflow"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Conditional branching applies to: - Multi-type forms (different fields for different expense types) - Setup wizards (different configurations based on plan/role) - Approval workflows (different chains based on amount/category) - Onboarding flows (different paths for different…",
+      "file": "workflow-step-processes/UX-520-conditional-branching-in-workflows.md"
+    },
+    {
+      "id": "UX-521",
+      "title": "Context-Aware Undo Scope",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Undo Patterns",
+      "tags": [
+        "undo",
+        "progressive-disclosure",
+        "information-architecture",
+        "permissions",
+        "error-recovery"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Undo granularity that doesn't match user mental models creates frustration: - Too granular (character-by-character in a configuration builder): users must undo many steps to reverse a single \"action\" - Too coarse (undoes multiple changes they wanted to keep): unexpected data…",
+      "file": "workflow-step-processes/UX-521-context-aware-undo-scope.md"
+    },
+    {
+      "id": "UX-522",
+      "title": "Cross-Page Bulk Selection",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Bulk Operations",
+      "tags": [
+        "bulk-actions",
+        "infinite-scroll"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The Gmail-style \"select all\" pattern: 1. User checks the header checkbox → selects all items on the current page 2. A message appears offering to select all items across all pages 3. User can accept (select all N records) or keep just the current page selection",
+      "file": "workflow-step-processes/UX-522-cross-page-bulk-selection.md"
+    },
+    {
+      "id": "UX-523",
+      "title": "Define Information Carried Between Workflow Steps",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Wizard Design",
+      "tags": [
+        "workflow",
+        "multi-step-form"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Information that should be carried between steps: - Primary entity context: what record/project/person this workflow is about - Key decisions made: choices from earlier steps that affect later options - Progress summary: what's been decided so far",
+      "file": "workflow-step-processes/UX-523-define-information-carried-between-workflow-steps.md"
+    },
+    {
+      "id": "UX-524",
+      "title": "Delegation and Backup Approvers",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Approval Workflows",
+      "tags": [
+        "workflow"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Without delegation: - Approval requests queue indefinitely while the approver is away - Submitters escalate manually (emails, Slack, calls) - Time-sensitive processes miss deadlines",
+      "file": "workflow-step-processes/UX-524-delegation-and-backup-approvers.md"
+    },
+    {
+      "id": "UX-525",
+      "title": "Eligibility Transparency in Bulk Actions",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Bulk Operations",
+      "tags": [
+        "bulk-actions",
+        "workflow",
+        "transparency",
+        "graceful-degradation",
+        "feedback"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Eligibility transparency: - Shows users how many items will be affected vs. skipped before confirming - Explains why ineligible items can't be affected - Allows users to make an informed decision to proceed or reconsider",
+      "file": "workflow-step-processes/UX-525-eligibility-transparency-in-bulk-actions.md"
+    },
+    {
+      "id": "UX-526",
+      "title": "Flexible and Fluid Pathways Through Complex Workflows",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Workflow Design",
+      "tags": [
+        "workflow"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Flexible workflows acknowledge that: - Real work is non-linear - Users may have different information available at different times - Some sections can be delegated or completed later - Forcing a linear path often requires users to enter placeholder data just to advance",
+      "file": "workflow-step-processes/UX-526-flexible-and-fluid-pathways-through-complex-workflows.md"
+    },
+    {
+      "id": "UX-527",
+      "title": "Linear vs. Selective Undo Models",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Undo Patterns",
+      "tags": [
+        "undo",
+        "error-recovery"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Linear undo (standard): - Simple mental model: Ctrl+Z always reverses the last action - Works well for text, sequential operations - Frustrating when you want to undo action N without undoing N+1 through N+5",
+      "file": "workflow-step-processes/UX-527-linear-vs-selective-undo-models.md"
+    },
+    {
+      "id": "UX-528",
+      "title": "Multi-Level Undo in Visual/Configuration Builders",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Undo Patterns",
+      "tags": [
+        "undo",
+        "configuration"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "In a visual builder: - Users make many small decisions (add node, connect, configure) to build a larger whole - An error may not be visible until the artifact is tested or previewed - The user needs to step back multiple actions to reach the point of error - Single-level undo…",
+      "file": "workflow-step-processes/UX-528-multi-level-undo-in-visual-configuration-builders.md"
+    },
+    {
+      "id": "UX-529",
+      "title": "Prioritized Work Queue with Status Visibility",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Task Continuity",
+      "tags": [
+        "workflow",
+        "content-priority",
+        "feedback",
+        "discoverability"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A prioritized work queue: - Shows all pending work in a single view (not scattered across emails) - Surfaces the most urgent items at the top - Makes aging/SLA status visible without manual checking - Supports both scan (overview) and act (take action on specific items)",
+      "file": "workflow-step-processes/UX-529-prioritized-work-queue-with-status-visibility.md"
+    },
+    {
+      "id": "UX-530",
+      "title": "Self-Sufficient Wizard Steps — Include Relevant Context Per Step",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Wizard Design",
+      "tags": [
+        "multi-step-form",
+        "workflow",
+        "progressive-disclosure",
+        "forms"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Wizard steps that show no context from prior steps: - Force users to remember earlier selections without visual support - Lead to errors when users forget what they chose - Create anxiety (\"I'm not sure I selected the right thing\")",
+      "file": "workflow-step-processes/UX-530-self-sufficient-wizard-steps-include-relevant-context-per.md"
+    },
+    {
+      "id": "UX-531",
+      "title": "Staged Disclosure for Linear Multi-Step Processes",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Wizard Design",
+      "tags": [
+        "progressive-disclosure",
+        "multi-step-form",
+        "workflow"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Staged disclosure combines two benefits: 1. Focus: only the current step is expanded — reduces cognitive load 2. Overview: all steps are visible in the progress list — maintains orientation",
+      "file": "workflow-step-processes/UX-531-staged-disclosure-for-linear-multi-step-processes.md"
+    },
+    {
+      "id": "UX-532",
+      "title": "Wizard Step Indicators — Communicate the Full Process",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Wizard Design",
+      "tags": [
+        "multi-step-form",
+        "progress-indicator",
+        "navigation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Step indicators serve orientation in multi-step flows: - Scope: \"5 steps total — this won't take long\" - Position: \"I'm on step 3 of 5\" - History: \"Steps 1 and 2 are complete\" - Preview: \"Steps 4 and 5 are coming up\"",
+      "file": "workflow-step-processes/UX-532-wizard-step-indicators-communicate-the-full-process.md"
+    },
+    {
+      "id": "UX-533",
+      "title": "Wizard vs. Inline Bulk Workflow Selection",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Workflow Design",
+      "tags": [
+        "multi-step-form",
+        "progressive-disclosure",
+        "bulk-actions",
+        "prioritization"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Use a wizard when: - The operation requires configuration across multiple dimensions - Preview/confirmation of impact is important before execution - The operation is high-stakes or infrequent - Users may not know the implications without guidance",
+      "file": "workflow-step-processes/UX-533-wizard-vs-inline-bulk-workflow-selection.md"
+    },
+    {
+      "id": "UX-534",
+      "title": "Wizards — Use for Novice Users and Infrequent Complex Processes",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Wizard Design",
+      "tags": [
+        "multi-step-form",
+        "onboarding",
+        "workflow"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The wizard pattern is appropriate when: 1. The task is genuinely multi-step with sequential dependencies 2. Performed infrequently: user doesn't remember the process (setup, annual tasks) 3. Users are new: first-run experience, onboarding 4.",
+      "file": "workflow-step-processes/UX-534-wizards-use-for-novice-users-and-infrequent-complex.md"
+    },
+    {
+      "id": "UX-535",
+      "title": "Zeigarnik Effect — Persist Incomplete Tasks and Draft States",
+      "category": "Workflow & Step Processes",
+      "subcategory": "Task Continuity",
+      "tags": [
+        "zeigarnik-effect",
+        "forms",
+        "progress-indicator"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Bluma Zeigarnik found that waiters remembered incomplete orders better than completed ones — the open loop in memory keeps incomplete tasks cognitively \"active.\"",
+      "file": "workflow-step-processes/UX-535-zeigarnik-effect-persist-incomplete-tasks-and-draft-states.md"
+    }
+  ]
+}

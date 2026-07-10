@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "category_slug": "interaction-patterns",
+  "category": "Interaction Patterns",
+  "description": "Affordances, states, direct manipulation, selection, actions, transitions, and interaction behavior.",
+  "count": 33,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-392",
+      "title": "Affordances — Make Interaction Cues Visible",
+      "category": "Interaction Patterns",
+      "subcategory": "Selection & Input",
+      "tags": [
+        "affordance",
+        "discoverability"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "An affordance in UI design is a visual or behavioral cue that suggests an element is interactive and how to interact with it.",
+      "file": "interaction-patterns/UX-392-affordances-make-interaction-cues-visible.md"
+    },
+    {
+      "id": "UX-393",
+      "title": "AI Suggestion Autocomplete — Ghost Text Pattern",
+      "category": "Interaction Patterns",
+      "subcategory": "AI Interaction",
+      "tags": [
+        "ai-assistance",
+        "autocomplete",
+        "affordance"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The ghost text pattern (popularized by GitHub Copilot, Notion AI, Gmail Smart Compose) renders AI suggestions inline with the cursor, styled in a muted/gray color to differentiate from confirmed text.",
+      "file": "interaction-patterns/UX-393-ai-suggestion-autocomplete-ghost-text-pattern.md"
+    },
+    {
+      "id": "UX-394",
+      "title": "Appropriate Friction for AI-Powered Actions",
+      "category": "Interaction Patterns",
+      "subcategory": "AI Interaction",
+      "tags": [
+        "ai-assistance",
+        "friction",
+        "destructive-actions",
+        "safety"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Friction in AI interactions should be proportional to: 1. Reversibility: can this be undone? 2. Scope: how many records/users/items are affected? 3. Consequence: could this cause harm, embarrassment, or data loss? 4. AI confidence: is the AI uncertain?",
+      "file": "interaction-patterns/UX-394-appropriate-friction-for-ai-powered-actions.md"
+    },
+    {
+      "id": "UX-395",
+      "title": "Benefit-Oriented CTA Labels",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "emphasis",
+        "affordance",
+        "microcopy",
+        "engagement",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "The principle: the CTA should complete the sentence \"I want to .\"",
+      "file": "interaction-patterns/UX-395-benefit-oriented-cta-labels.md"
+    },
+    {
+      "id": "UX-396",
+      "title": "Contextual Menus — Efficiency Accelerators, Not Primary Pathways",
+      "category": "Interaction Patterns",
+      "subcategory": "Menus & Overlays",
+      "tags": [
+        "affordance",
+        "simplicity",
+        "power-users"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Contextual menus are efficiency tools for experienced users, not discovery tools for new ones. The design implication: - Every action in a contextual menu must also be accessible another way (primary UI, detail page, toolbar).",
+      "file": "interaction-patterns/UX-396-contextual-menus-efficiency-accelerators-not-primary.md"
+    },
+    {
+      "id": "UX-397",
+      "title": "Design Every Interactive State — Not Just the Happy Path",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "feedback",
+        "design-thinking",
+        "error-messages",
+        "loading-states",
+        "empty-state"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The 7 interactive states every component needs: 1. Default — normal resting state 2. Hover — cursor over the element 3. Focus — keyboard/tab focus 4. Active/Pressed — being clicked 5. Disabled — not interactable 6. Loading — async operation in progress 7.",
+      "file": "interaction-patterns/UX-397-design-every-interactive-state-not-just-the-happy-path.md"
+    },
+    {
+      "id": "UX-398",
+      "title": "Direct Manipulation — Act Directly on UI Elements",
+      "category": "Interaction Patterns",
+      "subcategory": "Selection & Input",
+      "tags": [
+        "affordance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Ben Shneiderman's principles of direct manipulation (1983): 1. Continuous representation of objects and actions 2. Physical actions (pointing, dragging) instead of complex syntax 3. Rapid, incremental, reversible operations 4. Immediate feedback at every step",
+      "file": "interaction-patterns/UX-398-direct-manipulation-act-directly-on-ui-elements.md"
+    },
+    {
+      "id": "UX-399",
+      "title": "Dirty State Indicators and Unsaved Change Warnings",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "feedback",
+        "safety",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A dirty state exists when the user has made changes that haven't been saved. Two communication needs: 1. While editing: show the user there are unsaved changes (indicator in the UI) 2. On navigate-away: warn before discarding those changes",
+      "file": "interaction-patterns/UX-399-dirty-state-indicators-and-unsaved-change-warnings.md"
+    },
+    {
+      "id": "UX-400",
+      "title": "Disabled State Design with Explanatory Tooltips",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "forms",
+        "tooltip",
+        "accessibility",
+        "permissions",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Disabled states without explanation violate Nielsen's heuristic of \"Help users recognize, diagnose, and recover from errors.\" Users encountering a mysterious disabled element have no path forward.",
+      "file": "interaction-patterns/UX-400-disabled-state-design-with-explanatory-tooltips.md"
+    },
+    {
+      "id": "UX-401",
+      "title": "Eliminate Excise — Remove Non-Goal-Serving Work",
+      "category": "Interaction Patterns",
+      "subcategory": "Selection & Input",
+      "tags": [
+        "friction",
+        "simplicity",
+        "progress-indicator"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Every UI interaction has a mix of: - Goal work: directly advances what the user is trying to accomplish - Excise: navigation, repeated data entry, confirmation dialogs for obvious choices, filling fields the system already knows",
+      "file": "interaction-patterns/UX-401-eliminate-excise-remove-non-goal-serving-work.md"
+    },
+    {
+      "id": "UX-402",
+      "title": "Exposing Options vs. Hiding in Dropdowns for Primary Choices",
+      "category": "Interaction Patterns",
+      "subcategory": "Selection & Input",
+      "tags": [
+        "choice-architecture",
+        "modal",
+        "navigation",
+        "input-types"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Expose options when: - 2–4 choices - The choice is a primary decision (pricing plan, view mode, status) - Options need to be compared side-by-side - The user benefits from seeing all choices at once",
+      "file": "interaction-patterns/UX-402-exposing-options-vs-hiding-in-dropdowns-for-primary-choices.md"
+    },
+    {
+      "id": "UX-403",
+      "title": "Fitts's Law — Size and Proximity of Action Targets",
+      "category": "Interaction Patterns",
+      "subcategory": "Selection & Input",
+      "tags": [
+        "fitts-law",
+        "touch-targets",
+        "accessibility"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The law predicts: Time = a + b × log₂(2D/W) Where D = distance to target, W = width of target.",
+      "file": "interaction-patterns/UX-403-fittss-law-size-and-proximity-of-action-targets.md"
+    },
+    {
+      "id": "UX-404",
+      "title": "Highlighting Recommended Options — Reduce Analysis Paralysis",
+      "category": "Interaction Patterns",
+      "subcategory": "Decision Support",
+      "tags": [
+        "choice-architecture",
+        "anchoring",
+        "decision-fatigue",
+        "defaults"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The paradox of choice (Barry Schwartz) demonstrates that more options can reduce satisfaction and increase abandonment.",
+      "file": "interaction-patterns/UX-404-highlighting-recommended-options-reduce-analysis-paralysis.md"
+    },
+    {
+      "id": "UX-405",
+      "title": "Human-in-the-Loop Copilot Pattern for AI",
+      "category": "Interaction Patterns",
+      "subcategory": "AI Interaction",
+      "tags": [
+        "ai-assistance"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The copilot model: - AI generates: draft content, data analysis, suggested actions - Human reviews: sees the output before it takes effect - Human decides: accept, edit, or reject",
+      "file": "interaction-patterns/UX-405-human-in-the-loop-copilot-pattern-for-ai.md"
+    },
+    {
+      "id": "UX-406",
+      "title": "Implementation Model vs. Mental Model — Bridge the Gap",
+      "category": "Interaction Patterns",
+      "subcategory": "Decision Support",
+      "tags": [
+        "mental-model",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Don Norman distinguishes between: - Implementation model: how the system actually works internally - Mental model: the conceptual model in the user's head about how the system works - Represented model: what the interface communicates (ideally aligns with mental model)",
+      "file": "interaction-patterns/UX-406-implementation-model-vs-mental-model-bridge-the-gap.md"
+    },
+    {
+      "id": "UX-407",
+      "title": "Inline Action Disclosure (Hover Reveal)",
+      "category": "Interaction Patterns",
+      "subcategory": "Progressive Disclosure",
+      "tags": [
+        "affordance",
+        "progressive-disclosure",
+        "tables",
+        "simplicity"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Hover reveal works because: - Users work on one row at a time — having all rows show actions simultaneously is noise - The hover state naturally signals \"I'm focused on this row\" - Actions appear exactly when and where needed",
+      "file": "interaction-patterns/UX-407-inline-action-disclosure-hover-reveal.md"
+    },
+    {
+      "id": "UX-408",
+      "title": "Microinteraction Four-Component Model",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "animation",
+        "feedback",
+        "affordance",
+        "configuration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The four components: 1. Trigger: what initiates the microinteraction (user action or system event) 2. Rules: what happens when triggered (the logic) 3. Feedback: how the system communicates what happened (visual, auditory, haptic) 4.",
+      "file": "interaction-patterns/UX-408-microinteraction-four-component-model.md"
+    },
+    {
+      "id": "UX-409",
+      "title": "Modal Editing Selection Framework (Inline / Modal / Full Page)",
+      "category": "Interaction Patterns",
+      "subcategory": "Selection & Input",
+      "tags": [
+        "affordance",
+        "modal",
+        "layout",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Use inline editing when: - 1–2 fields being updated - The edit is quick and the context (surrounding page) should remain visible - The change is obvious (rename, status toggle)",
+      "file": "interaction-patterns/UX-409-modal-editing-selection-framework-inline-modal-full-page.md"
+    },
+    {
+      "id": "UX-410",
+      "title": "Multi-Select with Shift+Click and Ctrl+Click",
+      "category": "Interaction Patterns",
+      "subcategory": "Selection & Input",
+      "tags": [
+        "bulk-actions",
+        "power-users"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Standard multi-select conventions: - Click checkbox: select/deselect individual item - Shift+Click: select contiguous range from last-selected to clicked item - Ctrl/Cmd+Click: add/remove individual item from existing selection - \"Select All\" checkbox in header: selects all…",
+      "file": "interaction-patterns/UX-410-multi-select-with-shift-click-and-ctrl-click.md"
+    },
+    {
+      "id": "UX-411",
+      "title": "Notification Center for High-Volume Events",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "enterprise"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The notification center (bell icon + dropdown/panel) serves as: - Inbox for activity relevant to the user - Audit trail of what has happened in their workspace - Quick navigation to the referenced records",
+      "file": "interaction-patterns/UX-411-notification-center-for-high-volume-events.md"
+    },
+    {
+      "id": "UX-412",
+      "title": "Notifications — Indicators, Validations, and Notifications Taxonomy",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "enterprise",
+        "categorization",
+        "feedback",
+        "validation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Indicators: persistent status signals. Badge counts, progress bars, status dots. Don't disappear; represent ongoing state.",
+      "file": "interaction-patterns/UX-412-notifications-indicators-validations-and-notifications.md"
+    },
+    {
+      "id": "UX-413",
+      "title": "Opt-Out Defaults for Beneficial Settings",
+      "category": "Interaction Patterns",
+      "subcategory": "Decision Support",
+      "tags": [
+        "defaults",
+        "enterprise",
+        "choice-architecture",
+        "nudge",
+        "onboarding"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Research on choice architecture consistently shows that defaults are sticky: most users accept them without conscious decision. This is powerful when used ethically:",
+      "file": "interaction-patterns/UX-413-opt-out-defaults-for-beneficial-settings.md"
+    },
+    {
+      "id": "UX-414",
+      "title": "Optimistic UI Updates",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "perceived-performance",
+        "feedback",
+        "performance"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Optimistic updates make applications feel instantaneous because the visible change doesn't depend on network latency. The user sees their action take effect immediately.",
+      "file": "interaction-patterns/UX-414-optimistic-ui-updates.md"
+    },
+    {
+      "id": "UX-415",
+      "title": "Peak-End Rule — Design Success States and Error Recovery With Care",
+      "category": "Interaction Patterns",
+      "subcategory": "Motion & Emotion",
+      "tags": [
+        "peak-end-rule",
+        "emotional-design",
+        "feedback",
+        "error-recovery",
+        "chunking"
+      ],
+      "practicality": 4,
+      "verifiability": "felt",
+      "mechanism": "Peak moments in software: - Completing a significant task - Encountering an error - An unexpected delight",
+      "file": "interaction-patterns/UX-415-peak-end-rule-design-success-states-and-error-recovery-with.md"
+    },
+    {
+      "id": "UX-416",
+      "title": "Presence Indicators for Collaborative Editing",
+      "category": "Interaction Patterns",
+      "subcategory": "Collaboration",
+      "tags": [
+        "collaboration",
+        "feedback"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Presence indicators serve: - Conflict prevention: knowing someone else is editing Section 2 means you work on Section 3 - Social awareness: seeing teammates actively working creates engagement - Trust: real-time indicators confirm that changes are shared",
+      "file": "interaction-patterns/UX-416-presence-indicators-for-collaborative-editing.md"
+    },
+    {
+      "id": "UX-417",
+      "title": "Progressive Disclosure — Show Core Features First, Defer Specialized Options",
+      "category": "Interaction Patterns",
+      "subcategory": "Progressive Disclosure",
+      "tags": [
+        "progressive-disclosure",
+        "cognitive-load",
+        "discoverability",
+        "power-users",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Progressive disclosure in interaction patterns is specifically about organizing feature access by usage frequency:",
+      "file": "interaction-patterns/UX-417-progressive-disclosure-show-core-features-first-defer.md"
+    },
+    {
+      "id": "UX-418",
+      "title": "Slide-Over Panels as Non-Blocking Modal Alternatives",
+      "category": "Interaction Patterns",
+      "subcategory": "Menus & Overlays",
+      "tags": [
+        "modal",
+        "desktop",
+        "feedback"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A slide-over panel: - Slides in from the right (or left) edge - Partially overlaps the page content without covering it entirely - Allows the underlying content to remain visible and scrollable - Provides more vertical space than a centered modal",
+      "file": "interaction-patterns/UX-418-slide-over-panels-as-non-blocking-modal-alternatives.md"
+    },
+    {
+      "id": "UX-419",
+      "title": "Soft Delete / Trash Pattern for Recoverable Deletion",
+      "category": "Interaction Patterns",
+      "subcategory": "Decision Support",
+      "tags": [
+        "undo"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Two benefits of soft delete: 1. Eliminates confirmation dialogs for common delete actions — undo is available immediately 2. Enables recovery after a delay (30–90 days before permanent deletion)",
+      "file": "interaction-patterns/UX-419-soft-delete-trash-pattern-for-recoverable-deletion.md"
+    },
+    {
+      "id": "UX-420",
+      "title": "Transitions and Animations — 150-300ms for State Changes",
+      "category": "Interaction Patterns",
+      "subcategory": "Motion & Emotion",
+      "tags": [
+        "animation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The human visual system perceives: - 1000ms: slow, potentially frustrating",
+      "file": "interaction-patterns/UX-420-transitions-and-animations-150-300ms-for-state-changes.md"
+    },
+    {
+      "id": "UX-421",
+      "title": "Transparency About AI Limitations",
+      "category": "Interaction Patterns",
+      "subcategory": "AI Interaction",
+      "tags": [
+        "ai-assistance",
+        "transparency",
+        "trust"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Transparent AI design requires: 1. Acknowledging uncertainty: \"may\", \"likely\", \"based on available data\" 2. Explaining limitations: what the AI can't see, know, or do 3. Inviting verification: explicit prompt to verify before acting on AI output 4.",
+      "file": "interaction-patterns/UX-421-transparency-about-ai-limitations.md"
+    },
+    {
+      "id": "UX-422",
+      "title": "Undo Enables Exploration",
+      "category": "Interaction Patterns",
+      "subcategory": "State & Feedback",
+      "tags": [
+        "undo",
+        "error-recovery",
+        "search",
+        "safety"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Nielsen's heuristic \"User Control and Freedom\" specifically calls for emergency exits and undo. The deeper principle: reversibility enables exploration.",
+      "file": "interaction-patterns/UX-422-undo-enables-exploration.md"
+    },
+    {
+      "id": "UX-423",
+      "title": "Version History for Collaborative Content",
+      "category": "Interaction Patterns",
+      "subcategory": "Collaboration",
+      "tags": [
+        "undo",
+        "collaboration",
+        "enterprise"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Version history serves multiple user needs: - Recovery: revert to a previous good state after a bad change - Attribution: understand who changed what and when - Audit: compliance requirements for regulated industries - Exploration: make experimental changes knowing they can be…",
+      "file": "interaction-patterns/UX-423-version-history-for-collaborative-content.md"
+    },
+    {
+      "id": "UX-424",
+      "title": "Visible Drag Affordances and Drop Zone Feedback",
+      "category": "Interaction Patterns",
+      "subcategory": "Selection & Input",
+      "tags": [
+        "affordance",
+        "feedback"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Two critical moments in drag-and-drop UX: 1. Before drag: the user must know the item is draggable 2. During drag: the user must see valid drop targets highlighted",
+      "file": "interaction-patterns/UX-424-visible-drag-affordances-and-drop-zone-feedback.md"
+    }
+  ]
+}

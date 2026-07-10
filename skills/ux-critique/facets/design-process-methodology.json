@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "category_slug": "design-process-methodology",
+  "category": "Design Process & Methodology",
+  "description": "Research, framing, prototyping, synthesis, validation, design decisions, and team process.",
+  "count": 30,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-149",
+      "title": "\"How Might We\" Problem Framing",
+      "category": "Design Process & Methodology",
+      "subcategory": "Ideation & Framing",
+      "tags": [
+        "ideation",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "\"How Might We\" (HMW) is a problem framing technique originating at Procter & Gamble in the 1970s and later adopted and popularized by IDEO and design thinking practitioners. The phrasing is deliberate and load-bearing:",
+      "file": "design-process-methodology/UX-149-how-might-we-problem-framing.md"
+    },
+    {
+      "id": "UX-150",
+      "title": "Aesthetic-Usability Effect — Visual Polish Affects Perceived Usability",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Principles",
+      "tags": [
+        "aesthetic-usability",
+        "trust",
+        "onboarding"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "The Aesthetic-Usability Effect was first documented by Kurosu and Kashimura (1995) in a study of ATM interfaces. They found that users rated visually attractive interfaces as more usable than ugly ones — even when the underlying functionality was identical.",
+      "file": "design-process-methodology/UX-150-aesthetic-usability-effect-visual-polish-affects-perceived-usability.md"
+    },
+    {
+      "id": "UX-151",
+      "title": "Affinity Diagrams for Research Synthesis",
+      "category": "Design Process & Methodology",
+      "subcategory": "Research Methods",
+      "tags": [
+        "research-synthesis",
+        "user-research"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "An affinity diagram (also called affinity mapping or KJ Method, after its inventor Jiro Kawakita) is a technique for organizing large quantities of qualitative data into meaningful clusters.",
+      "file": "design-process-methodology/UX-151-affinity-diagrams-for-research-synthesis.md"
+    },
+    {
+      "id": "UX-152",
+      "title": "Breadboarding for Interaction Flow Design",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Methods",
+      "tags": [
+        "prototyping",
+        "affordance"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Breadboarding is a low-fidelity technique for designing and communicating interaction flows using a simplified notation: places (screens/states), affordances (interactive elements), and connection lines (what action leads where).",
+      "file": "design-process-methodology/UX-152-breadboarding-for-interaction-flow-design.md"
+    },
+    {
+      "id": "UX-153",
+      "title": "Card Sorting for User-Centric Information Architecture",
+      "category": "Design Process & Methodology",
+      "subcategory": "Research Methods",
+      "tags": [
+        "information-architecture",
+        "navigation",
+        "categorization",
+        "user-research"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Card sorting is a research method in which participants organize topic cards into groups that make sense to them, then label those groups.",
+      "file": "design-process-methodology/UX-153-card-sorting-for-user-centric-information-architecture.md"
+    },
+    {
+      "id": "UX-154",
+      "title": "Conduct Deep User Research with End-Users, Not Just Executives",
+      "category": "Design Process & Methodology",
+      "subcategory": "Research Methods",
+      "tags": [
+        "user-research",
+        "personas",
+        "stakeholders"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "In B2B and enterprise products, the people who decide to purchase the product (executives, procurement, IT) are rarely the people who use it daily (data analysts, customer service agents, warehouse operators, nurses).",
+      "file": "design-process-methodology/UX-154-conduct-deep-user-research-with-end-users-not-just-executives.md"
+    },
+    {
+      "id": "UX-155",
+      "title": "Contextual Inquiry — User Research in Real Environments",
+      "category": "Design Process & Methodology",
+      "subcategory": "Research Methods",
+      "tags": [
+        "user-research"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Contextual inquiry is a field research method developed by Hugh Beyer and Karen Holtzblatt (Contextual Design, 1998).",
+      "file": "design-process-methodology/UX-155-contextual-inquiry-user-research-in-real-environments.md"
+    },
+    {
+      "id": "UX-156",
+      "title": "Cores and Paths — Design From the Core Content Outward",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Methods",
+      "tags": [
+        "information-architecture",
+        "content-priority",
+        "layout",
+        "visual-hierarchy",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "\"Cores and Paths\" is a design method articulated by Stephen Hay (Responsive Design Workflow, 2013) and related to Jeff Zeldman's content-first design principles. The principle: every page exists to present a core content object.",
+      "file": "design-process-methodology/UX-156-cores-and-paths-design-from-the-core-content-outward.md"
+    },
+    {
+      "id": "UX-157",
+      "title": "Customer Journey Mapping for End-to-End Workflow Design",
+      "category": "Design Process & Methodology",
+      "subcategory": "Research Methods",
+      "tags": [
+        "journey-mapping"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A customer journey map is a visualization of a person's end-to-end experience achieving a goal — capturing their actions, thoughts, and emotional state at each stage. It's a tool for revealing the full experience rather than just the on-screen interaction.",
+      "file": "design-process-methodology/UX-157-customer-journey-mapping-for-end-to-end-workflow-design.md"
+    },
+    {
+      "id": "UX-158",
+      "title": "Define Information Architecture Before Designing",
+      "category": "Design Process & Methodology",
+      "subcategory": "Information Architecture",
+      "tags": [
+        "information-architecture",
+        "navigation",
+        "categorization",
+        "content-priority"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Information architecture (IA) is the structural design of shared information environments. In product design, it answers: what content/features exist, how they are organized, how they are labeled, and how users navigate between them.",
+      "file": "design-process-methodology/UX-158-define-information-architecture-before-designing.md"
+    },
+    {
+      "id": "UX-159",
+      "title": "Design for the Perpetual Intermediate",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Principles",
+      "tags": [
+        "power-users",
+        "progressive-disclosure",
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Alan Cooper introduced the concept of the Perpetual Intermediate in About Face (1995/2014) as the correct primary design target for most products. The reasoning:",
+      "file": "design-process-methodology/UX-159-design-for-the-perpetual-intermediate.md"
+    },
+    {
+      "id": "UX-160",
+      "title": "Distinguish IA from Interaction Design — Design Both Explicitly",
+      "category": "Design Process & Methodology",
+      "subcategory": "Information Architecture",
+      "tags": [
+        "information-architecture",
+        "design-thinking",
+        "categorization",
+        "nudge"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Information Architecture (IA) and Interaction Design (IxD) are distinct design disciplines that address different questions:",
+      "file": "design-process-methodology/UX-160-distinguish-ia-from-interaction-design-design-both-explicitly.md"
+    },
+    {
+      "id": "UX-161",
+      "title": "Diverge Before Converging — Separation of Ideation and Evaluation",
+      "category": "Design Process & Methodology",
+      "subcategory": "Ideation & Framing",
+      "tags": [
+        "ideation",
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The separation of divergent (idea-generating) and convergent (idea-evaluating) thinking is one of the most consistently supported findings in creativity research.",
+      "file": "design-process-methodology/UX-161-diverge-before-converging-separation-of-ideation-and-evaluation.md"
+    },
+    {
+      "id": "UX-162",
+      "title": "Double Diamond Design Process",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Process",
+      "tags": [
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The Double Diamond was developed by the UK Design Council in 2005 through a study of design practice across 11 global companies. It describes design as two consecutive diverge-converge cycles:",
+      "file": "design-process-methodology/UX-162-double-diamond-design-process.md"
+    },
+    {
+      "id": "UX-163",
+      "title": "Empathy Mapping for Research Synthesis",
+      "category": "Design Process & Methodology",
+      "subcategory": "Research Methods",
+      "tags": [
+        "research-synthesis",
+        "personas",
+        "user-research"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "An empathy map is a visualization of a user's perspective across four dimensions: Says, Thinks, Does, Feels.",
+      "file": "design-process-methodology/UX-163-empathy-mapping-for-research-synthesis.md"
+    },
+    {
+      "id": "UX-164",
+      "title": "Goal-Directed Design — Design for Goals, Not Tasks",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Principles",
+      "tags": [
+        "design-thinking",
+        "workflow",
+        "personas"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Goal-Directed Design (GDD) is a design methodology developed by Alan Cooper and articulated in About Face (1995/2014). The central principle: design for users' goals, not for the tasks they currently perform. This is a meaningful distinction.",
+      "file": "design-process-methodology/UX-164-goal-directed-design-design-for-goals-not-tasks.md"
+    },
+    {
+      "id": "UX-165",
+      "title": "Group Decision-Making Failure Modes — Structured Decision Processes",
+      "category": "Design Process & Methodology",
+      "subcategory": "Team Practices",
+      "tags": [
+        "decision-fatigue",
+        "stakeholders"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Group decision-making in design is subject to well-documented cognitive and social biases that systematically produce worse decisions than individual expert judgment. Understanding these failure modes is the prerequisite for structuring processes that overcome them.",
+      "file": "design-process-methodology/UX-165-group-decision-making-failure-modes-structured-decision-processes.md"
+    },
+    {
+      "id": "UX-166",
+      "title": "Integrate UX Design Sprint Ahead of Development",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Process",
+      "tags": [
+        "iteration",
+        "design-thinking",
+        "stakeholders"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The principle is simple: UX design work should complete one sprint ahead of development work on the same feature. This \"design sprint ahead\" model ensures that when developers begin implementation, the design is validated and stable — not changing in parallel with development.",
+      "file": "design-process-methodology/UX-166-integrate-ux-design-sprint-ahead-of-development.md"
+    },
+    {
+      "id": "UX-167",
+      "title": "Low-Fidelity Wireframes Early to Drive Critical Decisions",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Methods",
+      "tags": [
+        "prototyping",
+        "design-thinking"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Low-fidelity wireframes — sketches or simple gray-box digital wireframes without visual design — serve a purpose that high-fidelity mockups cannot: they keep discussion focused on structure and logic rather than visual details.",
+      "file": "design-process-methodology/UX-167-low-fidelity-wireframes-early-to-drive-critical-decisions.md"
+    },
+    {
+      "id": "UX-168",
+      "title": "Nielsen's 10 Usability Heuristics — Evaluation Framework",
+      "category": "Design Process & Methodology",
+      "subcategory": "Evaluation Methods",
+      "tags": [
+        "heuristic-evaluation",
+        "usability-testing"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Jakob Nielsen and Rolf Molich developed the heuristic evaluation method in 1990 and published the definitive 10 heuristics in 1994 (Usability Engineering). The framework has remained the most widely used expert evaluation tool in UX practice for 30 years — because it works.",
+      "file": "design-process-methodology/UX-168-nielsens-10-usability-heuristics-evaluation-framework.md"
+    },
+    {
+      "id": "UX-169",
+      "title": "Personas — Archetypal User Models Built from Research",
+      "category": "Design Process & Methodology",
+      "subcategory": "Research Methods",
+      "tags": [
+        "personas",
+        "research-synthesis",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Personas are fictitious but research-grounded archetypes of user types. Alan Cooper introduced the persona methodology in The Inmates are Running the Asylum (1998) and developed it fully in About Face.",
+      "file": "design-process-methodology/UX-169-personas-archetypal-user-models-built-from-research.md"
+    },
+    {
+      "id": "UX-170",
+      "title": "Process-Oriented Journey Maps for Enterprise Systems",
+      "category": "Design Process & Methodology",
+      "subcategory": "Research Methods",
+      "tags": [
+        "journey-mapping",
+        "enterprise",
+        "service-design",
+        "workflow"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise systems serve workflows that are fundamentally different from consumer experiences: they involve multiple actors, multiple systems, defined procedural sequences, compliance requirements, and handoffs between people and automated processes.",
+      "file": "design-process-methodology/UX-170-process-oriented-journey-maps-for-enterprise-systems.md"
+    },
+    {
+      "id": "UX-171",
+      "title": "Prototype Fidelity Matching the Question",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Process",
+      "tags": [
+        "prototyping",
+        "usability-testing",
+        "design-thinking",
+        "validation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Prototype fidelity — the degree of visual, functional, and content completeness of a prototype — should be calibrated to the question being answered.",
+      "file": "design-process-methodology/UX-171-prototype-fidelity-matching-the-question.md"
+    },
+    {
+      "id": "UX-172",
+      "title": "Quantify UX ROI — Measure Productivity Impact",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Principles",
+      "tags": [
+        "metrics",
+        "power-users"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Design is often treated as a cost center rather than a revenue driver — a perception that leads to chronic under-investment in UX quality.",
+      "file": "design-process-methodology/UX-172-quantify-ux-roi-measure-productivity-impact.md"
+    },
+    {
+      "id": "UX-173",
+      "title": "Radical Collaboration — Multidisciplinary Product Teams",
+      "category": "Design Process & Methodology",
+      "subcategory": "Team Practices",
+      "tags": [
+        "collaboration",
+        "stakeholders",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "\"Radical collaboration\" was coined and practiced at IDEO as a core principle of human-centered design — the intentional integration of people from radically different disciplines (engineering, design, business, ethnography, behavioral science) in the same design process.",
+      "file": "design-process-methodology/UX-173-radical-collaboration-multidisciplinary-product-teams.md"
+    },
+    {
+      "id": "UX-174",
+      "title": "Separate Page Content Priority From Visual Layout Decisions",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Methods",
+      "tags": [
+        "content-priority",
+        "layout",
+        "visual-hierarchy",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Visual layout and content priority are two distinct decisions that are frequently conflated in the design process.",
+      "file": "design-process-methodology/UX-174-separate-page-content-priority-from-visual-layout-decisions.md"
+    },
+    {
+      "id": "UX-175",
+      "title": "Show Don't Tell — Living Documentation",
+      "category": "Design Process & Methodology",
+      "subcategory": "Team Practices",
+      "tags": [
+        "enterprise",
+        "design-systems",
+        "stakeholders",
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The \"show don't tell\" principle in design documentation means that design guidelines should demonstrate their principles through concrete examples — not just describe them in prose.",
+      "file": "design-process-methodology/UX-175-show-dont-tell-living-documentation.md"
+    },
+    {
+      "id": "UX-176",
+      "title": "The Three Lenses of Human-Centered Design",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Principles",
+      "tags": [
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "IDEO's human-centered design methodology identifies three lenses that must all be addressed for a design to be successful:",
+      "file": "design-process-methodology/UX-176-the-three-lenses-of-human-centered-design.md"
+    },
+    {
+      "id": "UX-177",
+      "title": "Three Types of User Goals (Experience / End / Life)",
+      "category": "Design Process & Methodology",
+      "subcategory": "Design Principles",
+      "tags": [
+        "design-thinking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Alan Cooper's goal-directed design methodology (About Face, 2014) identifies three types of user goals that operate at different levels of abstraction and time horizon:",
+      "file": "design-process-methodology/UX-177-three-types-of-user-goals-experience-end-life.md"
+    },
+    {
+      "id": "UX-178",
+      "title": "Usability Testing Methodology",
+      "category": "Design Process & Methodology",
+      "subcategory": "Evaluation Methods",
+      "tags": [
+        "usability-testing",
+        "user-research"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Usability testing is the foundational research method for evaluating whether a product can be used effectively, efficiently, and satisfyingly by its intended users.",
+      "file": "design-process-methodology/UX-178-usability-testing-methodology.md"
+    }
+  ]
+}

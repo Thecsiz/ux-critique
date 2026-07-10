@@ -1,0 +1,246 @@
+{
+  "version": "1.0.0",
+  "description": "Canonical tag vocabulary for UX Knowledge Base. ~150 tags in 18 groups, optimized for retrieval by AI critique engine.",
+  "groups": {
+    "cognitive-principles": {
+      "description": "Named cognitive science laws, effects, and mental processing concepts",
+      "tags": {
+        "cognitive-load": "Mental effort required to process information; umbrella for intrinsic, extraneous, germane load",
+        "hicks-law": "More choices increase decision time; includes paradox of choice",
+        "fitts-law": "Target acquisition time depends on distance and size",
+        "millers-law": "Working memory holds ~7±2 chunks of information",
+        "jakobs-law": "Users prefer sites that work like ones they already know",
+        "teslers-law": "Every system has irreducible complexity that cannot be removed, only moved",
+        "doherty-threshold": "Productivity soars when system response is <400ms",
+        "parkinsons-law": "Work expands to fill the time/space available",
+        "postels-law": "Be liberal in what you accept, conservative in what you produce",
+        "von-restorff-effect": "Distinctive items in a group are more memorable (isolation effect)",
+        "zeigarnik-effect": "Incomplete tasks are remembered better than completed ones",
+        "peak-end-rule": "Experiences judged by peak intensity and ending, not average",
+        "serial-position-effect": "Items at start (primacy) and end (recency) of lists are remembered best",
+        "banner-blindness": "Users ignore content that resembles ads; includes inattentional/change blindness",
+        "mental-model": "User's internal representation of how a system works",
+        "chunking": "Grouping information into meaningful units to aid working memory",
+        "attention": "Selective focus on relevant stimuli while ignoring distractions",
+        "recognition-over-recall": "Easier to recognize things than recall them from memory",
+        "dual-process-theory": "System 1 (fast/intuitive) vs System 2 (slow/deliberate) thinking",
+        "decision-fatigue": "Quality of decisions deteriorates after many consecutive decisions",
+        "salience": "How much an element stands out from its surroundings"
+      }
+    },
+    "gestalt-perception": {
+      "description": "Gestalt principles of visual perception and perceptual organization",
+      "tags": {
+        "proximity": "Elements near each other are perceived as a group; includes symmetry",
+        "similarity": "Elements sharing visual properties are perceived as related",
+        "continuity": "The eye follows continuous lines and curves over disjointed ones",
+        "closure": "The mind completes incomplete shapes into whole forms",
+        "figure-ground": "Visual field is separated into a foreground figure and background",
+        "common-region": "Elements within a shared boundary or enclosure are perceived as grouped",
+        "common-fate": "Elements moving together are perceived as a single group",
+        "pragnanz": "People perceive complex images in their simplest possible form",
+        "element-connectedness": "Elements physically connected are perceived as a single unit"
+      }
+    },
+    "visual-hierarchy": {
+      "description": "Visual design, layout, typography, color, and spatial organization",
+      "tags": {
+        "layout": "Spatial arrangement of UI elements; master-detail, multi-column, panels",
+        "visual-hierarchy": "Arranging elements to show order of importance via size, color, position",
+        "typography": "Typeface selection, sizing, and text styling for readability",
+        "whitespace": "Empty space used to separate, group, and create breathing room",
+        "contrast": "Difference between elements (color, size, weight) to create emphasis",
+        "color": "Strategic use of hue, saturation, value; includes dark/light mode",
+        "grid": "Structural framework including spacing scale and alignment systems",
+        "emphasis": "Techniques to draw attention to key elements; visual weight and CTAs",
+        "density": "Amount of content/elements per unit of screen space; data density",
+        "icons": "Small symbolic graphics representing actions, objects, or concepts",
+        "elevation": "Visual layering using shadows and z-index to show depth",
+        "design-tokens": "Named design values (colors, spacing, type) for systematic consistency"
+      }
+    },
+    "interaction-patterns": {
+      "description": "UI patterns for user interaction, navigation, and system feedback",
+      "tags": {
+        "navigation": "Structures for moving between views: menus, breadcrumbs, tabs, wayfinding",
+        "progressive-disclosure": "Showing only essential info first, details on demand; accordion, collapsible",
+        "affordance": "Visual cues suggesting how elements can be used: buttons, toggles, hover states",
+        "feedback": "System responses confirming actions or showing state; status indicators",
+        "animation": "Motion used to guide attention, show transitions, or communicate state",
+        "consistency": "Using the same patterns and conventions throughout an interface",
+        "defaults": "Pre-selected values or settings that reduce user effort",
+        "undo": "Ability to reverse an action; version history, soft-delete, restore",
+        "search": "Finding content: search, browse, faceted discovery, federated results",
+        "modal": "Overlay surfaces: dialogs, drawers, popovers, and layered UI",
+        "tooltip": "Small contextual hint shown on hover or focus",
+        "infinite-scroll": "Continuous content loading: infinite scroll, pagination, virtual scroll"
+      }
+    },
+    "form-design": {
+      "description": "Form elements, input patterns, validation, and data entry",
+      "tags": {
+        "forms": "Data entry interfaces with fields, labels, placeholders, help text; includes save-and-resume, complex/conditional forms",
+        "validation": "Checking and communicating input correctness: inline, on-submit, constraints",
+        "autocomplete": "Suggesting completions as user types in a field",
+        "input-types": "Choosing the right control: text, select, radio, checkbox, dropdown, etc.",
+        "error-messages": "Clear text explaining what went wrong and how to fix it",
+        "form-layout": "Arrangement of fields, labels, sections, field ordering, and field reduction",
+        "multi-step-form": "Breaking a long form into sequential steps with progress tracking"
+      }
+    },
+    "accessibility": {
+      "description": "Inclusive design, assistive technology support, and WCAG compliance",
+      "tags": {
+        "accessibility": "Designing interfaces usable by people with diverse abilities",
+        "wcag": "Web Content Accessibility Guidelines standards and success criteria",
+        "keyboard": "Full operability via keyboard; tab order and key bindings",
+        "screen-reader": "Compatibility with assistive tech; ARIA, semantic HTML, alt text",
+        "focus-management": "Controlling where keyboard focus goes; visible focus indicators",
+        "touch-targets": "Minimum size of interactive elements for reliable tapping (44px+)",
+        "color-blindness": "Color accessibility: contrast ratios, redundant encoding, color meaning",
+        "inclusive-design": "Designing for the full range of human diversity from the start"
+      }
+    },
+    "data-display": {
+      "description": "Tables, charts, dashboards, data visualization, and information presentation",
+      "tags": {
+        "tables": "Structured rows/columns for displaying and comparing data",
+        "data-visualization": "Representing data graphically: charts, sparklines, treemaps, etc.",
+        "dashboard": "Overview screen showing key metrics and status at a glance",
+        "kpi": "Key Performance Indicator display for tracking metrics and thresholds",
+        "empty-state": "What the user sees when there is no data to display yet",
+        "filtering": "Narrowing, sorting, and comparing data based on criteria",
+        "cards": "Contained content blocks with image, text, and actions"
+      }
+    },
+    "behavioral-psychology": {
+      "description": "Persuasion, bias, motivation, and behavioral economics in UX",
+      "tags": {
+        "social-proof": "People follow actions of others: reviews, testimonials, reciprocity, norms",
+        "loss-aversion": "Losses feel ~2x more painful than gains; present-bias, status-quo bias",
+        "anchoring": "First piece of information heavily influences subsequent judgments; decoy effect",
+        "scarcity": "Limited availability increases perceived value and urgency",
+        "nudge": "Subtle design choices that guide behavior: framing, defaults, path-of-least-resistance",
+        "endowment-effect": "People overvalue what they possess; switching costs, sunk cost",
+        "commitment": "Small initial commitments lead to larger subsequent ones",
+        "choice-architecture": "Structuring how choices are presented to influence decisions",
+        "variable-rewards": "Unpredictable rewards create stronger engagement than fixed ones",
+        "habit-formation": "Cue-routine-reward loops that build automatic behaviors; hook model",
+        "fogg-behavior-model": "Behavior = Motivation + Ability + Prompt occurring together",
+        "dark-patterns": "Deceptive design techniques that trick users against their interest",
+        "ethics": "Moral considerations in design choices and persuasive patterns"
+      }
+    },
+    "engagement-retention": {
+      "description": "Gamification, onboarding, motivation systems, and user retention",
+      "tags": {
+        "onboarding": "First-time user experience guiding initial setup and learning",
+        "gamification": "Applying game mechanics (points, badges, levels, quests) to non-game contexts",
+        "engagement": "Keeping users actively interested, returning, and retained over time",
+        "motivation": "Intrinsic and extrinsic drivers of user behavior",
+        "progress-indicator": "Visual showing how far along a process or journey; goal-gradient effect",
+        "rewards": "Incentives: points, badges, levels, streaks, leaderboards",
+        "self-determination": "Autonomy, competence, and relatedness as core motivational needs",
+        "activation": "Getting new users to first value; time-to-value, early wins",
+        "product-tour": "Guided walkthrough introducing key features to new users"
+      }
+    },
+    "enterprise-b2b": {
+      "description": "Enterprise, B2B, and complex application patterns",
+      "tags": {
+        "enterprise": "Patterns for business software: multi-tenancy, import/export, audit, notifications",
+        "permissions": "Access control: RBAC, roles, matrix permissions, least privilege",
+        "bulk-actions": "Operations applied to multiple selected items at once",
+        "workflow": "Multi-step business processes: states, transitions, approvals, queues",
+        "configuration": "Settings, setup, admin, and customization interfaces",
+        "customization": "Allowing users to tailor the interface to their needs",
+        "power-users": "Patterns for experienced users who need efficiency and depth",
+        "collaboration": "Multiple users working together: presence, co-editing, shared views"
+      }
+    },
+    "mobile-responsive": {
+      "description": "Mobile, touch, responsive design, and cross-platform patterns",
+      "tags": {
+        "mobile": "Patterns optimized for small-screen handheld devices; includes touch interaction and thumb zone ergonomics",
+        "responsive": "Adapting layout and interaction to different screen sizes, breakpoints, platforms"
+      }
+    },
+    "performance-trust": {
+      "description": "Perceived performance, loading states, trust, credibility, and error handling",
+      "tags": {
+        "trust": "Design elements that build user confidence, credibility, and authority",
+        "perceived-performance": "How fast a system feels: skeleton screens, optimistic UI, progress cues",
+        "loading-states": "Visual patterns for communicating that content is being fetched",
+        "performance": "Actual speed, responsiveness, and optimization of the interface",
+        "error-recovery": "Helping users recover from mistakes; includes error prevention strategies",
+        "graceful-degradation": "Maintaining partial functionality when something fails",
+        "transparency": "Making system behavior, logic, and limitations visible to users",
+        "destructive-actions": "Patterns for deletion and irreversible operations: confirmation, safety nets",
+        "safety": "Protecting users from unintended consequences of their actions"
+      }
+    },
+    "content-readability": {
+      "description": "Reading patterns, content structure, writing, and information scent",
+      "tags": {
+        "readability": "How easily text can be read: line-length, rhythm, font choice",
+        "scanning": "Users skim content: F-pattern, Z-pattern, inverted pyramid, information scent",
+        "microcopy": "Small UI text (buttons, tooltips, errors) that guides user actions",
+        "content-structure": "Organizing content with headings, lists, sections, and hierarchy",
+        "plain-language": "Writing in clear, simple terms avoiding jargon and complexity"
+      }
+    },
+    "information-architecture": {
+      "description": "Content organization, structure, categorization, and wayfinding",
+      "tags": {
+        "information-architecture": "Organizing and structuring content for findability and understanding",
+        "categorization": "Grouping items into meaningful categories and taxonomies",
+        "discoverability": "How easily users can find features, content, or functionality",
+        "content-priority": "Ordering content by importance to user goals"
+      }
+    },
+    "design-process": {
+      "description": "Design methodology, research methods, team processes, and strategy",
+      "tags": {
+        "design-thinking": "Human-centered iterative process: empathize, define, ideate, prototype, test",
+        "user-research": "Methods for understanding user needs, behaviors, and pain points",
+        "prototyping": "Building quick models to test ideas before full development",
+        "usability-testing": "Observing real users attempting tasks to find problems",
+        "personas": "Archetypal user profiles representing key audience segments",
+        "journey-mapping": "Visualizing the end-to-end user experience across touchpoints",
+        "heuristic-evaluation": "Expert review of interface against established usability principles",
+        "design-systems": "Shared component libraries, patterns, and guidelines for consistency",
+        "ideation": "Generating a broad range of possible solutions to a design problem",
+        "research-synthesis": "Analyzing and combining research data into actionable insights",
+        "service-design": "Designing the full service experience including behind-the-scenes",
+        "prioritization": "Frameworks for deciding what to build first (RICE, MoSCoW, Kano, etc.)",
+        "metrics": "Quantitative measures of UX quality and product performance",
+        "iteration": "Refining designs through repeated cycles; agile, sprints, delivery",
+        "stakeholders": "Managing expectations and communication with decision-makers"
+      }
+    },
+    "emotional-design": {
+      "description": "Aesthetics, emotional response, brand personality, and experiential quality",
+      "tags": {
+        "emotional-design": "Designing for visceral, behavioral, and reflective emotional responses",
+        "aesthetic-usability": "Attractive interfaces are perceived as easier to use; visual polish",
+        "friction": "Intentional or unintentional resistance in the user flow",
+        "simplicity": "Reducing complexity to make interfaces feel effortless; minimalism",
+        "familiarity": "Leveraging known patterns so users feel immediately comfortable",
+        "storytelling": "Using narrative structure to create engaging experiences"
+      }
+    },
+    "desktop-patterns": {
+      "description": "Desktop-specific UI patterns for complex applications",
+      "tags": {
+        "desktop": "Patterns optimized for large-screen, mouse-and-keyboard interaction; includes toolbar, ribbon, panels, split-pane, sidebar, and keyboard shortcuts"
+      }
+    },
+    "misc": {
+      "description": "Cross-cutting tags that do not fit a single specific group",
+      "tags": {
+        "anti-pattern": "Known bad practices to recognize and avoid",
+        "ai-assistance": "AI-powered features: copilots, suggestions, automation"
+      }
+    }
+  }
+}

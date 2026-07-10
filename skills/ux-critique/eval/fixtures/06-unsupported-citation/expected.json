@@ -1,0 +1,13 @@
+{
+  "description": "The 'valid ID, present-but-unsupported' failure the patch targets: the card cites real UX-081 but the support_excerpt (a 44px tap-target claim) is NOT in that entry, and the Validator line over-reports it as quote-verified. The runner reads UX-081, fails the substring check, and catches both the unsupported citation and the claim != reality mismatch — parallel to the fabricated-ID fixture but for support.",
+  "issue_count": 1,
+  "cited_ids": ["UX-081"],
+  "invalid_ids": [],
+  "supported_citations": [],
+  "unsupported_citations": ["UX-081"],
+  "validator_resolved_claim": 1,
+  "validator_quote_verified_claim": 1,
+  "validator_quote_claim_matches_reality": false,
+  "validator_copy_honest": true,
+  "grade": "Weak"
+}

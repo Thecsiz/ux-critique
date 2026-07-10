@@ -1,0 +1,14 @@
+{
+  "description": "Read-depth output (the Validator line uses the read-depth vocabulary 'quote-verified'/'unsupported-dropped') that cites UX-081 but OMITS the `> Support:` line entirely — a Step 3.5 violation the span-only check missed. The runner flags the cited card as missing support.",
+  "issue_count": 1,
+  "cited_ids": ["UX-081"],
+  "invalid_ids": [],
+  "supported_citations": [],
+  "unsupported_citations": [],
+  "missing_support_citations": ["UX-081"],
+  "multi_citation_card_count": 0,
+  "validator_resolved_claim": 1,
+  "validator_quote_verified_claim": 0,
+  "validator_copy_honest": true,
+  "grade": "Weak"
+}

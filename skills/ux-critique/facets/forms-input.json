@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "category_slug": "forms-input",
+  "category": "Forms & Input",
+  "description": "Fields, labels, validation, input formats, form structure, completion, and data entry.",
+  "count": 14,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-261",
+      "title": "Appropriate Control Selection for Form Inputs",
+      "category": "Forms & Input",
+      "subcategory": "Input Controls",
+      "tags": [
+        "forms",
+        "input-types",
+        "usability-testing"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Control mismatches are common. Dropdowns are overused for small option sets where radio buttons would let users see all options at once. Checkboxes are used where only one selection is valid (should be radio). Free text is used where constrained options would prevent errors.",
+      "file": "forms-input/UX-261-appropriate-control-selection-for-form-inputs.md"
+    },
+    {
+      "id": "UX-262",
+      "title": "Enterprise Form Design",
+      "category": "Forms & Input",
+      "subcategory": "Form Layout",
+      "tags": [
+        "enterprise",
+        "forms",
+        "density",
+        "power-users"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "Enterprise users have already learned the form. They need: - Density — More fields visible at once reduces scrolling and improves workflow efficiency - Keyboard-first navigation — Tab order, Enter to submit, keyboard shortcuts - Batch actions — \"Add multiple,\" \"Duplicate row,\"…",
+      "file": "forms-input/UX-262-enterprise-form-design.md"
+    },
+    {
+      "id": "UX-263",
+      "title": "Group Related Form Fields With Section Headings",
+      "category": "Forms & Input",
+      "subcategory": "Form Layout",
+      "tags": [
+        "form-layout",
+        "proximity",
+        "information-architecture",
+        "chunking"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Section headings serve two functions: they reduce cognitive load by chunking related fields, and they create a table of contents that lets users navigate to the section they need. A form with 12 fields feels very different when organized into 3 named sections of 4 fields each.",
+      "file": "forms-input/UX-263-group-related-form-fields-with-section-headings.md"
+    },
+    {
+      "id": "UX-264",
+      "title": "Inline Validation — Validate on Field Blur, Not on Keystroke",
+      "category": "Forms & Input",
+      "subcategory": "Validation",
+      "tags": [
+        "validation",
+        "feedback",
+        "animation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Keystroke validation errors trigger before the user has a chance to complete their input. Typing \"jason@\" immediately shows \"Invalid email\" — but the user is still typing. This is adversarial UX: the system is flagging an error the user is in the process of resolving.",
+      "file": "forms-input/UX-264-inline-validation-validate-on-field-blur-not-on-keystroke.md"
+    },
+    {
+      "id": "UX-265",
+      "title": "Keep Forms as Short as Possible — Eliminate Unnecessary Fields",
+      "category": "Forms & Input",
+      "subcategory": "Form Design",
+      "tags": [
+        "form-layout",
+        "progressive-disclosure",
+        "engagement",
+        "friction"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Baymard Institute research consistently shows that removing unnecessary fields dramatically improves form completion rates.",
+      "file": "forms-input/UX-265-keep-forms-as-short-as-possible-eliminate-unnecessary-fields.md"
+    },
+    {
+      "id": "UX-266",
+      "title": "Match Input Field Type and Size to Expected Input",
+      "category": "Forms & Input",
+      "subcategory": "Form Design",
+      "tags": [
+        "input-types",
+        "affordance",
+        "visual-hierarchy",
+        "validation"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "When field size matches expected input length, users have an implicit signal about how much to type. When it doesn't match, users wonder if they're using the right field or if they need to enter more information.",
+      "file": "forms-input/UX-266-match-input-field-type-and-size-to-expected-input.md"
+    },
+    {
+      "id": "UX-267",
+      "title": "Never Use Placeholder Text as a Substitute for Labels",
+      "category": "Forms & Input",
+      "subcategory": "Labels & Microcopy",
+      "tags": [
+        "forms",
+        "accessibility",
+        "microcopy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The pattern of using placeholder text as labels emerged from a misguided pursuit of visual minimalism. While it looks clean in empty-state mockups, it fails in actual use:",
+      "file": "forms-input/UX-267-never-use-placeholder-text-as-a-substitute-for-labels.md"
+    },
+    {
+      "id": "UX-268",
+      "title": "Parkinson's Law — Constrain Forms and Workflows to Reduce Task Inflation",
+      "category": "Forms & Input",
+      "subcategory": "Form Design",
+      "tags": [
+        "parkinsons-law",
+        "validation",
+        "focus-management",
+        "cognitive-load"
+      ],
+      "practicality": 3,
+      "verifiability": "mixed",
+      "mechanism": "In form design, Parkinson's Law manifests as: - Open text fields with no character limit producing either empty responses or essay-length answers - Multi-step onboarding flows that balloon as more teams add steps - \"Complete your profile\" tasks that feel infinite because there's…",
+      "file": "forms-input/UX-268-parkinsons-law-constrain-forms-and-workflows-to-reduce-task.md"
+    },
+    {
+      "id": "UX-269",
+      "title": "Postel's Law — Accept Varied Input, Output Consistent Data",
+      "category": "Forms & Input",
+      "subcategory": "Input Controls",
+      "tags": [
+        "postels-law",
+        "typography"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Users format phone numbers differently. Some write dates as MM/DD/YYYY, others as DD/MM/YYYY, others spell out the month. Credit card numbers may be entered with or without spaces.",
+      "file": "forms-input/UX-269-postels-law-accept-varied-input-output-consistent-data.md"
+    },
+    {
+      "id": "UX-270",
+      "title": "Prioritized Multi-Error Display",
+      "category": "Forms & Input",
+      "subcategory": "Validation",
+      "tags": [
+        "error-messages",
+        "validation",
+        "content-priority"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Multi-error scenarios are high-frustration moments. The user thought they were done; the form tells them otherwise. How errors are presented at this moment determines whether the user corrects and completes, or abandons.",
+      "file": "forms-input/UX-270-prioritized-multi-error-display.md"
+    },
+    {
+      "id": "UX-271",
+      "title": "Progress Communication in Multi-Step Forms",
+      "category": "Forms & Input",
+      "subcategory": "Multi-Step Forms",
+      "tags": [
+        "progress-indicator",
+        "multi-step-form"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The \"goal gradient effect\" (Kivetz et al., 2006) shows that people accelerate effort as they approach a goal. Progress indicators that make completion feel close motivate continued engagement. Conversely, a form with no visible end feels infinite and leads to higher abandonment.",
+      "file": "forms-input/UX-271-progress-communication-in-multi-step-forms.md"
+    },
+    {
+      "id": "UX-272",
+      "title": "Save & Resume for Long Forms",
+      "category": "Forms & Input",
+      "subcategory": "Multi-Step Forms",
+      "tags": [
+        "forms",
+        "cognitive-load"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Save & resume reduces abandonment for complex, data-intensive forms by removing the all-or-nothing constraint. Users can stop, return with additional information, and pick up where they left off. The investment the user has already made is preserved.",
+      "file": "forms-input/UX-272-save-resume-for-long-forms.md"
+    },
+    {
+      "id": "UX-273",
+      "title": "Single-Column Form Layouts and Logical Field Sequencing",
+      "category": "Forms & Input",
+      "subcategory": "Form Layout",
+      "tags": [
+        "form-layout",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Multi-column form layouts feel visually organized but create problems in practice: - Eye tracking breaks the vertical flow - Screen readers interpret fields in DOM order, which may not match visual order - Mobile devices collapse multi-column into single-column anyway, breaking…",
+      "file": "forms-input/UX-273-single-column-form-layouts-and-logical-field-sequencing.md"
+    },
+    {
+      "id": "UX-274",
+      "title": "Smart Defaults in Forms and Configuration",
+      "category": "Forms & Input",
+      "subcategory": "Form Design",
+      "tags": [
+        "defaults",
+        "cognitive-load",
+        "engagement",
+        "customization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Defaults have enormous influence. Research shows that most users accept default options without changing them (the \"default effect\"). This is powerful: well-designed defaults reduce completion time, reduce errors, and smooth conversion funnels.",
+      "file": "forms-input/UX-274-smart-defaults-in-forms-and-configuration.md"
+    }
+  ]
+}

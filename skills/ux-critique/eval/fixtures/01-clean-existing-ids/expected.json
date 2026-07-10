@@ -1,0 +1,11 @@
+{
+  "description": "Clean Quick Scan: 3 distinct real citations, unique, honest validator line whose count matches reality.",
+  "issue_count": 3,
+  "cited_ids": ["UX-059", "UX-081", "UX-104"],
+  "invalid_ids": [],
+  "duplicate_citation_ids": [],
+  "validator_resolved_claim": 3,
+  "validator_claim_matches_reality": true,
+  "validator_copy_honest": true,
+  "grade": "Mixed"
+}

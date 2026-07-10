@@ -1,0 +1,155 @@
+[
+  {
+    "id": "ai-poor-timing",
+    "query": "An AI suggestion interrupts the user during the final checkout confirmation.",
+    "brief": "The user is completing a high-stakes purchase and did not request automation.",
+    "acceptable_categories": ["ai-ml-interface-patterns"],
+    "acceptable_ids": ["UX-590"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "ai-feedback-impact",
+    "query": "The AI accepts thumbs-down feedback but never explains whether that feedback changes future results.",
+    "brief": "A recurring recommendation assistant should make the effect of user feedback visible.",
+    "acceptable_categories": ["ai-ml-interface-patterns"],
+    "acceptable_ids": ["UX-601"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "error-cause-recovery",
+    "query": "The error message only says Something went wrong and gives neither the cause nor a recovery action.",
+    "brief": "A production account setup form must help people recover without support.",
+    "acceptable_categories": ["content-strategy-ux-writing", "feedback-error-handling"],
+    "acceptable_ids": ["UX-552", "UX-248"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "plain-language-legal",
+    "query": "The authorization screen uses dense legal jargon instead of plain language people can understand before consenting.",
+    "brief": "A consumer financial flow with a high-stakes data-sharing commitment.",
+    "acceptable_categories": ["content-strategy-ux-writing", "trust-security-privacy"],
+    "acceptable_ids": ["UX-553", "UX-560"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "translation-expansion",
+    "query": "German button labels clip after translation because the controls use fixed widths.",
+    "brief": "Responsive web product localized into several languages.",
+    "acceptable_categories": ["internationalization"],
+    "acceptable_ids": ["UX-562"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "locale-formatting",
+    "query": "The French locale still displays US month-day dates, commas for grouping, and dollar formatting.",
+    "brief": "An international account statement must format dates numbers and currency for locale.",
+    "acceptable_categories": ["internationalization"],
+    "acceptable_ids": ["UX-563"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "rtl-layout-low-practicality",
+    "query": "Arabic text is right aligned but navigation, the back arrow, breadcrumbs, and progress direction remain left to right.",
+    "brief": "Arabic mobile web locale with full right-to-left layout requirements.",
+    "acceptable_categories": ["internationalization"],
+    "acceptable_ids": ["UX-561"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "mobile-swipe-discoverability",
+    "query": "The only way to reveal the mobile row action is an unlabeled swipe gesture with no visible cue or alternative.",
+    "brief": "Touch-first mobile list used by new and returning users.",
+    "acceptable_categories": ["mobile-responsive-patterns", "interaction-patterns"],
+    "acceptable_ids": ["UX-537", "UX-392"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "responsive-priority",
+    "query": "At narrow desktop widths every column simply shrinks instead of reprioritizing content or adapting the layout.",
+    "brief": "A data-heavy responsive application used across laptop and tablet viewports.",
+    "acceptable_categories": ["mobile-responsive-patterns", "desktop-specific-patterns"],
+    "acceptable_ids": ["UX-536", "UX-541", "UX-207"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "fragmented-capability",
+    "query": "The same capability is fragmented across three tools with overlapping names and users cannot tell which one to choose.",
+    "brief": "The product team is deciding whether to consolidate overlapping features.",
+    "acceptable_categories": ["product-strategy", "information-architecture"],
+    "acceptable_ids": ["UX-466"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "prototype-fidelity",
+    "query": "The team built a polished high-fidelity prototype before resolving the basic structure and interaction flow.",
+    "brief": "An early concept where the open question is structural, not visual polish.",
+    "acceptable_categories": ["design-process-methodology"],
+    "acceptable_ids": ["UX-171", "UX-167"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "ecosystem-handoffs",
+    "query": "The service flow models the primary user but ignores operational actors, backstage systems, and handoffs that determine the outcome.",
+    "brief": "An end-to-end service journey crosses customer support and operations.",
+    "acceptable_categories": ["human-centered-design", "design-process-methodology"],
+    "acceptable_ids": ["UX-374", "UX-371", "UX-157"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "color-only-status",
+    "query": "Success and failure status relies on color alone: red and green have no icon or text label.",
+    "brief": "A status table must work for people with color-vision deficiencies.",
+    "acceptable_categories": ["accessibility"],
+    "acceptable_ids": ["UX-049"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "long-async-wait",
+    "query": "A long asynchronous import shows an indefinite spinner with no progress, estimate, or safe way to leave.",
+    "brief": "Bulk processing can take several minutes and continues in the background.",
+    "acceptable_categories": ["performance-perception", "workflow-step-processes"],
+    "acceptable_ids": ["UX-450", "UX-453", "UX-517"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "selected-state",
+    "query": "Clickable, selected, and plain cards look identical so the current selection is impossible to recognize.",
+    "brief": "A configuration screen where selection changes the next step.",
+    "acceptable_categories": ["component-patterns", "interaction-patterns"],
+    "acceptable_ids": ["UX-138", "UX-397"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "wizard-full-process",
+    "query": "The wizard says Step 2 but never shows the total number of steps, completed steps, or what comes next.",
+    "brief": "An infrequent multi-step setup task where users need to understand the full process.",
+    "acceptable_categories": ["workflow-step-processes"],
+    "acceptable_ids": ["UX-532"],
+    "category_k": 3,
+    "entry_k": 5
+  },
+  {
+    "id": "benefit-cta",
+    "query": "The primary button says Continue even though the consequential outcome is creating and publishing the report.",
+    "brief": "Users should understand the result before committing the action.",
+    "acceptable_categories": ["interaction-patterns", "content-strategy-ux-writing"],
+    "acceptable_ids": ["UX-395", "UX-550"],
+    "category_k": 3,
+    "entry_k": 5
+  }
+]

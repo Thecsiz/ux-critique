@@ -1,0 +1,6 @@
+.DS_Store
+.claude/
+.claude-context/
+.playwright-mcp/
+*.code-workspace
+_tools/output/

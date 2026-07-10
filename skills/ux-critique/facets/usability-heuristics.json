@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "category_slug": "usability-heuristics",
+  "category": "Usability Heuristics",
+  "description": "General usability failures involving status, consistency, control, prevention, recovery, and efficiency.",
+  "count": 34,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-513",
+      "title": "Map Between System and Real World — Natural Mapping for Controls",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "affordance",
+        "forms",
+        "mental-model",
+        "heuristic-evaluation"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Natural mapping leverages existing user knowledge about how physical things work. When mappings are natural: - Users don't need to remember which direction does what - Errors are rare because the correct action is intuitive - Training time is minimal",
+      "file": "usability-heuristics/UX-513-map-between-system-and-real-world-natural-mapping-for.md"
+    },
+    {
+      "id": "UX-514",
+      "title": "Match Between System and the Real World",
+      "category": "Usability Heuristics",
+      "subcategory": "Language & Conventions",
+      "tags": [
+        "familiarity",
+        "plain-language",
+        "consistency",
+        "heuristic-evaluation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "This heuristic addresses vocabulary, metaphor, and organization:",
+      "file": "usability-heuristics/UX-514-match-between-system-and-the-real-world.md"
+    },
+    {
+      "id": "UX-515",
+      "title": "User Control and Freedom — Undo Over Confirmation",
+      "category": "Usability Heuristics",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "self-determination",
+        "undo",
+        "destructive-actions",
+        "heuristic-evaluation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The heuristic calls for emergency exits — quick ways to undo accidental actions without dialog interrogations. The design implication: for reversible actions, replace confirmation dialogs with undo.",
+      "file": "usability-heuristics/UX-515-user-control-and-freedom-undo-over-confirmation.md"
+    },
+    {
+      "id": "UX-544",
+      "title": "Visibility of System Status (Nielsen Heuristic #1)",
+      "category": "Usability Heuristics",
+      "subcategory": "System Feedback",
+      "tags": [
+        "feedback",
+        "perceived-performance",
+        "loading-states",
+        "heuristic-evaluation",
+        "transparency"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The principle demands that users always know three things: where they are, what just happened, and what's happening next.",
+      "file": "usability-heuristics/UX-544-visibility-of-system-status.md"
+    },
+    {
+      "id": "UX-545",
+      "title": "Consistency and Standards (Nielsen Heuristic #4)",
+      "category": "Usability Heuristics",
+      "subcategory": "Language & Conventions",
+      "tags": [
+        "consistency",
+        "familiarity",
+        "jakobs-law",
+        "heuristic-evaluation",
+        "design-systems"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Consistency reduces cognitive load by allowing users to transfer learning from one part of the interface to another. When patterns are predictable, users navigate faster and make fewer errors.",
+      "file": "usability-heuristics/UX-545-consistency-and-standards.md"
+    },
+    {
+      "id": "UX-546",
+      "title": "Error Prevention (Nielsen Heuristic #5)",
+      "category": "Usability Heuristics",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "error-recovery",
+        "validation",
+        "safety",
+        "destructive-actions",
+        "heuristic-evaluation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Prevention is the highest-leverage investment in usability. Every prevented error saves the cost of the error message, the user's confusion, the recovery flow, and the potential abandonment.",
+      "file": "usability-heuristics/UX-546-error-prevention.md"
+    },
+    {
+      "id": "UX-547",
+      "title": "Flexibility and Efficiency of Use (Nielsen Heuristic #7)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "power-users",
+        "keyboard",
+        "progressive-disclosure",
+        "heuristic-evaluation",
+        "customization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Flexibility ensures that as users grow in expertise, the product grows with them rather than becoming a bottleneck.",
+      "file": "usability-heuristics/UX-547-flexibility-and-efficiency-of-use.md"
+    },
+    {
+      "id": "UX-548",
+      "title": "Help Users Recognize, Diagnose, and Recover from Errors (Nielsen Heuristic #9)",
+      "category": "Usability Heuristics",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "error-messages",
+        "error-recovery",
+        "plain-language",
+        "heuristic-evaluation",
+        "microcopy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "An effective error message answers three questions: What happened? (recognition), Why did it happen? (diagnosis), and What can I do about it? (recovery).",
+      "file": "usability-heuristics/UX-548-help-users-recognize-diagnose-recover-from-errors.md"
+    },
+    {
+      "id": "UX-549",
+      "title": "Help and Documentation (Nielsen Heuristic #10)",
+      "category": "Usability Heuristics",
+      "subcategory": "Evaluation Methods",
+      "tags": [
+        "heuristic-evaluation",
+        "progressive-disclosure",
+        "discoverability",
+        "plain-language",
+        "search"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Help should be layered, searchable, and written for the task at hand — not the feature that enables it.",
+      "file": "usability-heuristics/UX-549-help-and-documentation.md"
+    },
+    {
+      "id": "UX-564",
+      "title": "UI Tenets and Traps Framework Overview",
+      "category": "Usability Heuristics",
+      "subcategory": "Evaluation Methods",
+      "tags": [
+        "heuristic-evaluation",
+        "usability-testing",
+        "mental-model",
+        "design-thinking",
+        "anti-pattern"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Each tenet represents a quality dimension that good interfaces must satisfy:",
+      "file": "usability-heuristics/UX-564-ui-tenets-and-traps-framework-overview.md"
+    },
+    {
+      "id": "UX-565",
+      "title": "Uncomprehended Element — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "mental-model",
+        "affordance",
+        "microcopy",
+        "icons",
+        "recognition-over-recall"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "When users encounter an interface element, they perform rapid pattern matching against their existing mental models.",
+      "file": "usability-heuristics/UX-565-uncomprehended-element-ui-trap.md"
+    },
+    {
+      "id": "UX-566",
+      "title": "Invisible Element — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "affordance",
+        "discoverability",
+        "progressive-disclosure",
+        "navigation",
+        "mental-model"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Users construct their understanding of what an interface can do by scanning visible affordances. Don Norman's concept of perceived affordance (The Design of Everyday Things, 1988) established that users can only use what they can perceive. If the door has no handle, people push.",
+      "file": "usability-heuristics/UX-566-invisible-element-ui-trap.md"
+    },
+    {
+      "id": "UX-567",
+      "title": "Memory Challenge — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "recognition-over-recall",
+        "cognitive-load",
+        "millers-law",
+        "chunking",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Working memory is severely limited in both capacity and duration. Peterson & Peterson (1959) showed that without rehearsal, short-term memory for arbitrary strings decays to near-zero within 18 seconds.",
+      "file": "usability-heuristics/UX-567-memory-challenge-ui-trap.md"
+    },
+    {
+      "id": "UX-568",
+      "title": "Effectively Invisible Element — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "salience",
+        "visual-hierarchy",
+        "contrast",
+        "banner-blindness",
+        "attention"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Human visual attention is guided by salience — the degree to which an element stands out from its surroundings.",
+      "file": "usability-heuristics/UX-568-effectively-invisible-element-ui-trap.md"
+    },
+    {
+      "id": "UX-569",
+      "title": "Inviting Dead End — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "affordance",
+        "mental-model",
+        "navigation",
+        "error-recovery",
+        "microcopy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Users construct mental models of interactivity based on visual patterns learned across thousands of interfaces. These conventions are deeply ingrained:",
+      "file": "usability-heuristics/UX-569-inviting-dead-end-ui-trap.md"
+    },
+    {
+      "id": "UX-570",
+      "title": "Distraction — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "System Feedback",
+      "tags": [
+        "attention",
+        "animation",
+        "banner-blindness",
+        "cognitive-load",
+        "salience"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "The human visual system has a hardwired orienting response to motion and sudden change. This evolved to detect predators and opportunities in the peripheral visual field — it's involuntary and cannot be trained away.",
+      "file": "usability-heuristics/UX-570-distraction-ui-trap.md"
+    },
+    {
+      "id": "UX-571",
+      "title": "Poor Grouping — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "proximity",
+        "common-region",
+        "similarity",
+        "layout",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "The Gestalt principle of proximity (Wertheimer, 1923) states that elements close to each other are perceived as belonging to the same group. This principle operates pre-attentively — before conscious thought — and is the strongest grouping cue in visual design.",
+      "file": "usability-heuristics/UX-571-poor-grouping-ui-trap.md"
+    },
+    {
+      "id": "UX-572",
+      "title": "Ambiguous Feedback — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "System Feedback",
+      "tags": [
+        "feedback",
+        "error-messages",
+        "transparency",
+        "loading-states",
+        "microcopy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "After performing an action, users enter a brief expectation window — typically 100–300ms — during which they unconsciously look for confirmation that the action was received and processed. Dix et al.",
+      "file": "usability-heuristics/UX-572-ambiguous-feedback-ui-trap.md"
+    },
+    {
+      "id": "UX-573",
+      "title": "Forced Syntax — UI Trap (Understandable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Language & Conventions",
+      "tags": [
+        "forms",
+        "postels-law",
+        "customization",
+        "defaults",
+        "error-recovery"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Users approach tasks with their own mental models of the correct order and format. A user entering a phone number might type it as \"5551234567\", \"(555) 123-4567\", \"555.123.4567\", or \"555 123 4567\" — all expressing the same information.",
+      "file": "usability-heuristics/UX-573-forced-syntax-ui-trap.md"
+    },
+    {
+      "id": "UX-574",
+      "title": "Physical Challenge — UI Trap (Comfortable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "touch-targets",
+        "fitts-law",
+        "accessibility",
+        "mobile",
+        "keyboard"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Fitts's Law (1954) quantifies the relationship between target size, distance, and acquisition time: smaller targets take longer to hit and produce more errors. The law predicts that halving a target's size roughly doubles the time to click it.",
+      "file": "usability-heuristics/UX-574-physical-challenge-ui-trap.md"
+    },
+    {
+      "id": "UX-575",
+      "title": "Accidental Activation — UI Trap (Comfortable Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "safety",
+        "destructive-actions",
+        "touch-targets",
+        "error-recovery",
+        "undo"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Reason's (1990) classification of human error distinguishes between slips (correct intention, wrong execution) and mistakes (wrong intention, correct execution). Accidental Activation is a slip — the user intended one action but their motor system executed another.",
+      "file": "usability-heuristics/UX-575-accidental-activation-ui-trap.md"
+    },
+    {
+      "id": "UX-576",
+      "title": "Slow or No Response — UI Trap (Responsive Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "System Feedback",
+      "tags": [
+        "perceived-performance",
+        "loading-states",
+        "doherty-threshold",
+        "feedback",
+        "performance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Human perception of time during interaction follows three well-established thresholds (Miller, 1968; Card, Moran, & Newell, 1983):",
+      "file": "usability-heuristics/UX-576-slow-or-no-response-ui-trap.md"
+    },
+    {
+      "id": "UX-577",
+      "title": "Unnecessary Navigation — UI Trap (Efficient Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "navigation",
+        "cognitive-load",
+        "heuristic-evaluation",
+        "friction",
+        "progressive-disclosure"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The cognitive cost of navigation is not just the physical effort of clicking — it is the information scent problem. At each navigation junction, users must evaluate which path leads to their goal. Each evaluation consumes working memory and introduces uncertainty.",
+      "file": "usability-heuristics/UX-577-unnecessary-navigation-trap.md"
+    },
+    {
+      "id": "UX-578",
+      "title": "Information Overload — UI Trap (Efficient Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "cognitive-load",
+        "progressive-disclosure",
+        "content-priority",
+        "simplicity",
+        "scanning"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Information overload is not just an aesthetic problem — it directly impairs human cognition through several mechanisms:",
+      "file": "usability-heuristics/UX-578-information-overload-trap.md"
+    },
+    {
+      "id": "UX-579",
+      "title": "System Amnesia — UI Trap (Efficient Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "forms",
+        "friction",
+        "defaults",
+        "consistency",
+        "error-recovery"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "This trap damages user experience through multiple cognitive and emotional mechanisms:",
+      "file": "usability-heuristics/UX-579-system-amnesia-trap.md"
+    },
+    {
+      "id": "UX-580",
+      "title": "Bad Prediction — UI Trap (Efficient Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "System Feedback",
+      "tags": [
+        "autocomplete",
+        "defaults",
+        "error-recovery",
+        "cognitive-load",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Bad predictions damage efficiency through an asymmetric cost structure:",
+      "file": "usability-heuristics/UX-580-bad-prediction-trap.md"
+    },
+    {
+      "id": "UX-581",
+      "title": "Irreversible Action — UI Trap (Forgiving Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "undo",
+        "destructive-actions",
+        "safety",
+        "error-recovery",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Irreversible actions cause harm through several psychological and practical mechanisms:",
+      "file": "usability-heuristics/UX-581-irreversible-action-trap.md"
+    },
+    {
+      "id": "UX-582",
+      "title": "Unwanted Disclosure — UI Trap (Discreet Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "System Feedback",
+      "tags": [
+        "trust",
+        "safety",
+        "transparency",
+        "dark-patterns",
+        "ethics"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Unwanted disclosure is uniquely damaging because it cannot be undone. Once information has been seen by others, it cannot be unseen. The harm compounds:",
+      "file": "usability-heuristics/UX-582-unwanted-disclosure-trap.md"
+    },
+    {
+      "id": "UX-583",
+      "title": "Data Loss — UI Trap (Protective Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Error Recovery",
+      "tags": [
+        "safety",
+        "error-recovery",
+        "forms",
+        "destructive-actions",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Data loss violates the most fundamental implicit contract between user and software: the system will protect what I create.",
+      "file": "usability-heuristics/UX-583-data-loss-trap.md"
+    },
+    {
+      "id": "UX-584",
+      "title": "Ambiguous Home — UI Trap (Habituating Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Mental Models",
+      "tags": [
+        "navigation",
+        "information-architecture",
+        "consistency",
+        "mental-model",
+        "familiarity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "An ambiguous home creates compounding disorientation:",
+      "file": "usability-heuristics/UX-584-ambiguous-home-trap.md"
+    },
+    {
+      "id": "UX-585",
+      "title": "Gratuitous Redundancy — UI Trap (Habituating Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Language & Conventions",
+      "tags": [
+        "consistency",
+        "cognitive-load",
+        "simplicity",
+        "navigation",
+        "affordance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Gratuitous redundancy impairs the learning process that the Habituating tenet is designed to support:",
+      "file": "usability-heuristics/UX-585-gratuitous-redundancy-trap.md"
+    },
+    {
+      "id": "UX-586",
+      "title": "Variable Outcome — UI Trap (Habituating Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Language & Conventions",
+      "tags": [
+        "consistency",
+        "mental-model",
+        "feedback",
+        "error-recovery",
+        "trust"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The trap undermines habituation through broken predictive models:",
+      "file": "usability-heuristics/UX-586-variable-outcome-trap.md"
+    },
+    {
+      "id": "UX-587",
+      "title": "Inconsistent Element — UI Trap (Habituating Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Language & Conventions",
+      "tags": [
+        "consistency",
+        "design-systems",
+        "affordance",
+        "familiarity",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Inconsistent elements degrade usability through disrupted pattern recognition:",
+      "file": "usability-heuristics/UX-587-inconsistent-element-trap.md"
+    },
+    {
+      "id": "UX-588",
+      "title": "Unattractive Appearance — UI Trap (Beautiful Tenet)",
+      "category": "Usability Heuristics",
+      "subcategory": "Evaluation Methods",
+      "tags": [
+        "aesthetic-usability",
+        "emotional-design",
+        "trust",
+        "visual-hierarchy",
+        "design-systems"
+      ],
+      "practicality": 5,
+      "verifiability": "felt",
+      "mechanism": "Visual appearance acts as a proxy for product quality through several psychological mechanisms:",
+      "file": "usability-heuristics/UX-588-unattractive-appearance-trap.md"
+    }
+  ]
+}

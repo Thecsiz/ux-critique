@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "category_slug": "onboarding-empty-states",
+  "category": "Onboarding & Empty States",
+  "description": "First-run experiences, empty and zero states, product tours, examples, and gradual learning.",
+  "count": 12,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-437",
+      "title": "Celebratory Empty States (Zero-State Completion)",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Empty States",
+      "tags": [
+        "empty-state",
+        "emotional-design",
+        "progress-indicator",
+        "feedback"
+      ],
+      "practicality": 3,
+      "verifiability": "felt",
+      "mechanism": "Empty states have two very different emotional contexts: 1. First-run empty (nothing created yet): needs encouragement and a path to first value 2. Completion empty (all done): should celebrate the achievement",
+      "file": "onboarding-empty-states/UX-437-celebratory-empty-states-zero-state-completion.md"
+    },
+    {
+      "id": "UX-438",
+      "title": "Contextual Tooltip Help System",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Help Design",
+      "tags": [
+        "tooltip",
+        "enterprise",
+        "onboarding",
+        "progressive-disclosure",
+        "product-tour"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Tooltip help systems: - Explain unusual or technical fields inline - Answer \"What does this mean?\" without leaving the form - Are invisible until triggered (no clutter for experienced users) - Reduce support contacts for confusing fields",
+      "file": "onboarding-empty-states/UX-438-contextual-tooltip-help-system.md"
+    },
+    {
+      "id": "UX-439",
+      "title": "Empty States — Communicate System Status Honestly",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Empty States",
+      "tags": [
+        "empty-state",
+        "feedback",
+        "transparency",
+        "onboarding"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Empty states should answer: 1. Why is it empty? (No data yet / No results for filter / You don't have access) 2. Is this normal? (First-run vs. unexpected) 3. What should I do? (Create first item / Change filter / Contact admin)",
+      "file": "onboarding-empty-states/UX-439-empty-states-communicate-system-status-honestly.md"
+    },
+    {
+      "id": "UX-440",
+      "title": "First-Run Experience and Pre-Populated Samples",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Onboarding Strategy",
+      "tags": [
+        "onboarding",
+        "empty-state",
+        "activation"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Pre-populated samples solve the cold-start problem: users need to understand the product before they can effectively use it, but the product is only useful once populated with data.",
+      "file": "onboarding-empty-states/UX-440-first-run-experience-and-pre-populated-samples.md"
+    },
+    {
+      "id": "UX-441",
+      "title": "Gradual Engagement — Demonstrate Value Before Commitment",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Onboarding Strategy",
+      "tags": [
+        "onboarding",
+        "activation",
+        "engagement"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Most users arriving at a product haven't decided to use it yet — they're evaluating. Requiring registration before evaluation creates immediate friction and dramatically increases abandonment. Gradual engagement:",
+      "file": "onboarding-empty-states/UX-441-gradual-engagement-demonstrate-value-before-commitment.md"
+    },
+    {
+      "id": "UX-442",
+      "title": "Help and Documentation — Contextual and Task-Focused",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Help Design",
+      "tags": [
+        "enterprise",
+        "workflow",
+        "progressive-disclosure"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Nielsen's heuristic #10 (Help and Documentation): \"Even though it is better if the system can be used without documentation, it may be necessary to provide help and documentation.",
+      "file": "onboarding-empty-states/UX-442-help-and-documentation-contextual-and-task-focused.md"
+    },
+    {
+      "id": "UX-443",
+      "title": "Learnability Through Concrete Examples",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Learning Design",
+      "tags": [
+        "design-thinking",
+        "familiarity",
+        "onboarding",
+        "mental-model"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Research in cognitive psychology (dual coding theory) shows that concrete examples are processed and retained more effectively than abstract descriptions. In UI design:",
+      "file": "onboarding-empty-states/UX-443-learnability-through-concrete-examples.md"
+    },
+    {
+      "id": "UX-444",
+      "title": "Progressive Onboarding (Feature Discovery Over Time)",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Onboarding Strategy",
+      "tags": [
+        "onboarding",
+        "discoverability",
+        "engagement",
+        "animation"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The optimal onboarding strategy for complex products: 1. Day 1: guide to core value (the minimum to get value from the product) 2. Day 7: introduce adjacent features the user hasn't tried yet 3. Triggered milestones: when user completes X, introduce related feature Y 4.",
+      "file": "onboarding-empty-states/UX-444-progressive-onboarding-feature-discovery-over-time.md"
+    },
+    {
+      "id": "UX-445",
+      "title": "Promote Learnability Through In-Context Tips and Cues",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Learning Design",
+      "tags": [
+        "familiarity",
+        "product-tour",
+        "affordance",
+        "discoverability"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "In-context learnability cues: - Keyboard shortcut hints: shown near interactive elements or in tooltips (e.g., \"⌘K to search\") - First-use callouts: a one-time tooltip that appears the first time a user encounters a feature - Hover reveals: affordances that appear on hover,…",
+      "file": "onboarding-empty-states/UX-445-promote-learnability-through-in-context-tips-and-cues.md"
+    },
+    {
+      "id": "UX-446",
+      "title": "Promote Learning by Doing — Safe Exploration",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Onboarding Strategy",
+      "tags": [
+        "product-tour",
+        "search",
+        "safety",
+        "onboarding"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Learning by doing is more effective because: - Hands-on experience creates procedural memory (muscle memory for software) - Immediate feedback from actions connects cause and effect - Self-paced: users explore at their own rate, focusing on what they care about",
+      "file": "onboarding-empty-states/UX-446-promote-learning-by-doing-safe-exploration.md"
+    },
+    {
+      "id": "UX-447",
+      "title": "Role-Based Onboarding Flows",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Onboarding Strategy",
+      "tags": [
+        "permissions",
+        "onboarding",
+        "customization",
+        "categorization"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Role-based onboarding: - Shows the most relevant features for the user's actual job - Provides role-relevant sample data (an analyst wants sample reports, not sample invoices) - Routes to the most likely first task for that role - Reduces time-to-value by eliminating irrelevant…",
+      "file": "onboarding-empty-states/UX-447-role-based-onboarding-flows.md"
+    },
+    {
+      "id": "UX-448",
+      "title": "Skippable, Optional Product Tours",
+      "category": "Onboarding & Empty States",
+      "subcategory": "Product Tours",
+      "tags": [
+        "product-tour",
+        "onboarding"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Product tours have a narrow effective window: - Best for: new users with no prior experience of the product - Worst for: experienced users re-logging in, users with a specific task in mind",
+      "file": "onboarding-empty-states/UX-448-skippable-optional-product-tours.md"
+    }
+  ]
+}

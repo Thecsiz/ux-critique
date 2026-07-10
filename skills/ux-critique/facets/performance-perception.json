@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "category_slug": "performance-perception",
+  "category": "Performance & Perception",
+  "description": "Latency, loading indicators, skeletons, progress, response time, and perceived speed.",
+  "count": 8,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-449",
+      "title": "Doherty Threshold — Target Sub-400ms Response for Interactive Operations",
+      "category": "Performance & Perception",
+      "subcategory": "Perceived Performance",
+      "tags": [
+        "doherty-threshold",
+        "performance",
+        "affordance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Walter Doherty and Ahrvind Thadani's research showed that keeping system response times below 400ms isn't just a \"nice to have\" — it's a productivity multiplier. Users in flow states achieve significantly more work when response times don't interrupt them.",
+      "file": "performance-perception/UX-449-doherty-threshold-target-sub-400ms-response-for-interactive.md"
+    },
+    {
+      "id": "UX-450",
+      "title": "Match Loading Indicator to Operation Type and Duration",
+      "category": "Performance & Perception",
+      "subcategory": "Loading States",
+      "tags": [
+        "loading-states",
+        "progress-indicator",
+        "perceived-performance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Key factors for choosing a loading indicator: 1. Duration: how long will it take? 2. Determinism: is progress measurable? (0–100% is possible for file uploads; not possible for AI generation) 3. Operation type: user-triggered action vs. background process",
+      "file": "performance-perception/UX-450-match-loading-indicator-to-operation-type-and-duration.md"
+    },
+    {
+      "id": "UX-451",
+      "title": "Perceived Progress Reduces Wait Frustration",
+      "category": "Performance & Perception",
+      "subcategory": "Loading States",
+      "tags": [
+        "perceived-performance",
+        "friction",
+        "animation",
+        "nudge"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Key findings from perception research: - A progress bar with fake (but smooth) animation is perceived as faster than an accurate but erratic one - Breaking a task into named steps (\"Validating... Importing...",
+      "file": "performance-perception/UX-451-perceived-progress-reduces-wait-frustration.md"
+    },
+    {
+      "id": "UX-452",
+      "title": "Performance Budgeting for Data-Heavy Interfaces",
+      "category": "Performance & Perception",
+      "subcategory": "Performance Engineering",
+      "tags": [
+        "performance",
+        "density",
+        "infinite-scroll"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Performance budgets are explicit constraints on technical metrics that directly correlate to user experience: - LCP (Largest Contentful Paint): how long until the main content is visible - TTI (Time to Interactive): how long until the page is responsive to user input -…",
+      "file": "performance-perception/UX-452-performance-budgeting-for-data-heavy-interfaces.md"
+    },
+    {
+      "id": "UX-453",
+      "title": "Progress Bars for Deterministic Operations",
+      "category": "Performance & Perception",
+      "subcategory": "Loading States",
+      "tags": [
+        "progress-indicator",
+        "performance",
+        "bulk-actions",
+        "feedback"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "A good progress bar communicates: - Current progress (visual fill + percentage) - Time remaining estimate (reduces abandonment anxiety) - What's being processed (contextual label) - Ability to cancel (control)",
+      "file": "performance-perception/UX-453-progress-bars-for-deterministic-operations.md"
+    },
+    {
+      "id": "UX-454",
+      "title": "Skeleton Screens for Full-Page Loads (2-10 Seconds)",
+      "category": "Performance & Perception",
+      "subcategory": "Loading States",
+      "tags": [
+        "loading-states",
+        "perceived-performance",
+        "forms",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Skeleton screens work because they: - Set expectations: the user sees the structure of what's coming - Reduce perceived wait time: something is visible immediately; the mental model of the page forms - Feel faster: Facebook research showed skeleton screens were perceived as…",
+      "file": "performance-perception/UX-454-skeleton-screens-for-full-page-loads-2-10-seconds.md"
+    },
+    {
+      "id": "UX-455",
+      "title": "Spinners for Short, Simple Loading States",
+      "category": "Performance & Perception",
+      "subcategory": "Loading States",
+      "tags": [
+        "loading-states",
+        "perceived-performance",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Spinners communicate: \"I received your action, something is happening, please wait.\"",
+      "file": "performance-perception/UX-455-spinners-for-short-simple-loading-states.md"
+    },
+    {
+      "id": "UX-456",
+      "title": "Time Perception — Accurate Estimates Reduce Frustration",
+      "category": "Performance & Perception",
+      "subcategory": "Perceived Performance",
+      "tags": [
+        "perceived-performance",
+        "friction",
+        "nudge"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Time perception psychology: - Uncertain waits feel 1.5–2× longer than certain waits of equal duration - Underestimating wait time and running long destroys trust - Overestimating and finishing early is a positive experience - Active waits (with progress indicators) feel shorter…",
+      "file": "performance-perception/UX-456-time-perception-accurate-estimates-reduce-frustration.md"
+    }
+  ]
+}

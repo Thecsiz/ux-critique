@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "category_slug": "design-systems-tokens",
+  "category": "Design Systems & Tokens",
+  "description": "Components, variants, tokens, themes, consistency, scales, and design-system governance.",
+  "count": 9,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-179",
+      "title": "Component Variants via Properties (Not Separate Components)",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Component Architecture",
+      "tags": [
+        "design-systems"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "When components are duplicated per state or variant, the library balloons: a button with 3 variants × 4 states × 3 sizes = 36 separate components. Every update requires touching 36 nodes. Inconsistencies creep in. Designers spend time hunting for the right version.",
+      "file": "design-systems-tokens/UX-179-component-variants-via-properties-not-separate-components.md"
+    },
+    {
+      "id": "UX-180",
+      "title": "Composition Over Configuration in Design Systems",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Component Architecture",
+      "tags": [
+        "design-systems",
+        "customization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The classic mistake in design system evolution is responding to every product need by adding another prop to an existing component.",
+      "file": "design-systems-tokens/UX-180-composition-over-configuration-in-design-systems.md"
+    },
+    {
+      "id": "UX-181",
+      "title": "Consistency and Standards",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Design Principles",
+      "tags": [
+        "consistency",
+        "heuristic-evaluation",
+        "usability-testing",
+        "trust"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Nielsen's 4th usability heuristic states: users should not have to wonder whether different words, situations, or actions mean the same thing. This principle operates at multiple levels simultaneously.",
+      "file": "design-systems-tokens/UX-181-consistency-and-standards.md"
+    },
+    {
+      "id": "UX-182",
+      "title": "Semantic Color Tokens for Dark Mode Theme Switching",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Color & Theming",
+      "tags": [
+        "design-tokens",
+        "color",
+        "screen-reader"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The failure mode is using raw hex values or primitive tokens directly in components. When dark mode launches, every component must be individually updated. With 500 components, this is months of work — and it's wrong to do it that way.",
+      "file": "design-systems-tokens/UX-182-semantic-color-tokens-for-dark-mode-theme-switching.md"
+    },
+    {
+      "id": "UX-183",
+      "title": "8pt Grid Spatial System",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Spacing & Layout",
+      "tags": [
+        "grid",
+        "layout",
+        "design-tokens"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "The 8pt grid system establishes a base unit of 8px (or 4px for a sub-grid) and restricts all spacing, sizing, and layout values to multiples of that unit. The result is a system where all spatial decisions are derivable from a shared vocabulary: 8, 16, 24, 32, 40, 48, 64...",
+      "file": "design-systems-tokens/UX-183-8pt-grid-spatial-system.md"
+    },
+    {
+      "id": "UX-184",
+      "title": "Status Badge and State Indicator System",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Feedback & Status",
+      "tags": [
+        "rewards",
+        "feedback",
+        "color",
+        "accessibility"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Status indicators are among the highest-frequency UI elements in data-heavy applications. Users scan tables and lists looking for items that require their attention; badges are the primary visual signal that guides that scan.",
+      "file": "design-systems-tokens/UX-184-status-badge-and-state-indicator-system.md"
+    },
+    {
+      "id": "UX-185",
+      "title": "Status Color Consistency",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Color & Theming",
+      "tags": [
+        "color",
+        "feedback",
+        "consistency",
+        "design-tokens"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Status colors are among the most meaning-laden signals in a UI. Users build fast heuristics: green means good, red means problem, yellow means caution.",
+      "file": "design-systems-tokens/UX-185-status-color-consistency.md"
+    },
+    {
+      "id": "UX-186",
+      "title": "Three-Layer Design Token Architecture",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Token Architecture",
+      "tags": [
+        "design-tokens",
+        "design-systems"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The three-layer token architecture is the most robust model for design tokens at scale, codified by the W3C Design Tokens Community Group and implemented in systems at Salesforce, Google, Atlassian, Adobe Spectrum, and GitHub Primer.",
+      "file": "design-systems-tokens/UX-186-three-layer-design-token-architecture.md"
+    },
+    {
+      "id": "UX-187",
+      "title": "Typographic Scale Principles",
+      "category": "Design Systems & Tokens",
+      "subcategory": "Typography",
+      "tags": [
+        "typography",
+        "design-systems",
+        "design-tokens",
+        "visual-hierarchy",
+        "readability"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "A typographic scale is a curated set of type sizes with intentional ratios between them. Without a scale, individual designers pick arbitrary sizes (17px, 21px, 13px) that fail to create clear hierarchy. With a scale, every size has a reason and a relationship.",
+      "file": "design-systems-tokens/UX-187-typographic-scale-principles.md"
+    }
+  ]
+}

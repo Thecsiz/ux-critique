@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "category_slug": "component-patterns",
+  "category": "Component Patterns",
+  "description": "Reusable controls and components such as tabs, modals, badges, toggles, trees, and tooltips.",
+  "count": 16,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-133",
+      "title": "Accordion — Collapsible Sections for Occasionally Needed Content",
+      "category": "Component Patterns",
+      "subcategory": "Disclosure & Help",
+      "tags": [
+        "progressive-disclosure",
+        "navigation",
+        "density"
+      ],
+      "practicality": 4,
+      "verifiability": "mixed",
+      "mechanism": "Accordions implement progressive disclosure: revealing information only when users signal readiness for it. This keeps pages scannable while providing full depth on demand.",
+      "file": "component-patterns/UX-133-accordion-collapsible-sections-for-occasionally-needed-content.md"
+    },
+    {
+      "id": "UX-134",
+      "title": "Badge / Tag / Chip — Semantic Color and Label Consistency",
+      "category": "Component Patterns",
+      "subcategory": "Feedback & Status",
+      "tags": [
+        "rewards",
+        "affordance",
+        "color",
+        "feedback",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Badges, tags, and chips communicate metadata about an item in compact, scannable form. Their power lies in semantic consistency: once users learn that green = active and red = error in one part of the product, that mapping transfers everywhere the same colors are used.",
+      "file": "component-patterns/UX-134-badge-tag-chip-semantic-color-and-label-consistency.md"
+    },
+    {
+      "id": "UX-135",
+      "title": "Combobox / Autocomplete for Long-List Dropdowns",
+      "category": "Component Patterns",
+      "subcategory": "Form Controls",
+      "tags": [
+        "modal",
+        "autocomplete",
+        "search",
+        "forms"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Standard dropdowns become unusable at scale. A dropdown with 195 country options requires users to scroll through a long list, memorize visual position, and re-scroll when wrong. The cognitive and motor cost is high.",
+      "file": "component-patterns/UX-135-combobox-autocomplete-for-long-list-dropdowns.md"
+    },
+    {
+      "id": "UX-136",
+      "title": "Descriptive, Concise Tab Labels",
+      "category": "Component Patterns",
+      "subcategory": "Navigation",
+      "tags": [
+        "navigation",
+        "forms",
+        "scanning"
+      ],
+      "practicality": 5,
+      "verifiability": "mixed",
+      "mechanism": "Tab labels are navigation wayfinders. Their purpose is to give users sufficient information scent (the cue that a navigation element contains what they're seeking) to navigate directly to the right tab without exploring each one.",
+      "file": "component-patterns/UX-136-descriptive-concise-tab-labels.md"
+    },
+    {
+      "id": "UX-137",
+      "title": "Disable, Don't Hide, Irrelevant Menu Items",
+      "category": "Component Patterns",
+      "subcategory": "Navigation",
+      "tags": [
+        "forms",
+        "affordance",
+        "discoverability",
+        "permissions"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "When unavailable actions are hidden, users face two problems: 1. Uncertainty about capability: \"Does this application support printing? I can't see a print option.\" Users don't know if the feature exists or just isn't available right now. 2.",
+      "file": "component-patterns/UX-137-disable-dont-hide-irrelevant-menu-items.md"
+    },
+    {
+      "id": "UX-138",
+      "title": "Distinct Visual States for Clickable, Selected, and Plain Elements",
+      "category": "Component Patterns",
+      "subcategory": "Interaction States",
+      "tags": [
+        "feedback",
+        "affordance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Interactive elements must communicate several distinct things through visual states: 1. I am interactive (affordance signal — default state) 2. You are hovering over me (hover state — confirms interactivity) 3. I am being pressed (active state — physical feedback) 4.",
+      "file": "component-patterns/UX-138-distinct-visual-states-for-clickable-selected-and-plain-elements.md"
+    },
+    {
+      "id": "UX-139",
+      "title": "Modals — Reserve for Critical Focus-Required Interactions",
+      "category": "Component Patterns",
+      "subcategory": "Overlay & Focus",
+      "tags": [
+        "modal",
+        "focus-management",
+        "cognitive-load",
+        "destructive-actions"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Modals interrupt. They block the entire page, demand immediate attention, and prevent access to any other interface element until dismissed. This is an extremely high interaction cost that is justified only when the task genuinely requires it.",
+      "file": "component-patterns/UX-139-modals-reserve-for-critical-focus-required-interactions.md"
+    },
+    {
+      "id": "UX-140",
+      "title": "Nonmodal Side Panels as Default for Non-Critical Interactions",
+      "category": "Component Patterns",
+      "subcategory": "Overlay & Focus",
+      "tags": [
+        "desktop",
+        "modal",
+        "tooltip",
+        "progressive-disclosure",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The side panel (also called a drawer, detail panel, or inspector pane) is a nonmodal overlay that provides contextual content without blocking the underlying interface.",
+      "file": "component-patterns/UX-140-nonmodal-side-panels-as-default-for-non-critical-interactions.md"
+    },
+    {
+      "id": "UX-141",
+      "title": "Popovers for Interactive Supplemental Content",
+      "category": "Component Patterns",
+      "subcategory": "Overlay & Focus",
+      "tags": [
+        "tooltip",
+        "modal",
+        "affordance",
+        "progressive-disclosure"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The popover occupies the middle ground in the overlay spectrum: - Tooltip — non-interactive, read-only, triggered by hover, auto-dismissed - Popover — interactive, click-triggered, manually dismissed, anchored - Modal — blocking, focus-trapping, highest disruption",
+      "file": "component-patterns/UX-141-popovers-for-interactive-supplemental-content.md"
+    },
+    {
+      "id": "UX-142",
+      "title": "Progress Bar — Determinate and Indeterminate Patterns",
+      "category": "Component Patterns",
+      "subcategory": "Feedback & Status",
+      "tags": [
+        "progress-indicator",
+        "loading-states",
+        "feedback"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Progress indicators reduce perceived wait time and provide the critical system feedback that something is happening. Without a progress indicator, users assume the system is broken and either refresh (losing work) or abandon.",
+      "file": "component-patterns/UX-142-progress-bar-determinate-and-indeterminate-patterns.md"
+    },
+    {
+      "id": "UX-143",
+      "title": "Search Input Component Design Standards",
+      "category": "Component Patterns",
+      "subcategory": "Form Controls",
+      "tags": [
+        "search",
+        "input-types",
+        "filtering",
+        "feedback",
+        "autocomplete"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Search is the interaction pattern with the highest return on investment in complex products. When users can find what they need through search, they bypass navigation friction entirely.",
+      "file": "component-patterns/UX-143-search-input-component-design-standards.md"
+    },
+    {
+      "id": "UX-144",
+      "title": "Tabs — Use Only for Clear Independent Content Groupings",
+      "category": "Component Patterns",
+      "subcategory": "Navigation",
+      "tags": [
+        "navigation",
+        "common-region",
+        "information-architecture",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Tabs are an information architecture component, not a multi-step flow component. Their semantic meaning is: \"these are the same object viewed through different lenses, and any lens can be the starting point.\"",
+      "file": "component-patterns/UX-144-tabs-use-only-for-clear-independent-content-groupings.md"
+    },
+    {
+      "id": "UX-145",
+      "title": "Toast Notifications — Transient Confirmation for Completed Actions",
+      "category": "Component Patterns",
+      "subcategory": "Feedback & Status",
+      "tags": [
+        "feedback",
+        "undo",
+        "destructive-actions"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Toast notifications are the minimal-interruption pattern for action confirmation. They appear briefly at the screen periphery, confirm that an action occurred, and disappear without requiring user acknowledgment — preserving the user's focus on their primary task.",
+      "file": "component-patterns/UX-145-toast-notifications-transient-confirmation-for-completed-actions.md"
+    },
+    {
+      "id": "UX-146",
+      "title": "Toggle / Switch — Immediate-Effect Binary Settings",
+      "category": "Component Patterns",
+      "subcategory": "Form Controls",
+      "tags": [
+        "affordance",
+        "configuration"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The toggle/switch communicates one specific semantic: an immediate binary state change. The physical metaphor is a light switch — flipping it changes the state right now, with no confirmation required.",
+      "file": "component-patterns/UX-146-toggle-switch-immediate-effect-binary-settings.md"
+    },
+    {
+      "id": "UX-147",
+      "title": "Tooltips — Supplementary Clarification, Not Critical Information",
+      "category": "Component Patterns",
+      "subcategory": "Disclosure & Help",
+      "tags": [
+        "tooltip",
+        "forms",
+        "affordance",
+        "accessibility"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Tooltips are non-interactive, hover-triggered labels. Their purpose is to supplement the visible interface with additional context for users who want it — not to carry information that users need to operate the UI correctly.",
+      "file": "component-patterns/UX-147-tooltips-supplementary-clarification-not-critical-information.md"
+    },
+    {
+      "id": "UX-148",
+      "title": "Tree View for Hierarchical Data Navigation",
+      "category": "Component Patterns",
+      "subcategory": "Navigation",
+      "tags": [
+        "navigation",
+        "visual-hierarchy",
+        "progressive-disclosure"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Tree views are the canonical representation for hierarchical data where users need to: 1. Navigate to a specific node within the hierarchy 2. Understand the hierarchy's structure and their position within it 3.",
+      "file": "component-patterns/UX-148-tree-view-for-hierarchical-data-navigation.md"
+    }
+  ]
+}

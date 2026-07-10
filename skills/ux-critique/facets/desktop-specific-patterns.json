@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "category_slug": "desktop-specific-patterns",
+  "category": "Desktop-Specific Patterns",
+  "description": "Keyboard, hover, menus, windows, panels, density, shortcuts, and desktop conventions.",
+  "count": 26,
+  "fields": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "tags",
+    "practicality",
+    "verifiability",
+    "mechanism",
+    "file"
+  ],
+  "entries": [
+    {
+      "id": "UX-188",
+      "title": "Comprehensive Keyboard Shortcut System",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Power User Patterns",
+      "tags": [
+        "keyboard",
+        "desktop",
+        "accessibility",
+        "power-users",
+        "simplicity"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Keyboard shortcuts are the single highest-ROI efficiency investment in desktop application design.",
+      "file": "desktop-specific-patterns/UX-188-comprehensive-keyboard-shortcut-system.md"
+    },
+    {
+      "id": "UX-189",
+      "title": "Context Menu Placement and Consistency",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Menus & Navigation",
+      "tags": [
+        "affordance",
+        "design-systems",
+        "desktop"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Context menus are one of the most efficient interaction patterns in desktop UI: they surface relevant actions without requiring the user to navigate away or scan a toolbar. Power users invoke context menus constantly.",
+      "file": "desktop-specific-patterns/UX-189-context-menu-placement-and-consistency.md"
+    },
+    {
+      "id": "UX-190",
+      "title": "Context-Sensitive Menu Content",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Menus & Navigation",
+      "tags": [
+        "affordance",
+        "customization",
+        "bulk-actions",
+        "feedback",
+        "desktop"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A context menu that ignores selection state is broken. If a user selects 10 items and right-clicks, they expect actions that apply to all 10 — not a single-item menu that would apply only to the item under the cursor.",
+      "file": "desktop-specific-patterns/UX-190-context-sensitive-menu-content.md"
+    },
+    {
+      "id": "UX-191",
+      "title": "Contextual Help Over Static Documentation",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Help & Onboarding",
+      "tags": [
+        "enterprise",
+        "tooltip",
+        "onboarding",
+        "progressive-disclosure"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Static documentation (help centers, PDFs, onboarding videos) has one fundamental problem: it exists outside the product at the moment users need help.",
+      "file": "desktop-specific-patterns/UX-191-contextual-help-over-static-documentation.md"
+    },
+    {
+      "id": "UX-192",
+      "title": "Contextual Toolbar Actions",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Toolbars & Controls",
+      "tags": [
+        "desktop",
+        "progressive-disclosure",
+        "bulk-actions",
+        "affordance"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A toolbar that doesn't respond to selection state forces users to hunt for relevant actions while mentally tracking what they've selected. This cognitive overhead compounds in high-density workflows where users are moving quickly.",
+      "file": "desktop-specific-patterns/UX-192-contextual-toolbar-actions.md"
+    },
+    {
+      "id": "UX-193",
+      "title": "Dark Mode — Dark Gray, Not Pure Black",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Visual Design",
+      "tags": [
+        "color",
+        "visual-hierarchy",
+        "accessibility",
+        "contrast"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The intuitive assumption is that dark mode means black backgrounds (#000000). This is wrong in practice. Pure black creates several problems:",
+      "file": "desktop-specific-patterns/UX-193-dark-mode-dark-gray-not-pure-black.md"
+    },
+    {
+      "id": "UX-194",
+      "title": "Desktop-First Design for Enterprise Applications",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Layout & Architecture",
+      "tags": [
+        "desktop",
+        "enterprise",
+        "layout",
+        "density",
+        "workflow"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The mobile-first design methodology — start with the smallest screen and progressively enhance — is excellent for consumer products accessed primarily on phones. It is the wrong starting point for enterprise applications.",
+      "file": "desktop-specific-patterns/UX-194-desktop-first-design-for-enterprise-applications.md"
+    },
+    {
+      "id": "UX-195",
+      "title": "Elevation Through Lightness in Dark Mode",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Visual Design",
+      "tags": [
+        "color",
+        "elevation",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "In light mode, elevation is communicated primarily through shadows: higher surfaces cast more shadow. In dark mode, shadows become nearly invisible against a dark background — a dark shadow on a dark surface has almost no perceptual effect.",
+      "file": "desktop-specific-patterns/UX-195-elevation-through-lightness-in-dark-mode.md"
+    },
+    {
+      "id": "UX-196",
+      "title": "Flexibility and Efficiency — Power User Acceleration",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Power User Patterns",
+      "tags": [
+        "power-users",
+        "simplicity",
+        "desktop",
+        "customization",
+        "heuristic-evaluation"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Nielsen's 7th heuristic states: accelerators, unseen by the novice user, may often speed up the interaction for the expert user such that the system can cater to both inexperienced and experienced users.",
+      "file": "desktop-specific-patterns/UX-196-flexibility-and-efficiency-power-user-acceleration.md"
+    },
+    {
+      "id": "UX-197",
+      "title": "Help Users Track Actions and Thought Processes — Audit Logs and Notes",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Help & Onboarding",
+      "tags": [
+        "enterprise",
+        "undo",
+        "collaboration"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Complex knowledge work involves two types of history: system events (what happened automatically or as a direct result of user actions) and human context (why decisions were made, what was discussed, what the next step is). Both are needed to reconstruct the full picture.",
+      "file": "desktop-specific-patterns/UX-197-help-users-track-actions-and-thought-processes-audit-logs.md"
+    },
+    {
+      "id": "UX-198",
+      "title": "High Information Density for Expert Enterprise Users",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Information Density",
+      "tags": [
+        "density",
+        "enterprise",
+        "power-users",
+        "data-visualization",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Consumer apps optimize for low cognitive load and visual spaciousness. Enterprise expert apps must optimize for information throughput — the amount of meaningful data visible at a given moment.",
+      "file": "desktop-specific-patterns/UX-198-high-information-density-for-expert-enterprise-users.md"
+    },
+    {
+      "id": "UX-199",
+      "title": "High-Density Interface Design Principles",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Information Density",
+      "tags": [
+        "density",
+        "layout",
+        "typography",
+        "desktop"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "High-density design fails when density is achieved by simply making everything smaller without considering perceptual and interaction constraints. The principles that make density work:",
+      "file": "desktop-specific-patterns/UX-199-high-density-interface-design-principles.md"
+    },
+    {
+      "id": "UX-200",
+      "title": "Master-Detail Side-by-Side Layout",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Layout & Architecture",
+      "tags": [
+        "layout",
+        "desktop"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The master-detail pattern is one of the most studied and validated layout patterns in desktop interface design. Its central benefit: users can navigate between items (master list) without losing their context, and view item details without navigating away and back.",
+      "file": "desktop-specific-patterns/UX-200-master-detail-side-by-side-layout.md"
+    },
+    {
+      "id": "UX-201",
+      "title": "Menu Design — Predictable Hierarchy, Keyboard Shortcuts",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Menus & Navigation",
+      "tags": [
+        "navigation",
+        "desktop",
+        "keyboard",
+        "visual-hierarchy"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "The menu bar is a structured vocabulary of everything an application can do. Its design follows strict conventions that users have internalized across 40+ years of desktop computing. Violating these conventions is not creativity — it's regression.",
+      "file": "desktop-specific-patterns/UX-201-menu-design-predictable-hierarchy-keyboard-shortcuts.md"
+    },
+    {
+      "id": "UX-202",
+      "title": "Multiple Pathways to the Same Goal",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Power User Patterns",
+      "tags": [
+        "navigation",
+        "customization",
+        "discoverability",
+        "keyboard",
+        "desktop"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Different users have different mental models, skill levels, and interaction preferences. Some users are keyboard-first; others are menu-driven; others prefer toolbar buttons.",
+      "file": "desktop-specific-patterns/UX-202-multiple-pathways-to-the-same-goal.md"
+    },
+    {
+      "id": "UX-203",
+      "title": "Overlay vs. Inline Split Pane Modes",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Layout & Architecture",
+      "tags": [
+        "desktop",
+        "modal",
+        "progressive-disclosure",
+        "layout"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Panel display mode has significant impact on cognitive flow and screen real estate. The choice is not purely aesthetic:",
+      "file": "desktop-specific-patterns/UX-203-overlay-vs-inline-split-pane-modes.md"
+    },
+    {
+      "id": "UX-204",
+      "title": "Panel Docking and Undocking",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Layout & Architecture",
+      "tags": [
+        "desktop",
+        "customization"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Power users with multiple monitors want fine-grained control over where panels live. A designer might want their color palette on a second monitor while keeping the canvas maximized on the primary display.",
+      "file": "desktop-specific-patterns/UX-204-panel-docking-and-undocking.md"
+    },
+    {
+      "id": "UX-205",
+      "title": "Quick Access Toolbar (QAT)",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Toolbars & Controls",
+      "tags": [
+        "desktop",
+        "customization",
+        "power-users"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The Quick Access Toolbar originated in Microsoft Office 2007 alongside the Ribbon. The problem it solved: the Ribbon is tab-organized, so navigating between tabs to reach frequently used tools in different categories is slow.",
+      "file": "desktop-specific-patterns/UX-205-quick-access-toolbar-qat.md"
+    },
+    {
+      "id": "UX-206",
+      "title": "Resizable Split-Pane Layout",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Layout & Architecture",
+      "tags": [
+        "desktop",
+        "layout",
+        "customization"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Different users need different panel proportions based on their work. A user focused on reviewing items needs a wider master list. A user doing deep editing needs a wider detail panel. Fixed-width panels serve only the statistical average — everyone else makes do.",
+      "file": "desktop-specific-patterns/UX-206-resizable-split-pane-layout.md"
+    },
+    {
+      "id": "UX-207",
+      "title": "Responsive Layout for Enterprise Desktop",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Layout & Architecture",
+      "tags": [
+        "responsive",
+        "layout",
+        "enterprise",
+        "desktop"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise desktop design is not synonymous with fixed-width design. Users may work on 13\" laptops at 1280px, 27\" monitors at 2560px, or resize browser windows as needed. Layouts that break below 1440px or overflow above it create real problems.",
+      "file": "desktop-specific-patterns/UX-207-responsive-layout-for-enterprise-desktop.md"
+    },
+    {
+      "id": "UX-208",
+      "title": "Ribbon/Tab-Based Toolbar for Feature-Rich Applications",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Toolbars & Controls",
+      "tags": [
+        "desktop",
+        "navigation",
+        "power-users"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "The Ribbon was introduced by Microsoft in Office 2007 to solve a specific problem: after years of adding features to Office, the menu bar and toolbars had become overwhelming. Users couldn't find features, and features that existed were undiscoverable.",
+      "file": "desktop-specific-patterns/UX-208-ribbontab-based-toolbar-for-feature-rich-applications.md"
+    },
+    {
+      "id": "UX-209",
+      "title": "Smart Product Memory — Persist User Configurations",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Personalization",
+      "tags": [
+        "navigation",
+        "chunking",
+        "configuration",
+        "customization"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "Every time a user adjusts the interface and that adjustment resets on reload or navigation, they pay a configuration tax — the overhead of re-establishing their preferred working environment. For adjustments made once, this is trivial.",
+      "file": "desktop-specific-patterns/UX-209-smart-product-memory-persist-user-configurations.md"
+    },
+    {
+      "id": "UX-210",
+      "title": "Sovereign Posture — Design for Full-Attention Desktop Apps",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Layout & Architecture",
+      "tags": [
+        "desktop",
+        "workflow",
+        "focus-management"
+      ],
+      "practicality": 3,
+      "verifiability": "checkable",
+      "mechanism": "Alan Cooper's About Face introduced the \"sovereign posture\" concept: some applications demand full attention, own the entire screen, and the user's entire workflow runs through them during a work session.",
+      "file": "desktop-specific-patterns/UX-210-sovereign-posture-design-for-full-attention-desktop-apps.md"
+    },
+    {
+      "id": "UX-211",
+      "title": "Surface Efficient Methods In Context — Combat the Productivity Plateau",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Power User Patterns",
+      "tags": [
+        "simplicity",
+        "progressive-disclosure",
+        "onboarding",
+        "desktop",
+        "power-users"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "The productivity plateau is a well-documented phenomenon in expert software use. Users learn the basics of an application quickly, reach a functional level, and stop discovering new capabilities.",
+      "file": "desktop-specific-patterns/UX-211-surface-efficient-methods-in-context-combat-the.md"
+    },
+    {
+      "id": "UX-212",
+      "title": "Toolbars — Frequency, Context, Grouping",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Toolbars & Controls",
+      "tags": [
+        "desktop",
+        "engagement",
+        "proximity",
+        "layout"
+      ],
+      "practicality": 5,
+      "verifiability": "checkable",
+      "mechanism": "A toolbar is a curated set of the most common actions for a given context, arranged for efficient access. Three principles govern good toolbar design:",
+      "file": "desktop-specific-patterns/UX-212-toolbars-frequency-context-grouping.md"
+    },
+    {
+      "id": "UX-213",
+      "title": "Visual Density Control (Application-Level)",
+      "category": "Desktop-Specific Patterns",
+      "subcategory": "Personalization",
+      "tags": [
+        "density",
+        "customization",
+        "accessibility"
+      ],
+      "practicality": 4,
+      "verifiability": "checkable",
+      "mechanism": "Enterprise software teams include a wide range of users by expertise and workflow. A sales manager reviewing high-level pipeline metrics wants comfortable, readable cards. A sales rep triaging 200 leads per day wants the most compact table possible to see more at once.",
+      "file": "desktop-specific-patterns/UX-213-visual-density-control-application-level.md"
+    }
+  ]
+}
