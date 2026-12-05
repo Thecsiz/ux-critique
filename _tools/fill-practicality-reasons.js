@@ -10,7 +10,7 @@ const fs = require('fs');
 const path = require('path');
 
 const REPO_ROOT = path.join(__dirname, '..');
-const KB_ROOT = path.join(REPO_ROOT, 'kb');
+const KB_ROOT = path.join(REPO_ROOT, 'skills', 'ux-critique', 'kb');
 
 function walkDir(dir, results = []) {
   for (const entry of fs.readdirSync(dir)) {

@@ -10,28 +10,22 @@ It is packaged primarily as a Claude Code skill, with Codex installation instruc
 
 ## Install and run in Claude Code
 
-### 1. Clone the repository
+### 1. Install the skill
+
+```bash
+npx skills add thecsiz/ux-critique -a claude-code
+```
+
+This installs the whole skill folder, including the full knowledge base, into your project. Add `-g` to install it for every project. It needs Node.js.
+
+### 2. Or install it by hand
+
+The skill folder is self-contained, so copying it is the whole install:
 
 ```bash
 git clone https://github.com/thecsiz/ux-critique.git
-cd ux-critique
-```
-
-### 2. Install the complete Claude skill
-
-Copy the skill, references, scripts, generated facets, ID lookup, and full knowledge base together:
-
-```bash
 DEST="$HOME/.claude/skills/ux-critique"
-
-mkdir -p "$DEST"/{references,scripts,facets,kb}
-cp LICENSE LICENSE-MIT LICENSE-CC-BY-4.0 THIRD_PARTY_NOTICES.md "$DEST/"
-cp skills/ux-critique/SKILL.md "$DEST/"
-cp skills/ux-critique/kb-ids.json "$DEST/"
-cp skills/ux-critique/references/*.md "$DEST/references/"
-cp skills/ux-critique/scripts/*.js "$DEST/scripts/"
-cp -R skills/ux-critique/facets/. "$DEST/facets/"
-cp -R kb/. "$DEST/kb/"
+mkdir -p "$DEST" && cp -R ux-critique/skills/ux-critique/. "$DEST/"
 ```
 
 Do not install only `SKILL.md`. Standard and Deep reviews need the references, facets, lookup, scripts, and complete KB beside it. If the full KB is missing, the skill visibly falls back to Quick Scan instead of claiming full citation checks.
@@ -83,20 +77,16 @@ The skill behavior is the same in Codex. The install location and invocation syn
 
 ### Codex installation
 
-From the cloned repository, install to `~/.codex/skills` and include the Codex agent metadata:
+```bash
+npx skills add thecsiz/ux-critique -a codex
+```
+
+Or copy the self-contained skill folder by hand. It already includes the Codex agent metadata in `agents/openai.yaml`:
 
 ```bash
-DEST="$HOME/.codex/skills/ux-critique"
-
-mkdir -p "$DEST"/{agents,references,scripts,facets,kb}
-cp LICENSE LICENSE-MIT LICENSE-CC-BY-4.0 THIRD_PARTY_NOTICES.md "$DEST/"
-cp skills/ux-critique/SKILL.md "$DEST/"
-cp skills/ux-critique/kb-ids.json "$DEST/"
-cp skills/ux-critique/agents/openai.yaml "$DEST/agents/"
-cp skills/ux-critique/references/*.md "$DEST/references/"
-cp skills/ux-critique/scripts/*.js "$DEST/scripts/"
-cp -R skills/ux-critique/facets/. "$DEST/facets/"
-cp -R kb/. "$DEST/kb/"
+git clone https://github.com/thecsiz/ux-critique.git
+DEST="$HOME/.agents/skills/ux-critique"
+mkdir -p "$DEST" && cp -R ux-critique/skills/ux-critique/. "$DEST/"
 ```
 
 Start a new Codex session, then invoke the skill with `$ux-critique` instead of `/ux-critique`:
@@ -346,7 +336,7 @@ The critique closes with an overall assessment, severity tally, ranked opportuni
 
 The knowledge base is a local, structured UX reference library. It is not a remote service, a vector database, or one giant prompt.
 
-The source of truth is [`kb/`](./kb/): 606 Markdown entries across 31 categories. Each entry represents one principle, pattern, failure mode, or implementation technique and carries:
+The source of truth is [`skills/ux-critique/kb/`](./skills/ux-critique/kb/): 606 Markdown entries across 31 categories. Each entry represents one principle, pattern, failure mode, or implementation technique and carries:
 
 - A stable `UX-NNN` identifier and title.
 - Category, subcategory, and canonical tags.
@@ -355,7 +345,7 @@ The source of truth is [`kb/`](./kb/): 606 Markdown entries across 31 categories
 - Context, mechanism, implementation guidance, and sources.
 - An optional wireframe and relationships to related entries.
 
-The canonical taxonomy in [`kb/_taxonomy/`](./kb/_taxonomy/) keeps category, subcategory, and tag language consistent. Its relationship graph connects entries that complement, deepen, contradict, or implement one another.
+The canonical taxonomy in [`skills/ux-critique/kb/_taxonomy/`](./skills/ux-critique/kb/_taxonomy/) keeps category, subcategory, and tag language consistent. Its relationship graph connects entries that complement, deepen, contradict, or implement one another.
 
 ### What is in it
 
@@ -398,8 +388,8 @@ The selected entry must support both the observed mechanism and the proposed fix
 
 The entries themselves are curated Markdown. Dependency-free Node.js tooling validates that source and generates the machine-readable retrieval surfaces:
 
-1. Entries live at `kb/{category}/UX-NNN-slug.md`.
-2. Frontmatter uses canonical categories, subcategories, and tags from [`kb/_taxonomy/`](./kb/_taxonomy/).
+1. Entries live at `skills/ux-critique/kb/{category}/UX-NNN-slug.md`.
+2. Frontmatter uses canonical categories, subcategories, and tags from [`skills/ux-critique/kb/_taxonomy/`](./skills/ux-critique/kb/_taxonomy/).
 3. Every entry follows the same section order: optional Wireframe, Context, What & Why, How to Implement, Sources, and optional See Also.
 4. [`_tools/validate.js`](./_tools/validate.js) checks schema, taxonomy, section order, and wireframe consistency.
 5. [`_tools/build-kb-facets.js`](./_tools/build-kb-facets.js) regenerates the compact retrieval files.
@@ -407,7 +397,7 @@ The entries themselves are curated Markdown. Dependency-free Node.js tooling val
 7. [`_tools/build-viewer.js`](./_tools/build-viewer.js) regenerates the public browser.
 8. [`_tools/retrieval-eval.js`](./_tools/retrieval-eval.js) measures Category Recall@3 and Entry Recall@5 against frozen retrieval cases.
 
-See [`kb/_index.md`](./kb/_index.md) for the inventory and [`AGENTS.md`](./AGENTS.md) for repository and validation contracts.
+See [`skills/ux-critique/kb/_index.md`](./skills/ux-critique/kb/_index.md) for the inventory and [`AGENTS.md`](./AGENTS.md) for repository and validation contracts.
 
 ## Experimental features
 

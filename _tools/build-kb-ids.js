@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 
 const REPO_ROOT = path.join(__dirname, '..');
-const KB_ROOT = path.join(REPO_ROOT, 'kb');
+const KB_ROOT = path.join(REPO_ROOT, 'skills', 'ux-critique', 'kb');
 const OUTPUT_DIR = path.join(__dirname, 'output');
 const OUTPUT_FILE = path.join(OUTPUT_DIR, 'kb-ids.json');
 const SHIPPED_FILE = path.join(REPO_ROOT, 'skills/ux-critique/kb-ids.json');

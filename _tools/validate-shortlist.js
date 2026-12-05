@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 
 const REPO_ROOT = path.join(__dirname, '..');
-const KB_ROOT = path.join(REPO_ROOT, 'kb');
+const KB_ROOT = path.join(REPO_ROOT, 'skills', 'ux-critique', 'kb');
 const SHORTLIST = path.join(REPO_ROOT, 'skills/ux-critique/KB-SHORTLIST.md');
 const VERBOSE = process.argv.includes('--verbose');
 
