@@ -49,8 +49,7 @@ For Figma card creation, use the generated [`scripts/figma-cards.lean.js`](./scr
 - Keep KB reads local. Do not fetch entry bodies from the network.
 - Resolve `<KB_ROOT>` once, in this order:
   1. `UX_CRITIQUE_KB_ROOT` when it contains `_index.md`.
-  2. `./kb` relative to the installed skill.
-  3. `../../kb` relative to this skill in the repository checkout.
+  2. `./kb` relative to this skill (the same path in an install and in the repository checkout).
 - Verify `<KB_ROOT>/_index.md`, `./facets/index.json`, and `./kb-ids.json` before analysis. Facet counts must match the KB index and ID lookup (currently 31 categories and 606 entries).
 - If the full KB is missing, say `Full KB unavailable — running Quick Scan with support unaudited`, force Quick Scan, and never imply a full entry read.
 - If facets are missing, say `Facet index unavailable — retrieval is degraded`, follow the fallback in `retrieval.md`, and never imply top-k retrieval ran.

@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 
 const REPO_ROOT = path.join(__dirname, '..');
-const KB_ROOT = path.join(REPO_ROOT, 'kb');
+const KB_ROOT = path.join(REPO_ROOT, 'skills', 'ux-critique', 'kb');
 const OUTPUT_DIR = path.join(__dirname, 'output');
 
 // Load taxonomy files (may not exist yet — handle gracefully)

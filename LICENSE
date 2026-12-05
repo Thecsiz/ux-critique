@@ -6,6 +6,9 @@ Copyright (c) 2026 thecsiz
 This repository contains software, agent instructions, documentation, and a
 structured knowledge base. Different parts are licensed under different terms.
 
+Paths below are relative to the repository root. In a standalone copy of the
+skill, the skills/ux-critique/ folder is that copy's top level.
+
 MIT License
 -----------
 
@@ -18,7 +21,7 @@ runtime, including:
 - skills/ux-critique/agents/
 - skills/ux-critique/eval/
 - _tools/
-- kb/_taxonomy/build-migration.js
+- skills/ux-critique/kb/_taxonomy/build-migration.js
 - index.html
 - the software, layout, and interaction code in viewer.html
 - repository configuration and build infrastructure
@@ -30,7 +33,7 @@ The Creative Commons Attribution 4.0 International Public License in
 LICENSE-CC-BY-4.0 applies to the knowledge base, documentation, and generated
 knowledge representations, including:
 
-- kb/ except kb/_taxonomy/build-migration.js
+- skills/ux-critique/kb/ except skills/ux-critique/kb/_taxonomy/build-migration.js
 - README.md and AGENTS.md
 - skills/ux-critique/KB-SHORTLIST.md
 - skills/ux-critique/facets/

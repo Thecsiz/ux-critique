@@ -10,7 +10,7 @@ const REPO_ROOT = path.join(__dirname, '..');
 const FACETS_DIR = path.join(REPO_ROOT, 'skills/ux-critique/facets');
 const FIXTURES_FILE = path.join(REPO_ROOT, 'skills/ux-critique/eval/retrieval-fixtures.json');
 const KB_IDS_FILE = path.join(REPO_ROOT, 'skills/ux-critique/kb-ids.json');
-const KB_ROOT = path.join(REPO_ROOT, 'kb');
+const KB_ROOT = path.join(REPO_ROOT, 'skills', 'ux-critique', 'kb');
 const CHECK = process.argv.includes('--check');
 const VERBOSE = process.argv.includes('--verbose');
 

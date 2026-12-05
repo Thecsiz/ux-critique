@@ -1,6 +1,6 @@
 const path = require('path');
-const t = require(path.join(__dirname, '..', 'kb', '_taxonomy', 'tags.json'));
-const m = require(path.join(__dirname, '..', 'kb', '_taxonomy', 'tag-migration.json')).mapping;
+const t = require(path.join(__dirname, '..', 'skills', 'ux-critique', 'kb', '_taxonomy', 'tags.json'));
+const m = require(path.join(__dirname, '..', 'skills', 'ux-critique', 'kb', '_taxonomy', 'tag-migration.json')).mapping;
 
 const canonical = new Set();
 Object.keys(t.groups).forEach(g => Object.keys(t.groups[g].tags).forEach(tag => canonical.add(tag)));

@@ -1,0 +1,62 @@
+UX Critique Dual License
+========================
+
+Copyright (c) 2026 thecsiz
+
+This repository contains software, agent instructions, documentation, and a
+structured knowledge base. Different parts are licensed under different terms.
+
+Paths below are relative to the repository root. In a standalone copy of the
+skill, the skills/ux-critique/ folder is that copy's top level.
+
+MIT License
+-----------
+
+The MIT License in LICENSE-MIT applies to the software and executable skill
+runtime, including:
+
+- skills/ux-critique/SKILL.md
+- skills/ux-critique/references/
+- skills/ux-critique/scripts/
+- skills/ux-critique/agents/
+- skills/ux-critique/eval/
+- _tools/
+- skills/ux-critique/kb/_taxonomy/build-migration.js
+- index.html
+- the software, layout, and interaction code in viewer.html
+- repository configuration and build infrastructure
+
+Creative Commons Attribution 4.0 International
+------------------------------------------------
+
+The Creative Commons Attribution 4.0 International Public License in
+LICENSE-CC-BY-4.0 applies to the knowledge base, documentation, and generated
+knowledge representations, including:
+
+- skills/ux-critique/kb/ except skills/ux-critique/kb/_taxonomy/build-migration.js
+- README.md and AGENTS.md
+- skills/ux-critique/KB-SHORTLIST.md
+- skills/ux-critique/facets/
+- skills/ux-critique/kb-ids.json
+- the embedded knowledge-base content in viewer.html
+
+For files containing both software and knowledge-base content, the software
+portions are licensed under MIT and the embedded written or structured content
+is licensed under CC BY 4.0.
+
+Suggested attribution for the knowledge base:
+
+  UX Critique Knowledge Base by thecsiz,
+  licensed under CC BY 4.0.
+  https://github.com/thecsiz/ux-critique
+
+Third-Party Material
+--------------------
+
+These licenses apply only to material for which the licensor has authority to
+grant rights. Third-party trademarks, standards, quotations, linked sources,
+and other third-party material remain subject to their respective owners' terms
+and are not relicensed by this repository. See THIRD_PARTY_NOTICES.md.
+
+License identifiers used in this repository: MIT and CC-BY-4.0,
+applied on the path-specific basis described above.

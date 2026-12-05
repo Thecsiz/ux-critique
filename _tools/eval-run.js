@@ -28,7 +28,7 @@ const path = require('path');
 
 const REPO_ROOT = path.join(__dirname, '..');
 const KB_IDS = path.join(REPO_ROOT, 'skills/ux-critique/kb-ids.json');
-const KB_DIR = path.join(REPO_ROOT, 'kb');
+const KB_DIR = path.join(REPO_ROOT, 'skills', 'ux-critique', 'kb');
 const FIXTURES_DIR = path.join(REPO_ROOT, 'skills/ux-critique/eval/fixtures');
 const CHECK = process.argv.includes('--check');
 const VERBOSE = process.argv.includes('--verbose');
@@ -41,7 +41,7 @@ function loadKbIds() {
   return raw.ids || {};
 }
 
-// Resolve a UX-NNN to its entry file on disk (kb/<category_slug>/UX-NNN-*.md),
+// Resolve a UX-NNN to its entry file on disk (skills/ux-critique/kb/<category_slug>/UX-NNN-*.md),
 // returning the whitespace-normalized body. Cached. null if unresolved.
 const entryCache = new Map();
 function resolveEntryBody(id, idMeta) {

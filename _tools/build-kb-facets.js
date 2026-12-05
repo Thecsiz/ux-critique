@@ -12,7 +12,7 @@ const {
 } = require('./lib/kb-entry');
 
 const REPO_ROOT = path.join(__dirname, '..');
-const KB_ROOT = path.join(REPO_ROOT, 'kb');
+const KB_ROOT = path.join(REPO_ROOT, 'skills', 'ux-critique', 'kb');
 const OUTPUT_DIR = path.join(REPO_ROOT, 'skills/ux-critique/facets');
 const CHECK = process.argv.includes('--check');
 const VERIFIABILITY = new Set(['checkable', 'felt', 'mixed']);
